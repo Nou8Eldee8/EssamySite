@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "categories": {
+    "bedrooms": "Bedrooms",
+    "kids-rooms": "Kids' Rooms",
+    "l-shaped-sofas": "L-Shaped Sofas",
+    "living-sets": "Living Sets",
+    "dining-rooms": "Dining Rooms",
+    "dressing-rooms": "Dressing Rooms",
+    "commercial-projects": "Commercial Projects",
+    "renovation": "Renovation",
+    "outdoor-furniture": "Outdoor Furniture",
+    "kitchen-bathroom": "Kitchen & Bathroom",
+    "doors-windows": "Doors & Windows",
+    "wall-paneling": "Wall Paneling",
+    "tables-shoe-racks": "Tables & Shoe Racks",
+    "pergolas": "Pergolas",
+    "other": "Other"
+  },
+  "cta": {
+    "whatsapp": "Contact Us"
+  },
+  "home": {
+    "heroTitle": "El Essamy Carpentry",
+    "heroSubtitle": "Modern bespoke furniture that breathes luxury and tells the story of your home",
+    "viewProjects": "View Projects",
+    "featured": "Featured Projects"
+  },
+  "project": {
+    "materials": "Materials",
+    "woodType": "Wood Type",
+    "finish": "Finish",
+    "timeline": "Timeline",
+    "inquire": "Inquire about this piece"
+  }
+}

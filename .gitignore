@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw source photos/videos (5.6GB, imported into public/projects by scripts/)
+/Projects/

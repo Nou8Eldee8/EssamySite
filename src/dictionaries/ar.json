@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "projects": "أعمالنا",
+    "about": "من نحن",
+    "contact": "تواصل معنا"
+  },
+  "categories": {
+    "bedrooms": "غرف النوم",
+    "kids-rooms": "غرف الأطفال",
+    "l-shaped-sofas": "الركنات",
+    "living-sets": "الانتريه",
+    "dining-rooms": "السفرة",
+    "dressing-rooms": "دريسنج روم",
+    "commercial-projects": "مشاريع تجارية",
+    "renovation": "تجديد أثاث",
+    "outdoor-furniture": "أثاث خارجي",
+    "kitchen-bathroom": "مطابخ وحمامات",
+    "doors-windows": "أبواب وشبابيك",
+    "wall-paneling": "تجليد حوائط",
+    "tables-shoe-racks": "ترابيزات وجزامات",
+    "pergolas": "برجولات",
+    "other": "أخرى"
+  },
+  "cta": {
+    "whatsapp": "تواصل معنا"
+  },
+  "home": {
+    "heroTitle": "نجارة العــــصامي",
+    "heroSubtitle": "أثاث عصري مخصص ينبض بالفخامة ويحكي قصة منزلك",
+    "viewProjects": "تصفح أعمالنا",
+    "featured": "أعمال مختارة"
+  },
+  "project": {
+    "materials": "الخامات",
+    "woodType": "نوع الخشب",
+    "finish": "الدهان",
+    "timeline": "مدة التسليم",
+    "inquire": "استفسر عن هذه القطعة"
+  }
+}
