@@ -3,19 +3,23 @@ export type Category =
   | 'kids-rooms' 
   | 'l-shaped-sofas' 
   | 'living-sets' 
+  | 'tv-units'
   | 'dining-rooms'
   | 'dressing-rooms'
   | 'commercial-projects'
+  | 'chalets'
   | 'renovation'
   | 'outdoor-furniture'
   | 'kitchen-bathroom'
-  | 'doors-windows'
+  | 'doors'
   | 'wall-paneling'
   | 'tables-shoe-racks'
   | 'pergolas'
   | 'other';
 
 import { portfolioProjects } from "./portfolio-projects";
+import projectOverrides from "./project-overrides.json";
+import { HIDDEN_CATEGORIES } from "./categories";
 
 export interface Project {
   id: string;
@@ -198,7 +202,7 @@ const importedProjects: Project[] = [
   {
     "id": "5",
     "slug": "doors-windows-5",
-    "category": "doors-windows",
+    "category": "doors",
     "title": {
       "ar": "أبواب وشبابيك",
       "en": "Doors & Windows"
@@ -308,25 +312,25 @@ const importedProjects: Project[] = [
     "slug": "pharmacy-setup-8",
     "category": "commercial-projects",
     "title": {
-      "ar": "صيدلية",
-      "en": "Pharmacy Setup"
+      "ar": "صيدلية بنفسجي بكاونتر مضيء",
+      "en": "Purple Pharmacy with Lit Counter"
     },
     "description": {
-      "ar": "تصميم وتنفيذ صيدلية بأعلى معايير الجودة والتفاصيل الفنية الدقيقة.",
-      "en": "Design and execution of Pharmacy Setup with the highest quality standards and meticulous technical details."
+      "ar": "تجهيز صيدلية بالبنفسجي الغامق والأبيض: فاترينات زجاج بإضاءة لمستحضرات التجميل والعناية بالطفل، حائط أدراج أدوية، كاونتر استقبال بإضاءة LED وشعار مضيء، وأرفف عرض خشب جوز.",
+      "en": "A pharmacy fit-out in deep purple and white: lit glass display cabinets for cosmetics and baby care, a wall of medicine drawers, a reception counter with LED lighting and an illuminated logo, and walnut display shelving."
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب مصنع عالي الجودة مع زجاج",
+        "en": "High-quality engineered wood with glass"
       },
       "woodType": {
-        "ar": "متنوع (حسب متطلبات التصميم)",
-        "en": "Various (As per design requirements)"
+        "ar": "حسب التصميم",
+        "en": "As per design"
       },
       "finish": {
-        "ar": "دهانات معالجة وعالية الجودة",
-        "en": "Treated and high-quality finishes"
+        "ar": "بنفسجي غامق لامع مع أبيض وجوز",
+        "en": "Glossy deep purple with white and walnut"
       },
       "timeline": {
         "ar": "تم التسليم",
@@ -336,7 +340,9 @@ const importedProjects: Project[] = [
     "images": [
       "/projects/pharmacy-setup-8/pharmacy-setup-8-1.jpg",
       "/projects/pharmacy-setup-8/pharmacy-setup-8-2.jpg",
-      "/projects/pharmacy-setup-8/pharmacy-setup-8-3.jpg"
+      "/projects/pharmacy-setup-8/pharmacy-setup-8-3.jpg",
+      "/projects/pharmacy-setup-8/pharmacy-setup-8-4.jpg",
+      "/projects/pharmacy-setup-8/pharmacy-setup-8-5.jpg"
     ]
   },
   {
@@ -448,42 +454,6 @@ const importedProjects: Project[] = [
     ]
   },
   {
-    "id": "12",
-    "slug": "dressing-room-12",
-    "category": "dressing-rooms",
-    "title": {
-      "ar": "دريسنج روم",
-      "en": "Dressing Room"
-    },
-    "description": {
-      "ar": "تصميم وتنفيذ دريسنج روم بأعلى معايير الجودة والتفاصيل الفنية الدقيقة.",
-      "en": "Design and execution of Dressing Room with the highest quality standards and meticulous technical details."
-    },
-    "specs": {
-      "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
-      },
-      "woodType": {
-        "ar": "متنوع (حسب متطلبات التصميم)",
-        "en": "Various (As per design requirements)"
-      },
-      "finish": {
-        "ar": "دهانات معالجة وعالية الجودة",
-        "en": "Treated and high-quality finishes"
-      },
-      "timeline": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      }
-    },
-    "images": [
-      "/projects/dressing-room-12/dressing-room-12-1.jpg",
-      "/projects/dressing-room-12/dressing-room-12-2.jpg",
-      "/projects/dressing-room-12/dressing-room-12-3.jpg"
-    ]
-  },
-  {
     "id": "13",
     "slug": "kitchen-bathroom-13",
     "category": "kitchen-bathroom",
@@ -522,7 +492,7 @@ const importedProjects: Project[] = [
   {
     "id": "14",
     "slug": "king-doors-14",
-    "category": "doors-windows",
+    "category": "doors",
     "title": {
       "ar": "أبواب الكينج",
       "en": "King Doors"
@@ -594,7 +564,7 @@ const importedProjects: Project[] = [
   {
     "id": "16",
     "slug": "cairo-door-16",
-    "category": "doors-windows",
+    "category": "doors",
     "title": {
       "ar": "باب القاهرة",
       "en": "Cairo Door"
@@ -630,7 +600,7 @@ const importedProjects: Project[] = [
   {
     "id": "17",
     "slug": "ginaklis-door-17",
-    "category": "doors-windows",
+    "category": "doors",
     "title": {
       "ar": "باب جناكليس",
       "en": "Ginaklis Door"
@@ -660,7 +630,8 @@ const importedProjects: Project[] = [
     "images": [
       "/projects/ginaklis-door-17/ginaklis-door-17-1.jpg",
       "/projects/ginaklis-door-17/ginaklis-door-17-2.jpg",
-      "/projects/ginaklis-door-17/ginaklis-door-17-3.jpg"
+      "/projects/ginaklis-door-17/ginaklis-door-17-3.jpg",
+      "/projects/ginaklis-door-17/ginaklis-door-17-4.jpg"
     ]
   },
   {
@@ -811,25 +782,25 @@ const importedProjects: Project[] = [
     "slug": "laboratory-setup-22",
     "category": "commercial-projects",
     "title": {
-      "ar": "معمل",
-      "en": "Laboratory Setup"
+      "ar": "تجهيز معمل تحاليل",
+      "en": "Medical Lab Fit-Out"
     },
     "description": {
-      "ar": "تصميم وتنفيذ معمل بأعلى معايير الجودة والتفاصيل الفنية الدقيقة.",
-      "en": "Design and execution of Laboratory Setup with the highest quality standards and meticulous technical details."
+      "ar": "تجهيز معمل تحاليل بوحدات أبيض وأزرق فاتح بدل الدواليب القديمة المتهالكة: وحدات بأدراج وضلف ومقابض سوداء على عجل، أسطح لأجهزة التحاليل، وأماكن تخزين للأدوات. الصور فيها الدولاب القديم ومرحلة التصنيع في الورشة.",
+      "en": "A medical lab fitted with white and light-blue units to replace worn-out old cabinets: units with drawers, doors and black handles on castors, worktops for the analysers and storage for supplies. The photos include the old cabinet and the build in the workshop."
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
       },
       "woodType": {
-        "ar": "متنوع (حسب متطلبات التصميم)",
-        "en": "Various (As per design requirements)"
+        "ar": "حسب التصميم",
+        "en": "As per design"
       },
       "finish": {
-        "ar": "دهانات معالجة وعالية الجودة",
-        "en": "Treated and high-quality finishes"
+        "ar": "أبيض مع أزرق فاتح",
+        "en": "White with light blue"
       },
       "timeline": {
         "ar": "تم التسليم",
@@ -837,9 +808,15 @@ const importedProjects: Project[] = [
       }
     },
     "images": [
+      "/projects/laboratory-setup-22/laboratory-setup-22-4.jpg",
       "/projects/laboratory-setup-22/laboratory-setup-22-1.jpg",
       "/projects/laboratory-setup-22/laboratory-setup-22-2.jpg",
-      "/projects/laboratory-setup-22/laboratory-setup-22-3.jpg"
+      "/projects/laboratory-setup-22/laboratory-setup-22-3.jpg",
+      "/projects/laboratory-setup-22/laboratory-setup-22-5.jpg",
+      "/projects/laboratory-setup-22/laboratory-setup-22-6.jpg",
+      "/projects/laboratory-setup-22/laboratory-setup-22-7.jpg",
+      "/projects/laboratory-setup-22/laboratory-setup-22-8.jpg",
+      "/projects/laboratory-setup-22/laboratory-setup-22-9.jpg"
     ]
   },
   {
@@ -880,5 +857,28 @@ const importedProjects: Project[] = [
   }
 ];
 
+export interface ProjectOverride {
+  category?: Category;
+  hidden?: boolean;
+}
+
+// Category changes and hidden projects, edited with the local review page
+// (/en/review while `npm run dev` runs). Kept separate so re-running the
+// import scripts doesn't wipe them.
+const overrides = projectOverrides as Record<string, ProjectOverride>;
+
 // Photos from the sorted category folders come first, then the older imported projects.
-export const projects: Project[] = [...portfolioProjects, ...importedProjects];
+export const allProjects: (Project & { hidden: boolean; originalCategory: Category })[] = [
+  ...portfolioProjects,
+  ...importedProjects,
+].map((p) => ({
+  ...p,
+  category: overrides[p.slug]?.category ?? p.category,
+  originalCategory: p.category,
+  hidden: overrides[p.slug]?.hidden ?? false,
+}));
+
+export const projects: Project[] = allProjects
+  .filter((p) => !p.hidden && !HIDDEN_CATEGORIES.includes(p.category))
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  .map(({ hidden, originalCategory, ...p }) => p);

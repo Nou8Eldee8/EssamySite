@@ -3,6 +3,8 @@ import { getDictionary } from "@/get-dictionary";
 import { type Locale } from "@/i18n-config";
 import { projects } from "@/data/projects";
 import ProjectGallery from "@/components/ui/ProjectGallery";
+import InstagramGrid from "@/components/ui/InstagramGrid";
+import { instagramPosts } from "@/data/instagram";
 import { WHATSAPP_NUMBER } from "@/components/layout/Footer";
 import { MessageCircle, ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -66,6 +68,8 @@ export default async function ProjectShowcase({ params }: Props) {
     [dict.project.timeline, project.specs.timeline[lang]],
   ].filter(([, v]) => v);
 
+  const relatedIg = instagramPosts.filter((p) => p.category === project.category);
+
   return (
     <>
       <Link href={`/${lang}/projects`} className="back-link" id="back-to-projects">
@@ -105,6 +109,17 @@ export default async function ProjectShowcase({ params }: Props) {
           </a>
         </aside>
       </div>
+
+      {relatedIg.length > 0 && (
+        <>
+          <div className="section-head">
+            <p className="hero-eyebrow">{dict.categories[project.category]}</p>
+            <h2>{lang === "ar" ? "المزيد على إنستجرام" : "More on Instagram"}</h2>
+            <div className="hero-line" />
+          </div>
+          <InstagramGrid posts={relatedIg} lang={lang} categories={dict.categories} pageSize={8} />
+        </>
+      )}
     </>
   );
 }

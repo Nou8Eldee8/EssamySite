@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Tajawal } from "next/font/google";
+import { Almarai, Aref_Ruqaa, Cormorant_Garamond, Tajawal } from "next/font/google";
 import "../globals.css";
 import { i18n, type Locale } from "@/i18n-config";
 import Navbar from "@/components/layout/Navbar";
@@ -9,6 +9,21 @@ const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
+});
+
+// Arabic pages: Aref Ruqaa for headings, Almarai for body text.
+const arefRuqaa = Aref_Ruqaa({
+  variable: "--font-aref-ruqaa",
+  subsets: ["arabic", "latin"],
+  weight: ["400", "700"],
+  display: "swap",
+});
+
+const almarai = Almarai({
+  variable: "--font-almarai",
+  subsets: ["arabic"],
+  weight: ["300", "400", "700", "800"],
   display: "swap",
 });
 
@@ -49,8 +64,13 @@ export default async function RootLayout({
   const dir = lang === "ar" ? "rtl" : "ltr";
 
   return (
-    <html lang={lang} dir={dir}>
-      <body className={`${cormorant.variable} ${tajawal.variable} antialiased`}>
+    // Font variables go on <html> so the --serif/--sans tokens defined there can use them.
+    <html
+      lang={lang}
+      dir={dir}
+      className={`${cormorant.variable} ${tajawal.variable} ${arefRuqaa.variable} ${almarai.variable}`}
+    >
+      <body className="antialiased">
         <Navbar lang={lang} />
         <main>{children}</main>
         <Footer lang={lang} />

@@ -5,24 +5,34 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Locale } from "@/i18n-config";
 import type { Category, Project } from "@/data/projects";
+import { instagramPosts } from "@/data/instagram";
+import InstagramGrid from "./InstagramGrid";
 
 interface GalleryProps {
   projects: Project[];
   lang: Locale;
   categories: Record<string, string>;
   showFilters?: boolean;
+  /** Show nothing until a category is picked (used on the home page). */
+  startEmpty?: boolean;
 }
 
-export default function Gallery({ projects, lang, categories, showFilters = true }: GalleryProps) {
-  const [active, setActive] = useState<Category | "all">("all");
+export default function Gallery({ projects, lang, categories, showFilters = true, startEmpty = false }: GalleryProps) {
+  const [active, setActive] = useState<Category | "all" | null>(startEmpty ? null : "all");
 
   // Only show filter chips for categories that actually have projects
   const usedCategories = useMemo(
-    () => Array.from(new Set(projects.map((p) => p.category))),
+    () => Array.from(new Set([...projects, ...instagramPosts].map((p) => p.category))),
     [projects]
   );
 
-  const visible = active === "all" ? projects : projects.filter((p) => p.category === active);
+  const visible =
+    active === null ? [] : active === "all" ? projects : projects.filter((p) => p.category === active);
+  // Instagram posts load only once a category is picked, never on the "All" view.
+  const visibleIg = useMemo(
+    () => (active === null || active === "all" ? [] : instagramPosts.filter((p) => p.category === active)),
+    [active]
+  );
 
   return (
     <>
@@ -49,7 +59,12 @@ export default function Gallery({ projects, lang, categories, showFilters = true
       )}
 
       <div className="gallery">
-        {visible.length === 0 && (
+        {active === null && (
+          <div className="empty">
+            {lang === "ar" ? "اختر قسمًا لعرض أعمالنا" : "Choose a category to see our work"}
+          </div>
+        )}
+        {active !== null && visible.length === 0 && visibleIg.length === 0 && (
           <div className="empty">{lang === "ar" ? "لا توجد أعمال في هذا القسم" : "No projects yet"}</div>
         )}
         {visible.map((project, i) => (
@@ -78,6 +93,17 @@ export default function Gallery({ projects, lang, categories, showFilters = true
           </Link>
         ))}
       </div>
+
+      {showFilters && visibleIg.length > 0 && (
+        <>
+          <div className="section-head">
+            <p className="hero-eyebrow">{lang === "ar" ? "فيديوهات وصور" : "VIDEOS & PHOTOS"}</p>
+            <h2>{lang === "ar" ? "من إنستجرام" : "From Our Instagram"}</h2>
+            <div className="hero-line" />
+          </div>
+          <InstagramGrid key={active} posts={visibleIg} lang={lang} categories={categories} />
+        </>
+      )}
     </>
   );
 }

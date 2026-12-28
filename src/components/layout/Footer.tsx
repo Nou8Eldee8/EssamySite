@@ -1,9 +1,14 @@
+import Link from "next/link";
+import { MapPin, Phone } from "lucide-react";
 import type { Locale } from "@/i18n-config";
+import { SOCIAL_LABELS, activeSocials, business, mapsLink } from "@/data/business";
+import SocialIcon from "@/components/ui/SocialIcon";
 
-export const WHATSAPP_NUMBER = "201205502410";
+export const WHATSAPP_NUMBER = business.whatsapp;
 const WHATSAPP_TEXT = "السلام عليكم، كنت حابب استفسر عن شغلكم";
 
 export default function Footer({ lang }: { lang: Locale }) {
+  const ar = lang === "ar";
   return (
     <>
       <div className="social-dock">
@@ -21,8 +26,38 @@ export default function Footer({ lang }: { lang: Locale }) {
         </a>
       </div>
       <footer className="site-footer">
-        © {new Date().getFullYear()} <span>{lang === "ar" ? "نجارة العصامي" : "EL ESSAMY"}</span> —{" "}
-        {lang === "ar" ? "جميع الحقوق محفوظة" : "All rights reserved"}
+        <div className="footer-main">
+          <nav className="footer-links" aria-label={ar ? "روابط" : "Links"}>
+            <Link href={`/${lang}/projects`}>{ar ? "المعرض" : "Gallery"}</Link>
+            <Link href={`/${lang}/about`}>{ar ? "من نحن" : "About"}</Link>
+            <Link href={`/${lang}/contact`}>{ar ? "تواصل معنا" : "Contact"}</Link>
+          </nav>
+
+          <div className="footer-contact">
+            <a href={`tel:${business.phone.replace(/\s/g, "")}`}>
+              <Phone size={15} />
+              <bdi dir="ltr">{business.phone}</bdi>
+            </a>
+            <a href={mapsLink()} target="_blank" rel="noopener noreferrer">
+              <MapPin size={15} />
+              <span>{business.address[lang]}</span>
+            </a>
+          </div>
+
+          {activeSocials().length > 0 && (
+            <div className="footer-socials">
+              {activeSocials().map((k) => (
+                <a key={k} href={business.socials[k]} target="_blank" rel="noopener noreferrer" aria-label={SOCIAL_LABELS[k]}>
+                  <SocialIcon name={k} size={18} />
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+        <p className="footer-copy">
+          © {new Date().getFullYear()} <span>{ar ? "نجارة العصامي" : "EL ESSAMY"}</span> —{" "}
+          {ar ? "جميع الحقوق محفوظة" : "All rights reserved"}
+        </p>
       </footer>
     </>
   );

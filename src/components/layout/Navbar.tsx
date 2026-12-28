@@ -14,10 +14,14 @@ const navLinks = {
   ar: [
     { label: "الرئيسية", href: "" },
     { label: "المعرض", href: "/projects" },
+    { label: "من نحن", href: "/about" },
+    { label: "تواصل معنا", href: "/contact" },
   ],
   en: [
     { label: "Home", href: "" },
     { label: "Gallery", href: "/projects" },
+    { label: "About", href: "/about" },
+    { label: "Contact", href: "/contact" },
   ],
 };
 

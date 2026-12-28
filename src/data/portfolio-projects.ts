@@ -4,6 +4,810 @@ import type { Project } from "./projects";
 export const portfolioProjects: Project[] = [
   {
     "id": "p1",
+    "slug": "cream-gold-bedroom-beige-headboard",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم كريمي ودهبي بخلفية بيج",
+      "en": "Cream & Gold Bedroom with Beige Headboard"
+    },
+    "description": {
+      "ar": "غرفة نوم كريمي بتفاصيل دهبي: سرير بخلفية منجدة بيج بخطوط مقوسة وحلية ماسة وبنش تخزين في آخر السرير، كومودينو، دولاب سحاب بمرايا وحشوات مضلعة، وتسريحة بمرآة وبوف منجد.",
+      "en": "A cream bedroom with gold detailing: a beige upholstered headboard with curved stitching and a diamond accent, a storage bench at the foot of the bed, nightstands, a mirrored sliding wardrobe with fluted panels, and a dressing table with a mirror and upholstered pouf."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مع تنجيد",
+        "en": "High-quality engineered wood with upholstery"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كريمي لامع مع دهبي وتنجيد بيج",
+        "en": "Glossy cream with gold and beige upholstery"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-1.jpg",
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-2.jpg",
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-3.jpg",
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-4.jpg",
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-5.jpg",
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-6.jpg",
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-7.jpg",
+      "/projects/cream-gold-bedroom-beige-headboard/cream-gold-bedroom-beige-headboard-8.jpg"
+    ]
+  },
+  {
+    "id": "p2",
+    "slug": "beige-bedroom-black-frame-wardrobe",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم بيج بدولاب زجاج بإطار أسود",
+      "en": "Beige Bedroom with Black-Frame Glass Wardrobe"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد بيج بخلفية مربعات وبنش تخزين في آخر السرير، كومودينو أبيض، تسريحة بمرآة دائرية بإضاءة، ودولاب أبيض بأبواب زجاج فاميه بإطار أسود وداخل بلون الخشب.",
+      "en": "A bedroom with a beige panel-upholstered bed and a storage bench at its foot, white nightstands, a vanity with a round lit mirror, and a white wardrobe with black-framed smoked-glass doors and a wood-tone interior."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع أبيض وأسود",
+        "en": "Beige with white and black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-1.jpg",
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-2.jpg",
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-3.jpg",
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-4.jpg",
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-5.jpg",
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-6.jpg",
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-7.jpg",
+      "/projects/beige-bedroom-black-frame-wardrobe/beige-bedroom-black-frame-wardrobe-8.jpg"
+    ]
+  },
+  {
+    "id": "p3",
+    "slug": "honey-oak-bedroom-corner-wardrobe",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم أرو عسلي بدولاب ركنة",
+      "en": "Honey Oak Bedroom with Corner Wardrobe"
+    },
+    "description": {
+      "ar": "غرفة نوم بلون أرو عسلي: سرير بخلفية خشب، كومودينو، تسريحة بأدراج ومرآة دائرية، ودولاب ركنة كبير بأرفف وأدراج من جوه.",
+      "en": "A honey-oak bedroom: a bed with a wooden headboard, nightstands, a chest of drawers with a round mirror and a large corner wardrobe with shelves and drawers inside."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "أرو عسلي",
+        "en": "Honey oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/honey-oak-bedroom-corner-wardrobe/honey-oak-bedroom-corner-wardrobe-1.jpg",
+      "/projects/honey-oak-bedroom-corner-wardrobe/honey-oak-bedroom-corner-wardrobe-2.jpg",
+      "/projects/honey-oak-bedroom-corner-wardrobe/honey-oak-bedroom-corner-wardrobe-3.jpg",
+      "/projects/honey-oak-bedroom-corner-wardrobe/honey-oak-bedroom-corner-wardrobe-4.jpg",
+      "/projects/honey-oak-bedroom-corner-wardrobe/honey-oak-bedroom-corner-wardrobe-5.jpg",
+      "/projects/honey-oak-bedroom-corner-wardrobe/honey-oak-bedroom-corner-wardrobe-6.jpg",
+      "/projects/honey-oak-bedroom-corner-wardrobe/honey-oak-bedroom-corner-wardrobe-7.jpg"
+    ]
+  },
+  {
+    "id": "p4",
+    "slug": "walnut-black-fluted-bedroom",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم جوز وأسود مضلع",
+      "en": "Walnut & Black Fluted Bedroom"
+    },
+    "description": {
+      "ar": "غرفة نوم جوز مع أسود مضلع: سرير بخلفية منجدة رمادي مضلعة، كومودينو بأدراج، دولاب بأبواب زجاج بإضاءة في النص ودولاب بمرآة، وتسريحة بمرآة دائرية وبوف.",
+      "en": "A walnut bedroom with black fluted accents: a grey channel-tufted headboard, nightstands with drawers, a wardrobe with a lit glass centre and another with a mirror, and a dresser with a round mirror and pouf."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز مع أسود مضلع",
+        "en": "Walnut with black fluting"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-1.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-2.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-3.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-4.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-5.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-6.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-7.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-8.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-9.jpg",
+      "/projects/walnut-black-fluted-bedroom/walnut-black-fluted-bedroom-10.jpg"
+    ]
+  },
+  {
+    "id": "p5",
+    "slug": "olive-green-bedroom-gold-handles",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم أخضر زيتي بمقابض دهبي",
+      "en": "Olive Green Bedroom with Gold Handles"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد أخضر زيتي بخلفية عريضة، كومودينو معلق أبيض، ودولاب أبيض بمقابض دهبي طولية وأبواب زجاج بإضاءة ومرآة.",
+      "en": "A bedroom with an olive-green upholstered bed and wide headboard, white floating nightstands, and a white wardrobe with long gold handles, lit glass doors and a mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع أخضر زيتي ودهبي",
+        "en": "White with olive green and gold"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/olive-green-bedroom-gold-handles/olive-green-bedroom-gold-handles-1.jpg",
+      "/projects/olive-green-bedroom-gold-handles/olive-green-bedroom-gold-handles-2.jpg",
+      "/projects/olive-green-bedroom-gold-handles/olive-green-bedroom-gold-handles-3.jpg",
+      "/projects/olive-green-bedroom-gold-handles/olive-green-bedroom-gold-handles-4.jpg",
+      "/projects/olive-green-bedroom-gold-handles/olive-green-bedroom-gold-handles-5.jpg"
+    ]
+  },
+  {
+    "id": "p6",
+    "slug": "walnut-bedroom-mirrored-sliding-wardrobe",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم جوز بدولاب سحاب مرايا",
+      "en": "Walnut Bedroom with Mirrored Sliding Wardrobe"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد بيج رمادي، كومودينو جوز، دولاب سحاب بمرايا بإطار جوز، وتسريحة جوز بأطراف مقوسة ومرآة دائرية.",
+      "en": "A bedroom with a greige upholstered bed, walnut nightstands, a mirrored sliding wardrobe framed in walnut and a walnut dresser with curved edges and a round mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز مع تنجيد بيج",
+        "en": "Walnut with greige upholstery"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-bedroom-mirrored-sliding-wardrobe/walnut-bedroom-mirrored-sliding-wardrobe-1.jpg",
+      "/projects/walnut-bedroom-mirrored-sliding-wardrobe/walnut-bedroom-mirrored-sliding-wardrobe-2.jpg",
+      "/projects/walnut-bedroom-mirrored-sliding-wardrobe/walnut-bedroom-mirrored-sliding-wardrobe-3.jpg",
+      "/projects/walnut-bedroom-mirrored-sliding-wardrobe/walnut-bedroom-mirrored-sliding-wardrobe-4.jpg",
+      "/projects/walnut-bedroom-mirrored-sliding-wardrobe/walnut-bedroom-mirrored-sliding-wardrobe-5.jpg",
+      "/projects/walnut-bedroom-mirrored-sliding-wardrobe/walnut-bedroom-mirrored-sliding-wardrobe-6.jpg"
+    ]
+  },
+  {
+    "id": "p7",
+    "slug": "grey-bedroom-tv-divider",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم رمادي بفاصل تلفزيون",
+      "en": "Grey Bedroom with TV Divider"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد رمادي، كومودينو جوز، وفاصل بإطار أسود وحامل تلفزيون بأدراج جوز.",
+      "en": "A bedroom with a grey upholstered bed, walnut nightstands and a black-framed divider with a TV mount and walnut drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع جوز وأسود",
+        "en": "Grey with walnut and black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-bedroom-tv-divider/grey-bedroom-tv-divider-1.jpg",
+      "/projects/grey-bedroom-tv-divider/grey-bedroom-tv-divider-2.jpg"
+    ]
+  },
+  {
+    "id": "p8",
+    "slug": "grey-bedroom-glass-wardrobe",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم رمادي بدولاب زجاج",
+      "en": "Grey Bedroom with Glass Wardrobe"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد رمادي بخلفية مضلعة، دولاب بأبواب زجاج فاميه بإطار أسود وإضاءة داخلية، كومودينو أبيض، وتسريحة بمرآة نص دائرية بإضاءة.",
+      "en": "A bedroom with a grey channel-tufted bed, a wardrobe with smoked-glass doors in black frames and inner lighting, white nightstands and a vanity with a half-moon lit mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع زجاج فاميه وأبيض",
+        "en": "Grey with smoked glass and white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-bedroom-glass-wardrobe/grey-bedroom-glass-wardrobe-1.jpg",
+      "/projects/grey-bedroom-glass-wardrobe/grey-bedroom-glass-wardrobe-2.jpg",
+      "/projects/grey-bedroom-glass-wardrobe/grey-bedroom-glass-wardrobe-3.jpg",
+      "/projects/grey-bedroom-glass-wardrobe/grey-bedroom-glass-wardrobe-4.jpg"
+    ]
+  },
+  {
+    "id": "p9",
+    "slug": "beige-bedroom-led-mirrored-wardrobe",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم بيج بدولاب مرايا بإضاءة",
+      "en": "Beige Bedroom with LED Mirrored Wardrobe"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد بيج بخلفية مضلعة وبنش في آخر السرير، دولاب سحاب بمرايا وزجاج وإضاءة LED، وتسريحة بمرآة دائرية.",
+      "en": "A bedroom with a beige channel-tufted bed and end bench, a sliding wardrobe with mirror and glass panels and LED lighting, and a vanity with a round mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع مرايا",
+        "en": "Beige with mirror panels"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-bedroom-led-mirrored-wardrobe/beige-bedroom-led-mirrored-wardrobe-1.jpg",
+      "/projects/beige-bedroom-led-mirrored-wardrobe/beige-bedroom-led-mirrored-wardrobe-2.jpg",
+      "/projects/beige-bedroom-led-mirrored-wardrobe/beige-bedroom-led-mirrored-wardrobe-3.jpg",
+      "/projects/beige-bedroom-led-mirrored-wardrobe/beige-bedroom-led-mirrored-wardrobe-4.jpg"
+    ]
+  },
+  {
+    "id": "p10",
+    "slug": "charcoal-tufted-bedroom-led-vanity",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم فحمي بتسريحة بإضاءة",
+      "en": "Charcoal Tufted Bedroom with LED Vanity"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير بخلفية عريضة منجدة فحمي وتخزين بمكبس، كومودينو رمادي فاتح، تسريحة بمرآة دائرية كبيرة بإضاءة LED وبوف، ودولاب سحاب.",
+      "en": "A bedroom with a wide charcoal upholstered headboard and a lift-up storage bed, light-grey nightstands, a vanity with a large round LED mirror and pouf, and a sliding wardrobe."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "فحمي مع رمادي فاتح",
+        "en": "Charcoal with light grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/charcoal-tufted-bedroom-led-vanity/charcoal-tufted-bedroom-led-vanity-1.jpg",
+      "/projects/charcoal-tufted-bedroom-led-vanity/charcoal-tufted-bedroom-led-vanity-2.jpg",
+      "/projects/charcoal-tufted-bedroom-led-vanity/charcoal-tufted-bedroom-led-vanity-3.jpg",
+      "/projects/charcoal-tufted-bedroom-led-vanity/charcoal-tufted-bedroom-led-vanity-4.jpg",
+      "/projects/charcoal-tufted-bedroom-led-vanity/charcoal-tufted-bedroom-led-vanity-5.jpg",
+      "/projects/charcoal-tufted-bedroom-led-vanity/charcoal-tufted-bedroom-led-vanity-6.jpg",
+      "/projects/charcoal-tufted-bedroom-led-vanity/charcoal-tufted-bedroom-led-vanity-7.jpg"
+    ]
+  },
+  {
+    "id": "p11",
+    "slug": "grey-bedroom-set-sliding-wardrobe",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم رمادي بدولاب سحاب",
+      "en": "Grey Bedroom Set with Sliding Wardrobe"
+    },
+    "description": {
+      "ar": "غرفة نوم رمادي بسرير بخلفية منجدة، تسريحة بمرآة دائرية، ودولاب سحاب بمرآة وشريط ديكور.",
+      "en": "A grey bedroom set with an upholstered bed, a vanity with a round mirror and a sliding wardrobe with a mirror and a decorative band."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي",
+        "en": "Grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-bedroom-set-sliding-wardrobe/grey-bedroom-set-sliding-wardrobe-1.jpg",
+      "/projects/grey-bedroom-set-sliding-wardrobe/grey-bedroom-set-sliding-wardrobe-2.jpg",
+      "/projects/grey-bedroom-set-sliding-wardrobe/grey-bedroom-set-sliding-wardrobe-3.jpg"
+    ]
+  },
+  {
+    "id": "p12",
+    "slug": "beige-walnut-bedroom",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم بيج وجوز",
+      "en": "Beige & Walnut Bedroom"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد بيج بخلفية مضلعة، تسريحة بأدراج بيضاء وسطح جوز ومقابض دهبي، ودولاب سحاب جوز بإضاءة ومرآة.",
+      "en": "A bedroom with a beige channel-tufted bed, a dresser with white drawers, a walnut top and gold handles, and a walnut sliding wardrobe with lighting and a mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع جوز وأبيض",
+        "en": "Beige with walnut and white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-walnut-bedroom/beige-walnut-bedroom-1.jpg",
+      "/projects/beige-walnut-bedroom/beige-walnut-bedroom-2.jpg",
+      "/projects/beige-walnut-bedroom/beige-walnut-bedroom-3.jpg",
+      "/projects/beige-walnut-bedroom/beige-walnut-bedroom-4.jpg",
+      "/projects/beige-walnut-bedroom/beige-walnut-bedroom-5.jpg"
+    ]
+  },
+  {
+    "id": "p13",
+    "slug": "white-mauve-panel-bedroom",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم بيضاء بخلفية موف",
+      "en": "White Bedroom with Mauve Headboard"
+    },
+    "description": {
+      "ar": "غرفة نوم بيضاء بسرير بحشوة منجدة موف وتخزين بمكبس، كومودينو بأدراج بمقابض معدن، دولاب ٥ ضلف، تسريحة بمرآة دائرية، ومكتبة.",
+      "en": "A white bedroom with a mauve upholstered headboard panel and lift-up storage bed, nightstands with metal handles, a five-door wardrobe, a vanity with a round mirror and a bookcase."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع موف",
+        "en": "White with mauve"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-mauve-panel-bedroom/white-mauve-panel-bedroom-1.jpg",
+      "/projects/white-mauve-panel-bedroom/white-mauve-panel-bedroom-2.jpg",
+      "/projects/white-mauve-panel-bedroom/white-mauve-panel-bedroom-3.jpg",
+      "/projects/white-mauve-panel-bedroom/white-mauve-panel-bedroom-4.jpg",
+      "/projects/white-mauve-panel-bedroom/white-mauve-panel-bedroom-5.jpg",
+      "/projects/white-mauve-panel-bedroom/white-mauve-panel-bedroom-6.jpg",
+      "/projects/white-mauve-panel-bedroom/white-mauve-panel-bedroom-7.jpg"
+    ]
+  },
+  {
+    "id": "p14",
+    "slug": "mauve-arched-bedroom",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم بسرير موف بخلفية مقوسة",
+      "en": "Mauve Arched-Headboard Bedroom"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير منجد موف بخلفية نص دائرية وتخزين بمكبس، دولاب أبيض بأبواب مقوسة مضلعة ومقابض دائرية موف، أرفف ركنة، مكتب بأرفف حائط، وتسريحة بمرآة بإضاءة.",
+      "en": "A bedroom with a mauve upholstered arched headboard and lift-up storage bed, a white wardrobe with arched fluted doors and round mauve knobs, corner shelves, a desk with wall shelves and a lit vanity mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع تنجيد موف",
+        "en": "White with mauve upholstery"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-1.jpg",
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-2.jpg",
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-3.jpg",
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-4.jpg",
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-5.jpg",
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-6.jpg",
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-7.jpg",
+      "/projects/mauve-arched-bedroom/mauve-arched-bedroom-8.jpg"
+    ]
+  },
+  {
+    "id": "p15",
+    "slug": "oak-white-bulb-mirror-vanity",
+    "category": "bedrooms",
+    "title": {
+      "ar": "تسريحة أبيض وخشب بمرآة لمبات",
+      "en": "Oak & White Vanity with Bulb Mirror"
+    },
+    "description": {
+      "ar": "تسريحة بسطح أبيض ودرجين بلون الخشب على رجول خشب، بمرآة دائرية بلمبات إضاءة وكرسي.",
+      "en": "A dressing table with a white top and wood-tone drawers on tapered wooden legs, a round mirror ringed with bulbs and a stool."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع لون الخشب",
+        "en": "White with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-white-bulb-mirror-vanity/oak-white-bulb-mirror-vanity-1.jpg"
+    ]
+  },
+  {
+    "id": "p16",
+    "slug": "grey-modern-master-bedroom",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم ماستر رمادي مودرن",
+      "en": "Grey Modern Master Bedroom"
+    },
+    "description": {
+      "ar": "غرفة نوم ماستر بدرجات الرمادي الغامق، سرير بخلفية منجدة وإضاءة LED في الحائط، تخزين أسفل السرير بمكبس، كنبة شباك بأدراج، تسريحة بمرآة كبيرة ودولاب.",
+      "en": "A dark-grey master bedroom: upholstered headboard with LED wall lighting, a lift-up storage bed, a window bench with drawers, a dressing table with a large mirror and a wardrobe."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي غامق مع تنجيد",
+        "en": "Dark grey with upholstery"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-modern-master-bedroom/grey-modern-master-bedroom-1.jpg",
+      "/projects/grey-modern-master-bedroom/grey-modern-master-bedroom-2.jpg",
+      "/projects/grey-modern-master-bedroom/grey-modern-master-bedroom-3.jpg",
+      "/projects/grey-modern-master-bedroom/grey-modern-master-bedroom-4.jpg",
+      "/projects/grey-modern-master-bedroom/grey-modern-master-bedroom-5.jpg",
+      "/projects/grey-modern-master-bedroom/grey-modern-master-bedroom-6.jpg",
+      "/projects/grey-modern-master-bedroom/grey-modern-master-bedroom-7.jpg"
+    ]
+  },
+  {
+    "id": "p17",
+    "slug": "whitewash-oak-bedroom",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم أبيض مطفي وأرو",
+      "en": "Whitewash & Oak Bedroom"
+    },
+    "description": {
+      "ar": "غرفة نوم بسرير بخلفية شرائح بلون خشب أبيض مطفي، ودولاب بمرآة وأدراج بلون الأرو الطبيعي ومقابض طولية، وتسريحة بمرآة دائرية بإضاءة وكرسي مستدير.",
+      "en": "A bedroom with a slatted whitewashed bed a mirrored wardrobe with natural-oak drawers and long bar handles, and a dressing table with a round bulb-lit mirror and stool."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مطفي بعروق خشب مع أرو",
+        "en": "Whitewash wood grain with oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/whitewash-oak-bedroom/whitewash-oak-bedroom-1.jpg",
+      "/projects/whitewash-oak-bedroom/whitewash-oak-bedroom-2.jpg",
+      "/projects/whitewash-oak-bedroom/whitewash-oak-bedroom-3.jpg",
+      "/projects/whitewash-oak-bedroom/whitewash-oak-bedroom-4.jpg",
+      "/projects/whitewash-oak-bedroom/whitewash-oak-bedroom-5.jpg",
+      "/projects/whitewash-oak-bedroom/whitewash-oak-bedroom-6.jpg"
+    ]
+  },
+  {
+    "id": "p18",
+    "slug": "ivory-gold-classic-bedroom",
+    "category": "bedrooms",
+    "title": {
+      "ar": "غرفة نوم كلاسيك عاجي ودهبي",
+      "en": "Ivory & Gold Classic Bedroom"
+    },
+    "description": {
+      "ar": "غرفة نوم كلاسيك بلون عاجي مع حليات دهبي محفورة، سرير بخلفية منجدة كابيتونيه، دولاب بمرآة، تسريحة، وكومودينو.",
+      "en": "A classic ivory bedroom with carved gold detailing: a tufted upholstered bed, a mirrored wardrobe, a dressing table and a nightstand."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "عاجي مع ورق دهب",
+        "en": "Ivory with gold leaf"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/ivory-gold-classic-bedroom/ivory-gold-classic-bedroom-1.jpg",
+      "/projects/ivory-gold-classic-bedroom/ivory-gold-classic-bedroom-2.jpg",
+      "/projects/ivory-gold-classic-bedroom/ivory-gold-classic-bedroom-3.jpg",
+      "/projects/ivory-gold-classic-bedroom/ivory-gold-classic-bedroom-4.jpg",
+      "/projects/ivory-gold-classic-bedroom/ivory-gold-classic-bedroom-5.jpg",
+      "/projects/ivory-gold-classic-bedroom/ivory-gold-classic-bedroom-6.jpg"
+    ]
+  },
+  {
+    "id": "p19",
+    "slug": "grey-wardrobe-built-in-vanity",
+    "category": "bedrooms",
+    "title": {
+      "ar": "دولاب رمادي بتسريحة مدمجة",
+      "en": "Grey Wardrobe with Built-In Vanity"
+    },
+    "description": {
+      "ar": "دولاب رمادي كبير بتسريحة ومرآة مدمجة في المنتصف وأدراج، مع سرير بإطار منجد أسود.",
+      "en": "A large grey wardrobe with a built-in vanity, mirror and drawers in the middle, paired with a black upholstered bed frame."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع أسود",
+        "en": "Grey with black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-wardrobe-built-in-vanity/grey-wardrobe-built-in-vanity-1.jpg",
+      "/projects/grey-wardrobe-built-in-vanity/grey-wardrobe-built-in-vanity-2.jpg",
+      "/projects/grey-wardrobe-built-in-vanity/grey-wardrobe-built-in-vanity-3.jpg",
+      "/projects/grey-wardrobe-built-in-vanity/grey-wardrobe-built-in-vanity-4.jpg"
+    ]
+  },
+  {
+    "id": "p20",
+    "slug": "cream-sliding-wardrobe-ironing-board",
+    "category": "bedrooms",
+    "title": {
+      "ar": "دولاب سحاب كريمي بطاولة كي",
+      "en": "Cream Sliding Wardrobe with Ironing Board"
+    },
+    "description": {
+      "ar": "دولاب سحاب بلون كريمي بأبواب بديكور حشوات، ومن جوه طاولة كي بتتسحب وتتطوي.",
+      "en": "A cream sliding wardrobe with panelled doors and a fold-out ironing board built inside."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كريمي",
+        "en": "Cream"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-sliding-wardrobe-ironing-board/cream-sliding-wardrobe-ironing-board-1.jpg",
+      "/projects/cream-sliding-wardrobe-ironing-board/cream-sliding-wardrobe-ironing-board-2.jpg"
+    ]
+  },
+  {
+    "id": "p21",
+    "slug": "white-carved-mirror-vanity",
+    "category": "bedrooms",
+    "title": {
+      "ar": "تسريحة بيضاء بمرآة محفورة",
+      "en": "White Vanity with Carved Mirror"
+    },
+    "description": {
+      "ar": "تسريحة بيضاء بأدراج ومرآة بإطار محفور، مع بوف منجد.",
+      "en": "A white dressing table with drawers and a carved-frame mirror, with an upholstered pouf."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-carved-mirror-vanity/white-carved-mirror-vanity-1.jpg"
+    ]
+  },
+  {
+    "id": "p22",
     "slug": "oak-bedroom-set",
     "category": "bedrooms",
     "title": {
@@ -45,7 +849,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p2",
+    "id": "p23",
     "slug": "modern-bedroom-led-vanity",
     "category": "bedrooms",
     "title": {
@@ -84,7 +888,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p3",
+    "id": "p24",
     "slug": "white-grey-bedroom",
     "category": "bedrooms",
     "title": {
@@ -123,7 +927,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p4",
+    "id": "p25",
     "slug": "walnut-bedroom-sliding-wardrobe",
     "category": "bedrooms",
     "title": {
@@ -163,7 +967,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p5",
+    "id": "p26",
     "slug": "classic-gilded-bedroom",
     "category": "bedrooms",
     "title": {
@@ -199,7 +1003,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p6",
+    "id": "p27",
     "slug": "white-bedroom-round-mirror",
     "category": "bedrooms",
     "title": {
@@ -235,7 +1039,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p7",
+    "id": "p28",
     "slug": "ivory-bedroom-set",
     "category": "bedrooms",
     "title": {
@@ -270,7 +1074,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p8",
+    "id": "p29",
     "slug": "bedroom-hollywood-vanity",
     "category": "bedrooms",
     "title": {
@@ -305,7 +1109,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p9",
+    "id": "p30",
     "slug": "teal-oak-bedroom",
     "category": "bedrooms",
     "title": {
@@ -340,7 +1144,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p10",
+    "id": "p31",
     "slug": "sage-green-bedroom",
     "category": "bedrooms",
     "title": {
@@ -375,7 +1179,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p11",
+    "id": "p32",
     "slug": "white-bedroom-tufted-bed",
     "category": "bedrooms",
     "title": {
@@ -383,21 +1187,21 @@ export const portfolioProjects: Project[] = [
       "en": "White Bedroom with Tufted Bed"
     },
     "description": {
-      "ar": "تصميم وتنفيذ غرفة نوم بيضاء بسرير كابيتونيه بأعلى معايير الجودة والتفاصيل الفنية الدقيقة.",
-      "en": "Design and execution of White Bedroom with Tufted Bed with the highest quality standards and meticulous technical details."
+      "ar": "غرفة نوم بيضاء بسرير بخلفية منجدة بيج كابيتونيه، كومودينو وكومود ٣ أدراج بمقابض خشب دائرية، دولاب سحاب بمرآة، وتسريحة بأدراج ومرآة دائرية بلمبات وكرسي منجد.",
+      "en": "A white bedroom with a beige tufted upholstered headboard, nightstands and a three-drawer chest with round wooden knobs, a mirrored sliding wardrobe, and a dressing table with drawers, a round bulb-lit mirror and an upholstered chair."
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب مصنع عالي الجودة مع تنجيد",
+        "en": "High-quality engineered wood with upholstery"
       },
       "woodType": {
-        "ar": "متنوع (حسب متطلبات التصميم)",
-        "en": "Various (As per design requirements)"
+        "ar": "حسب التصميم",
+        "en": "As per design"
       },
       "finish": {
-        "ar": "دهانات معالجة وعالية الجودة",
-        "en": "Treated and high-quality finishes"
+        "ar": "أبيض مع بيج",
+        "en": "White with beige"
       },
       "timeline": {
         "ar": "تم التسليم",
@@ -406,11 +1210,15 @@ export const portfolioProjects: Project[] = [
     },
     "images": [
       "/projects/white-bedroom-tufted-bed/white-bedroom-tufted-bed-1.jpg",
-      "/projects/white-bedroom-tufted-bed/white-bedroom-tufted-bed-2.jpg"
+      "/projects/white-bedroom-tufted-bed/white-bedroom-tufted-bed-2.jpg",
+      "/projects/white-bedroom-tufted-bed/white-bedroom-tufted-bed-3.jpg",
+      "/projects/white-bedroom-tufted-bed/white-bedroom-tufted-bed-4.jpg",
+      "/projects/white-bedroom-tufted-bed/white-bedroom-tufted-bed-5.jpg",
+      "/projects/white-bedroom-tufted-bed/white-bedroom-tufted-bed-6.jpg"
     ]
   },
   {
-    "id": "p12",
+    "id": "p33",
     "slug": "storage-bed-bedroom",
     "category": "bedrooms",
     "title": {
@@ -445,7 +1253,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p13",
+    "id": "p34",
     "slug": "two-tone-bedroom",
     "category": "bedrooms",
     "title": {
@@ -480,7 +1288,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p14",
+    "id": "p35",
     "slug": "upholstered-wall-bedroom",
     "category": "bedrooms",
     "title": {
@@ -514,7 +1322,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p15",
+    "id": "p36",
     "slug": "velvet-bed-mural-wall",
     "category": "bedrooms",
     "title": {
@@ -548,7 +1356,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p16",
+    "id": "p37",
     "slug": "bamboo-headboard-bedroom",
     "category": "bedrooms",
     "title": {
@@ -582,7 +1390,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p17",
+    "id": "p38",
     "slug": "white-bedroom-lit-wardrobe",
     "category": "bedrooms",
     "title": {
@@ -616,7 +1424,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p18",
+    "id": "p39",
     "slug": "bridge-wardrobe-bedroom",
     "category": "bedrooms",
     "title": {
@@ -646,11 +1454,13 @@ export const portfolioProjects: Project[] = [
       }
     },
     "images": [
-      "/projects/bridge-wardrobe-bedroom/bridge-wardrobe-bedroom-1.jpg"
+      "/projects/bridge-wardrobe-bedroom/bridge-wardrobe-bedroom-1.jpg",
+      "/projects/bridge-wardrobe-bedroom/bridge-wardrobe-bedroom-2.jpg",
+      "/projects/bridge-wardrobe-bedroom/bridge-wardrobe-bedroom-3.jpg"
     ]
   },
   {
-    "id": "p19",
+    "id": "p40",
     "slug": "natural-wood-bedroom",
     "category": "bedrooms",
     "title": {
@@ -684,7 +1494,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p20",
+    "id": "p41",
     "slug": "pink-tufted-bridge-bedroom",
     "category": "bedrooms",
     "title": {
@@ -718,7 +1528,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p21",
+    "id": "p42",
     "slug": "cream-classic-bedroom",
     "category": "bedrooms",
     "title": {
@@ -752,7 +1562,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p22",
+    "id": "p43",
     "slug": "marble-finish-bridge-bedroom",
     "category": "bedrooms",
     "title": {
@@ -786,7 +1596,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p23",
+    "id": "p44",
     "slug": "grey-tufted-bed",
     "category": "bedrooms",
     "title": {
@@ -820,7 +1630,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p24",
+    "id": "p45",
     "slug": "built-in-frame-bedroom",
     "category": "bedrooms",
     "title": {
@@ -854,7 +1664,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p25",
+    "id": "p46",
     "slug": "minimal-bedroom",
     "category": "bedrooms",
     "title": {
@@ -884,11 +1694,13 @@ export const portfolioProjects: Project[] = [
       }
     },
     "images": [
-      "/projects/minimal-bedroom/minimal-bedroom-1.jpg"
+      "/projects/minimal-bedroom/minimal-bedroom-1.jpg",
+      "/projects/minimal-bedroom/minimal-bedroom-2.jpg",
+      "/projects/minimal-bedroom/minimal-bedroom-3.jpg"
     ]
   },
   {
-    "id": "p26",
+    "id": "p47",
     "slug": "white-chest-of-drawers",
     "category": "bedrooms",
     "title": {
@@ -922,7 +1734,1050 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p27",
+    "id": "p48",
+    "slug": "white-grey-kids-room-sliding-wardrobe",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال أبيض ورمادي بدولاب سحاب",
+      "en": "White & Grey Kids Room with Sliding Wardrobe"
+    },
+    "description": {
+      "ar": "غرفة أطفال بسرير أبيض بخلفية رمادي وبيج، ودولاب سحاب أبيض بشريط رمادي وداخل بلون الخشب بأرفف وأدراج.",
+      "en": "A kids room with a white bed with a grey and beige headboard, and a white sliding wardrobe with a grey band and a wood-tone interior with shelves and drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع رمادي",
+        "en": "White with grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-grey-kids-room-sliding-wardrobe/white-grey-kids-room-sliding-wardrobe-1.jpg",
+      "/projects/white-grey-kids-room-sliding-wardrobe/white-grey-kids-room-sliding-wardrobe-2.jpg",
+      "/projects/white-grey-kids-room-sliding-wardrobe/white-grey-kids-room-sliding-wardrobe-3.jpg",
+      "/projects/white-grey-kids-room-sliding-wardrobe/white-grey-kids-room-sliding-wardrobe-4.jpg"
+    ]
+  },
+  {
+    "id": "p49",
+    "slug": "cream-girls-room-cat-ear-mirror",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة بنات كريمي بمرآة على شكل قطة",
+      "en": "Cream Girls Room with Cat-Ear Mirror"
+    },
+    "description": {
+      "ar": "غرفة بنات كريمي بسرير بخلفية منجدة نبيتي بحشوات، تسريحة بأدراج ومرآة دائرية بودان قطة وأرفف جانبية، ودولاب سحاب كريمي بمرايا بيضاوي.",
+      "en": "A cream girls room with a burgundy panel-upholstered headboard, a dressing table with drawers, a round cat-ear mirror and side shelves, and a cream sliding wardrobe with oval mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كريمي مع نبيتي",
+        "en": "Cream with burgundy"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-girls-room-cat-ear-mirror/cream-girls-room-cat-ear-mirror-1.jpg",
+      "/projects/cream-girls-room-cat-ear-mirror/cream-girls-room-cat-ear-mirror-2.jpg",
+      "/projects/cream-girls-room-cat-ear-mirror/cream-girls-room-cat-ear-mirror-3.jpg",
+      "/projects/cream-girls-room-cat-ear-mirror/cream-girls-room-cat-ear-mirror-4.jpg",
+      "/projects/cream-girls-room-cat-ear-mirror/cream-girls-room-cat-ear-mirror-5.jpg"
+    ]
+  },
+  {
+    "id": "p50",
+    "slug": "white-grey-kids-room-trundle-bed",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال أبيض ورمادي بسرير بدرج",
+      "en": "White & Grey Kids Room with Trundle Bed"
+    },
+    "description": {
+      "ar": "غرفة أطفال بيضاء بسرير بخلفية شرائح وسرير تاني بيتسحب من تحته، دولاب ٤ ضلف أبيض بقاعدة رمادي مضلعة ومقابض نص دائرية، كومودينو، وتسريحة صغيرة بمرآة بيضاوي بإطار رمادي وكرسي.",
+      "en": "A white kids room with a slatted bed and a pull-out trundle bed underneath, a white four-door wardrobe with a grey fluted base and half-moon handles, a nightstand, and a small dressing table with an oval grey-framed mirror and stool."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع رمادي",
+        "en": "White with grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-grey-kids-room-trundle-bed/white-grey-kids-room-trundle-bed-1.jpg",
+      "/projects/white-grey-kids-room-trundle-bed/white-grey-kids-room-trundle-bed-2.jpg",
+      "/projects/white-grey-kids-room-trundle-bed/white-grey-kids-room-trundle-bed-3.jpg",
+      "/projects/white-grey-kids-room-trundle-bed/white-grey-kids-room-trundle-bed-4.jpg",
+      "/projects/white-grey-kids-room-trundle-bed/white-grey-kids-room-trundle-bed-5.jpg"
+    ]
+  },
+  {
+    "id": "p51",
+    "slug": "peach-grey-twin-kids-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال سريرين خوخي ورمادي",
+      "en": "Peach & Grey Twin Kids Room"
+    },
+    "description": {
+      "ar": "غرفة أطفال بسريرين خوخي ورمادي بأدراج تخزين كبيرة تحت السرير وخلفية فيها أرفف ودولاب صغير، دولاب سحاب أبيض بإطار رمادي، وكومود ٣ أدراج رمادي.",
+      "en": "A kids room with two beds in peach and grey with large under-bed storage drawers and headboards with shelves and a small cupboard, a white sliding wardrobe with a grey frame, and a grey three-drawer chest."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع خوخي ورمادي",
+        "en": "White with peach and grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/peach-grey-twin-kids-room/peach-grey-twin-kids-room-1.jpg",
+      "/projects/peach-grey-twin-kids-room/peach-grey-twin-kids-room-2.jpg",
+      "/projects/peach-grey-twin-kids-room/peach-grey-twin-kids-room-3.jpg",
+      "/projects/peach-grey-twin-kids-room/peach-grey-twin-kids-room-4.jpg",
+      "/projects/peach-grey-twin-kids-room/peach-grey-twin-kids-room-5.jpg"
+    ]
+  },
+  {
+    "id": "p52",
+    "slug": "pink-gold-bunk-bed-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال سرير دورين وردي ودهبي",
+      "en": "Pink & Gold Bunk Bed Room"
+    },
+    "description": {
+      "ar": "غرفة أطفال بسرير دورين أبيض بحواف دهبي وسلم أدراج تخزين، تسريحة بمرآة مقوسة وأرفف بإضاءة، ومكتب مذاكرة لاتنين بنيش مقوس بإضاءة ومكتبة.",
+      "en": "A kids room with a white bunk bed with gold-edged rails and storage-drawer stairs, a vanity with an arched mirror and lit shelves, and a double study desk with a lit arched niche and bookshelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع وردي ودهبي",
+        "en": "White with pink and gold"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-1.jpg",
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-2.jpg",
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-3.jpg",
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-4.jpg",
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-5.jpg",
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-6.jpg",
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-7.jpg",
+      "/projects/pink-gold-bunk-bed-room/pink-gold-bunk-bed-room-8.jpg"
+    ]
+  },
+  {
+    "id": "p53",
+    "slug": "white-oak-loft-bed-desk",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "سرير علوي أبيض وخشب بمكتب",
+      "en": "White & Oak Loft Bed with Desk"
+    },
+    "description": {
+      "ar": "سرير علوي أبيض بمكتب تحته وأدراج، مكتبة أرفف بلون الخشب، دولاب أبيض، ومرآة طويلة.",
+      "en": "A white loft bed with a desk and drawers underneath, a wood-tone open bookcase, a white wardrobe and a full-length mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع لون الخشب",
+        "en": "White with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-oak-loft-bed-desk/white-oak-loft-bed-desk-1.jpg",
+      "/projects/white-oak-loft-bed-desk/white-oak-loft-bed-desk-2.jpg"
+    ]
+  },
+  {
+    "id": "p54",
+    "slug": "grey-oak-bunk-bed-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال بسرير دورين رمادي",
+      "en": "Grey Oak Bunk Bed Room"
+    },
+    "description": {
+      "ar": "سرير دورين بلون خشب رمادي بسلم أدراج تخزين وحشوات ديكور محفورة، مكتب معلق، ودولاب سحاب بمرآة.",
+      "en": "A grey oak-grain bunk bed with storage-drawer stairs and carved decorative panels, a floating desk and a sliding wardrobe with a mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي بعروق خشب",
+        "en": "Grey oak grain"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-oak-bunk-bed-room/grey-oak-bunk-bed-room-1.jpg",
+      "/projects/grey-oak-bunk-bed-room/grey-oak-bunk-bed-room-2.jpg",
+      "/projects/grey-oak-bunk-bed-room/grey-oak-bunk-bed-room-3.jpg",
+      "/projects/grey-oak-bunk-bed-room/grey-oak-bunk-bed-room-4.jpg",
+      "/projects/grey-oak-bunk-bed-room/grey-oak-bunk-bed-room-5.jpg"
+    ]
+  },
+  {
+    "id": "p55",
+    "slug": "teal-twin-storage-beds",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال سريرين تركواز بتخزين",
+      "en": "Teal Twin Storage Beds Room"
+    },
+    "description": {
+      "ar": "غرفة أطفال بسريرين أبيض بخلفية منجدة تركواز وتخزين بمكبس، ودولاب سحاب بمرآة وداخل بلون الخشب.",
+      "en": "A kids room with two white lift-up storage beds with teal upholstered headboards and a sliding mirrored wardrobe with a wood-tone interior."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع تركواز",
+        "en": "White with teal"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/teal-twin-storage-beds/teal-twin-storage-beds-1.jpg",
+      "/projects/teal-twin-storage-beds/teal-twin-storage-beds-2.jpg",
+      "/projects/teal-twin-storage-beds/teal-twin-storage-beds-3.jpg"
+    ]
+  },
+  {
+    "id": "p56",
+    "slug": "grey-coral-youth-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة شباب رمادي وكورال",
+      "en": "Grey & Coral Youth Room"
+    },
+    "description": {
+      "ar": "غرفة شباب بسرير رمادي بخلفية مضلعة بشريط كورال وتخزين بمكبس، مكتب بأدراج، مكعبات حائط كورال، ودولاب سحاب رمادي بمرآة.",
+      "en": "A youth room with a grey channel headboard with a coral stripe and lift-up storage bed, a desk with drawers, coral wall cubes and a grey sliding mirrored wardrobe."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع كورال",
+        "en": "Grey with coral"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-coral-youth-room/grey-coral-youth-room-1.jpg",
+      "/projects/grey-coral-youth-room/grey-coral-youth-room-2.jpg",
+      "/projects/grey-coral-youth-room/grey-coral-youth-room-3.jpg",
+      "/projects/grey-coral-youth-room/grey-coral-youth-room-4.jpg",
+      "/projects/grey-coral-youth-room/grey-coral-youth-room-5.jpg",
+      "/projects/grey-coral-youth-room/grey-coral-youth-room-6.jpg",
+      "/projects/grey-coral-youth-room/grey-coral-youth-room-7.jpg"
+    ]
+  },
+  {
+    "id": "p57",
+    "slug": "blush-girls-room-round-mirrors",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة بنات روز بمرايا دائرية",
+      "en": "Blush Girls Room with Round Mirrors"
+    },
+    "description": {
+      "ar": "غرفة بنات بيضاء بسرير بخلفية منجدة روز، تسريحة ومكتب بمرايا دائرية بإضاءة، كرسي منجد روز، أرفف حائط، ودولاب سحاب بمرآة.",
+      "en": "A white girls room with a blush upholstered headboard, a vanity and a desk with round lit mirrors, a blush upholstered chair, wall shelves and a sliding mirrored wardrobe."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع روز",
+        "en": "White with blush"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-1.jpg",
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-2.jpg",
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-3.jpg",
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-4.jpg",
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-5.jpg",
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-6.jpg",
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-7.jpg",
+      "/projects/blush-girls-room-round-mirrors/blush-girls-room-round-mirrors-8.jpg"
+    ]
+  },
+  {
+    "id": "p58",
+    "slug": "patterned-panel-twin-kids-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال سريرين بحشوات منقوشة",
+      "en": "Twin Kids Room with Patterned Panels"
+    },
+    "description": {
+      "ar": "غرفة أطفال بسريرين أبيض، حائط بحشوات منقوشة وإضاءة، دواليب علوية، كومودينو، وترابيزة وكراسي أطفال.",
+      "en": "A kids room with two white beds, a patterned panelled wall with lighting, overhead cabinets, a nightstand and a kids' table and chairs."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع حشوات منقوشة",
+        "en": "White with patterned panels"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/patterned-panel-twin-kids-room/patterned-panel-twin-kids-room-1.jpg",
+      "/projects/patterned-panel-twin-kids-room/patterned-panel-twin-kids-room-2.jpg",
+      "/projects/patterned-panel-twin-kids-room/patterned-panel-twin-kids-room-3.jpg",
+      "/projects/patterned-panel-twin-kids-room/patterned-panel-twin-kids-room-4.jpg"
+    ]
+  },
+  {
+    "id": "p59",
+    "slug": "mahogany-l-shaped-study-desk",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "مكتب مذاكرة ماهوجني على شكل L",
+      "en": "Mahogany L-Shaped Study Desk"
+    },
+    "description": {
+      "ar": "مكتب مذاكرة بلون ماهوجني بوحدة ٣ أدراج بقفل ومقابض معدن، وامتداد جانبي على شكل حرف L.",
+      "en": "A mahogany-tone study desk with a lockable three-drawer pedestal and metal bar handles, plus a side return that makes an L shape."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "ماهوجني",
+        "en": "Mahogany tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mahogany-l-shaped-study-desk/mahogany-l-shaped-study-desk-1.jpg",
+      "/projects/mahogany-l-shaped-study-desk/mahogany-l-shaped-study-desk-2.jpg",
+      "/projects/mahogany-l-shaped-study-desk/mahogany-l-shaped-study-desk-3.jpg"
+    ]
+  },
+  {
+    "id": "p60",
+    "slug": "white-butterfly-study-desk",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "مكتب مذاكرة أبيض بمقابض فراشات",
+      "en": "White Butterfly Study Desk"
+    },
+    "description": {
+      "ar": "مكتب مذاكرة أبيض بدرجين ودولاب صغير بمقابض فراشات وردي، مع رفين حائط بنفس اللون.",
+      "en": "A white study desk with two drawers and a small cupboard, pink butterfly knobs and two matching wall shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع وردي",
+        "en": "White with pink"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-butterfly-study-desk/white-butterfly-study-desk-1.jpg",
+      "/projects/white-butterfly-study-desk/white-butterfly-study-desk-2.jpg",
+      "/projects/white-butterfly-study-desk/white-butterfly-study-desk-3.jpg"
+    ]
+  },
+  {
+    "id": "p61",
+    "slug": "black-oak-study-desk",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "مكتب مذاكرة أسود وخشب",
+      "en": "Black & Oak Study Desk"
+    },
+    "description": {
+      "ar": "مكتب مذاكرة بسطح أسود وأدراج ودولاب بلون الخشب الطبيعي، مع رفين حائط خشب.",
+      "en": "A study desk with a black top and natural wood-tone drawers and cupboard, with two wooden wall shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أسود مع لون الخشب",
+        "en": "Black with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/black-oak-study-desk/black-oak-study-desk-1.jpg",
+      "/projects/black-oak-study-desk/black-oak-study-desk-2.jpg"
+    ]
+  },
+  {
+    "id": "p62",
+    "slug": "colour-block-twin-kids-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال سريرين بمربعات ملونة",
+      "en": "Colour-Block Twin Kids Room"
+    },
+    "description": {
+      "ar": "غرفة أطفال بمربعات وردي وأصفر ورمادي: سريرين بتخزين بمكبس، وحدة تلفزيون بمكتب بيتطوي، مكتب جانبي، ودولاب سحاب.",
+      "en": "A kids room in pink, yellow and grey blocks: two lift-up storage beds, a TV unit with a fold-down desk, a side desk and a sliding wardrobe."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع وردي وأصفر ورمادي",
+        "en": "White with pink, yellow and grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/colour-block-twin-kids-room/colour-block-twin-kids-room-1.jpg",
+      "/projects/colour-block-twin-kids-room/colour-block-twin-kids-room-2.jpg",
+      "/projects/colour-block-twin-kids-room/colour-block-twin-kids-room-3.jpg",
+      "/projects/colour-block-twin-kids-room/colour-block-twin-kids-room-4.jpg",
+      "/projects/colour-block-twin-kids-room/colour-block-twin-kids-room-5.jpg",
+      "/projects/colour-block-twin-kids-room/colour-block-twin-kids-room-6.jpg"
+    ]
+  },
+  {
+    "id": "p63",
+    "slug": "loft-bed-tree-cutout",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "سرير علوي بديكور أشجار",
+      "en": "Loft Bed with Tree Cut-Outs"
+    },
+    "description": {
+      "ar": "سرير علوي بديكور قارب وأشجار مقصوص، سلم بأدراج تخزين، ودولاب ومساحة تخزين تحت السرير.",
+      "en": "A loft bed topped with boat-and-pine cut-outs, storage-drawer stairs, and a wardrobe and storage space underneath."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع لون الخشب",
+        "en": "White with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/loft-bed-tree-cutout/loft-bed-tree-cutout-1.jpg",
+      "/projects/loft-bed-tree-cutout/loft-bed-tree-cutout-2.jpg",
+      "/projects/loft-bed-tree-cutout/loft-bed-tree-cutout-3.jpg",
+      "/projects/loft-bed-tree-cutout/loft-bed-tree-cutout-4.jpg",
+      "/projects/loft-bed-tree-cutout/loft-bed-tree-cutout-5.jpg"
+    ]
+  },
+  {
+    "id": "p64",
+    "slug": "bunk-bed-window-kids-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال بسرير دورين بشباك",
+      "en": "Bunk Bed Kids Room with Window Detail"
+    },
+    "description": {
+      "ar": "سرير دورين أبيض ورمادي بشباك ديكور وسلم بأدراج، كومودينو، ودولاب سحاب بتصميم رمادي.",
+      "en": "A white and grey bunk bed with a decorative window and drawer stairs, a nightstand, and a sliding wardrobe with a grey motif."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع رمادي",
+        "en": "White with grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/bunk-bed-window-kids-room/bunk-bed-window-kids-room-1.jpg",
+      "/projects/bunk-bed-window-kids-room/bunk-bed-window-kids-room-2.jpg",
+      "/projects/bunk-bed-window-kids-room/bunk-bed-window-kids-room-3.jpg",
+      "/projects/bunk-bed-window-kids-room/bunk-bed-window-kids-room-4.jpg"
+    ]
+  },
+  {
+    "id": "p65",
+    "slug": "loft-and-single-bed-white-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال بسرير علوي وسرير فردي",
+      "en": "White Loft & Single Bed Room"
+    },
+    "description": {
+      "ar": "غرفة أطفال بيضاء فيها سرير علوي بسلم، وسرير فردي بخلفية منجدة كابيتونيه، كومودينو، ودولاب أبيض بحشوات.",
+      "en": "A white kids room with a loft bed and ladder, a single bed with a tufted headboard, a nightstand and a panelled white wardrobe."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/loft-and-single-bed-white-room/loft-and-single-bed-white-room-1.jpg",
+      "/projects/loft-and-single-bed-white-room/loft-and-single-bed-white-room-2.jpg",
+      "/projects/loft-and-single-bed-white-room/loft-and-single-bed-white-room-3.jpg",
+      "/projects/loft-and-single-bed-white-room/loft-and-single-bed-white-room-4.jpg",
+      "/projects/loft-and-single-bed-white-room/loft-and-single-bed-white-room-5.jpg",
+      "/projects/loft-and-single-bed-white-room/loft-and-single-bed-white-room-6.jpg"
+    ]
+  },
+  {
+    "id": "p66",
+    "slug": "cream-wood-youth-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة شباب لون خشب كريمي",
+      "en": "Cream Wood Youth Room"
+    },
+    "description": {
+      "ar": "غرفة شباب بلون خشب كريمي: سرير بخلفية حشوات، دواليب علوية فوق السرير، كومودينو، دولاب بمرآة سحاب، ومكتب بأدراج.",
+      "en": "A cream wood-grain youth room: a panelled bed, overhead cabinets around the bed, a nightstand, a sliding mirrored wardrobe and a desk with drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كريمي بعروق خشب",
+        "en": "Cream wood grain"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-wood-youth-room/cream-wood-youth-room-1.jpg",
+      "/projects/cream-wood-youth-room/cream-wood-youth-room-2.jpg",
+      "/projects/cream-wood-youth-room/cream-wood-youth-room-3.jpg",
+      "/projects/cream-wood-youth-room/cream-wood-youth-room-4.jpg",
+      "/projects/cream-wood-youth-room/cream-wood-youth-room-5.jpg",
+      "/projects/cream-wood-youth-room/cream-wood-youth-room-6.jpg",
+      "/projects/cream-wood-youth-room/cream-wood-youth-room-7.jpg"
+    ]
+  },
+  {
+    "id": "p67",
+    "slug": "pink-white-girls-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة بنات وردي وأبيض",
+      "en": "Pink & White Girls Room"
+    },
+    "description": {
+      "ar": "غرفة بنات وردي وأبيض: سرير، تسريحة بمرآة بيضاوي وأدراج، دولاب ٣ ضلف، مكتبة، ومكتب.",
+      "en": "A pink and white girls room: a bed, a dresser with an oval mirror and drawers, a three-door wardrobe, a bookcase and a desk."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع وردي",
+        "en": "White with pink"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/pink-white-girls-room/pink-white-girls-room-1.jpg",
+      "/projects/pink-white-girls-room/pink-white-girls-room-2.jpg",
+      "/projects/pink-white-girls-room/pink-white-girls-room-3.jpg",
+      "/projects/pink-white-girls-room/pink-white-girls-room-4.jpg",
+      "/projects/pink-white-girls-room/pink-white-girls-room-5.jpg",
+      "/projects/pink-white-girls-room/pink-white-girls-room-6.jpg"
+    ]
+  },
+  {
+    "id": "p68",
+    "slug": "butterfly-girls-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة بنات بديكور فراشات",
+      "en": "Butterfly Girls Room"
+    },
+    "description": {
+      "ar": "غرفة بنات بيضاء بلمسات فوشيا وديكور فراشات: دولاب بأرفف وأدراج بمقابض قلوب، مكتب بأدراج، وأرفف حائط.",
+      "en": "A white girls room with fuchsia accents and butterflies: a wardrobe with shelves and heart-knob drawers, a desk with drawers and wall shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع فوشيا",
+        "en": "White with fuchsia"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/butterfly-girls-room/butterfly-girls-room-1.jpg",
+      "/projects/butterfly-girls-room/butterfly-girls-room-2.jpg",
+      "/projects/butterfly-girls-room/butterfly-girls-room-3.jpg",
+      "/projects/butterfly-girls-room/butterfly-girls-room-4.jpg"
+    ]
+  },
+  {
+    "id": "p69",
+    "slug": "pink-waves-kids-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة أطفال بموجات وردي وموف",
+      "en": "Pink & Lilac Waves Kids Room"
+    },
+    "description": {
+      "ar": "غرفة أطفال بيضاء بديكور موجات وردي وموف: سرير بأدراج، مكتب بمكتبة علوية، ودولاب سحاب.",
+      "en": "A white kids room with pink and lilac wave graphics: a bed with drawers, a desk with an upper hutch and a sliding wardrobe."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع وردي وموف",
+        "en": "White with pink and lilac"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/pink-waves-kids-room/pink-waves-kids-room-1.jpg",
+      "/projects/pink-waves-kids-room/pink-waves-kids-room-2.jpg",
+      "/projects/pink-waves-kids-room/pink-waves-kids-room-3.jpg"
+    ]
+  },
+  {
+    "id": "p70",
+    "slug": "burgundy-pink-twin-girls-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة بنات سريرين نبيتي ووردي",
+      "en": "Burgundy & Pink Twin Girls Room"
+    },
+    "description": {
+      "ar": "غرفة بنات بسريرين منجدين نبيتي، مكتب بأدراج وردي، تسريحة، ودولاب أبيض بمقابض وردي.",
+      "en": "A girls room with two burgundy upholstered beds, a desk with pink drawers, a dresser and a white wardrobe with pink knobs."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع وردي ونبيتي",
+        "en": "White with pink and burgundy"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/burgundy-pink-twin-girls-room/burgundy-pink-twin-girls-room-1.jpg",
+      "/projects/burgundy-pink-twin-girls-room/burgundy-pink-twin-girls-room-2.jpg",
+      "/projects/burgundy-pink-twin-girls-room/burgundy-pink-twin-girls-room-3.jpg"
+    ]
+  },
+  {
+    "id": "p71",
+    "slug": "navy-twin-youth-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة شباب سريرين كحلي",
+      "en": "Navy Twin Youth Room"
+    },
+    "description": {
+      "ar": "غرفة شباب بسريرين بخلفية شرائح كحلي، كومودينو، ودولاب كحلي بمرآة وأدراج بلون الخشب.",
+      "en": "A youth room with two navy slatted beds, a nightstand and a navy mirrored wardrobe with wood-tone drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كحلي مع لون الخشب",
+        "en": "Navy with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/navy-twin-youth-room/navy-twin-youth-room-1.jpg",
+      "/projects/navy-twin-youth-room/navy-twin-youth-room-2.jpg"
+    ]
+  },
+  {
+    "id": "p72",
+    "slug": "navy-cane-twin-youth-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة شباب سريرين كحلي بخلفية خوص",
+      "en": "Navy Twin Room with Cane Headboards"
+    },
+    "description": {
+      "ar": "غرفة شباب بسريرين كحلي بخلفية خوص، كومودينو، ودولاب كحلي بمرآة وأدراج.",
+      "en": "A youth room with two navy beds with cane headboards, a nightstand and a navy mirrored wardrobe with drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كحلي مع خوص",
+        "en": "Navy with cane"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/navy-cane-twin-youth-room/navy-cane-twin-youth-room-1.jpg",
+      "/projects/navy-cane-twin-youth-room/navy-cane-twin-youth-room-2.jpg"
+    ]
+  },
+  {
+    "id": "p73",
+    "slug": "white-twin-youth-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة شباب سريرين أبيض",
+      "en": "White Twin Youth Room"
+    },
+    "description": {
+      "ar": "غرفة شباب بسريرين بخلفية شرائح بيضاء، كومودينو أبيض وخشب، ودولاب بمرآة وأدراج بلون الأرو.",
+      "en": "A youth room with two white slatted beds, a white-and-wood nightstand and a mirrored wardrobe with oak-tone drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع أرو",
+        "en": "White with oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-twin-youth-room/white-twin-youth-room-1.jpg",
+      "/projects/white-twin-youth-room/white-twin-youth-room-2.jpg"
+    ]
+  },
+  {
+    "id": "p74",
+    "slug": "white-storage-bed-pink-headboard",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "سرير أبيض بأدراج وخلفية وردي",
+      "en": "White Storage Bed with Pink Headboard"
+    },
+    "description": {
+      "ar": "سرير فردي أبيض بأدراج تخزين وسطح بيتفتح، وخلفية فيها أرفف ومخدات منجدة وردي.",
+      "en": "A white single bed with storage drawers and a lift-up top, and a headboard with shelves and pink upholstered panels."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع وردي",
+        "en": "White with pink"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-storage-bed-pink-headboard/white-storage-bed-pink-headboard-1.jpg",
+      "/projects/white-storage-bed-pink-headboard/white-storage-bed-pink-headboard-2.jpg",
+      "/projects/white-storage-bed-pink-headboard/white-storage-bed-pink-headboard-3.jpg",
+      "/projects/white-storage-bed-pink-headboard/white-storage-bed-pink-headboard-4.jpg"
+    ]
+  },
+  {
+    "id": "p75",
+    "slug": "grey-twin-youth-room",
+    "category": "kids-rooms",
+    "title": {
+      "ar": "غرفة شباب رمادي وأرو",
+      "en": "Grey & Oak Twin Youth Room"
+    },
+    "description": {
+      "ar": "غرفة شباب بسريرين رمادي، ودولاب رمادي بمرآة وأدراج بلون الأرو.",
+      "en": "A youth room with two grey beds and a grey mirrored wardrobe with oak-tone drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع أرو",
+        "en": "Grey with oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-twin-youth-room/grey-twin-youth-room-1.jpg"
+    ]
+  },
+  {
+    "id": "p76",
     "slug": "girls-room-twin-beds-vanity",
     "category": "kids-rooms",
     "title": {
@@ -962,7 +2817,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p28",
+    "id": "p77",
     "slug": "grey-bunk-bed-storage-stairs",
     "category": "kids-rooms",
     "title": {
@@ -1002,7 +2857,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p29",
+    "id": "p78",
     "slug": "oak-loft-bed-desk",
     "category": "kids-rooms",
     "title": {
@@ -1041,7 +2896,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p30",
+    "id": "p79",
     "slug": "twin-youth-room-grey",
     "category": "kids-rooms",
     "title": {
@@ -1078,7 +2933,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p31",
+    "id": "p80",
     "slug": "kids-room-study-desk",
     "category": "kids-rooms",
     "title": {
@@ -1115,7 +2970,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p32",
+    "id": "p81",
     "slug": "navy-twin-beds",
     "category": "kids-rooms",
     "title": {
@@ -1151,7 +3006,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p33",
+    "id": "p82",
     "slug": "upholstered-single-bed",
     "category": "kids-rooms",
     "title": {
@@ -1187,7 +3042,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p34",
+    "id": "p83",
     "slug": "twin-bed-youth-room",
     "category": "kids-rooms",
     "title": {
@@ -1218,46 +3073,15 @@ export const portfolioProjects: Project[] = [
     },
     "images": [
       "/projects/twin-bed-youth-room/twin-bed-youth-room-1.jpg",
-      "/projects/twin-bed-youth-room/twin-bed-youth-room-2.jpg"
+      "/projects/twin-bed-youth-room/twin-bed-youth-room-2.jpg",
+      "/projects/twin-bed-youth-room/twin-bed-youth-room-3.jpg",
+      "/projects/twin-bed-youth-room/twin-bed-youth-room-4.jpg",
+      "/projects/twin-bed-youth-room/twin-bed-youth-room-5.jpg",
+      "/projects/twin-bed-youth-room/twin-bed-youth-room-6.jpg"
     ]
   },
   {
-    "id": "p35",
-    "slug": "study-desk-velvet-chair",
-    "category": "kids-rooms",
-    "title": {
-      "ar": "مكتب بكرسي قطيفة",
-      "en": "Study Desk with Velvet Chair"
-    },
-    "description": {
-      "ar": "تصميم وتنفيذ مكتب بكرسي قطيفة بأعلى معايير الجودة والتفاصيل الفنية الدقيقة.",
-      "en": "Design and execution of Study Desk with Velvet Chair with the highest quality standards and meticulous technical details."
-    },
-    "specs": {
-      "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
-      },
-      "woodType": {
-        "ar": "متنوع (حسب متطلبات التصميم)",
-        "en": "Various (As per design requirements)"
-      },
-      "finish": {
-        "ar": "دهانات معالجة وعالية الجودة",
-        "en": "Treated and high-quality finishes"
-      },
-      "timeline": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      }
-    },
-    "images": [
-      "/projects/study-desk-velvet-chair/study-desk-velvet-chair-1.jpg",
-      "/projects/study-desk-velvet-chair/study-desk-velvet-chair-2.jpg"
-    ]
-  },
-  {
-    "id": "p36",
+    "id": "p84",
     "slug": "oak-single-bed-wardrobe",
     "category": "kids-rooms",
     "title": {
@@ -1291,63 +3115,29 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p37",
-    "slug": "study-desk-drawers",
-    "category": "kids-rooms",
-    "title": {
-      "ar": "مكتب بأدراج",
-      "en": "Study Desk with Drawers"
-    },
-    "description": {
-      "ar": "تصميم وتنفيذ مكتب بأدراج بأعلى معايير الجودة والتفاصيل الفنية الدقيقة.",
-      "en": "Design and execution of Study Desk with Drawers with the highest quality standards and meticulous technical details."
-    },
-    "specs": {
-      "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
-      },
-      "woodType": {
-        "ar": "متنوع (حسب متطلبات التصميم)",
-        "en": "Various (As per design requirements)"
-      },
-      "finish": {
-        "ar": "دهانات معالجة وعالية الجودة",
-        "en": "Treated and high-quality finishes"
-      },
-      "timeline": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      }
-    },
-    "images": [
-      "/projects/study-desk-drawers/study-desk-drawers-1.jpg"
-    ]
-  },
-  {
-    "id": "p38",
-    "slug": "cream-wardrobe-corner-shelving",
+    "id": "p85",
+    "slug": "maple-glass-door-dressing-wardrobes",
     "category": "dressing-rooms",
     "title": {
-      "ar": "دولاب كريمي بأرفف ركنة",
-      "en": "Cream Wardrobe with Corner Shelving"
+      "ar": "دواليب دريسنج خشب فاتح بأبواب زجاج",
+      "en": "Maple Dressing Wardrobes with Glass Doors"
     },
     "description": {
-      "ar": "تصميم وتنفيذ دولاب كريمي بأرفف ركنة بأعلى معايير الجودة والتفاصيل الفنية الدقيقة.",
-      "en": "Design and execution of Cream Wardrobe with Corner Shelving with the highest quality standards and meticulous technical details."
+      "ar": "دواليب دريسنج بلون خشب فاتح بأبواب زجاج فاميه، أدراج كتير، أرفف مفتوحة، شماعات، وإضاءة داخلية، مع دواليب علوية لحد السقف.",
+      "en": "Light maple dressing wardrobes with smoked-glass doors, plenty of drawers, open shelving, hanging rails and inner lighting, with upper cabinets up to the ceiling."
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب مصنع عالي الجودة مع زجاج",
+        "en": "High-quality engineered wood with glass"
       },
       "woodType": {
-        "ar": "متنوع (حسب متطلبات التصميم)",
-        "en": "Various (As per design requirements)"
+        "ar": "حسب التصميم",
+        "en": "As per design"
       },
       "finish": {
-        "ar": "دهانات معالجة وعالية الجودة",
-        "en": "Treated and high-quality finishes"
+        "ar": "خشب فاتح مع زجاج فاميه",
+        "en": "Light maple with smoked glass"
       },
       "timeline": {
         "ar": "تم التسليم",
@@ -1355,13 +3145,163 @@ export const portfolioProjects: Project[] = [
       }
     },
     "images": [
-      "/projects/cream-wardrobe-corner-shelving/cream-wardrobe-corner-shelving-1.jpg",
-      "/projects/cream-wardrobe-corner-shelving/cream-wardrobe-corner-shelving-2.jpg",
-      "/projects/cream-wardrobe-corner-shelving/cream-wardrobe-corner-shelving-3.jpg"
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-1.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-2.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-3.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-4.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-5.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-6.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-7.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-8.jpg",
+      "/projects/maple-glass-door-dressing-wardrobes/maple-glass-door-dressing-wardrobes-9.jpg"
     ]
   },
   {
-    "id": "p39",
+    "id": "p86",
+    "slug": "white-walnut-wardrobe-wall-mirror",
+    "category": "dressing-rooms",
+    "title": {
+      "ar": "حائط دواليب أبيض وجوز بمرايا",
+      "en": "White & Walnut Wardrobe Wall with Mirrors"
+    },
+    "description": {
+      "ar": "حائط دواليب من الأرض للسقف بلون أبيض لامع مع جوز: دولاب سحاب بمرآة، أرفف مفتوحة بلون الخشب، دولاب بأبواب زجاج، ودرج مقسم للإكسسوارات، مع دواليب علوية.",
+      "en": "A floor-to-ceiling wardrobe wall in glossy white and walnut: a mirrored sliding wardrobe, open wood-tone shelving, a glass-door cabinet and a divided accessories drawer, with upper cabinets."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض لامع مع جوز",
+        "en": "Glossy white with walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-walnut-wardrobe-wall-mirror/white-walnut-wardrobe-wall-mirror-1.jpg",
+      "/projects/white-walnut-wardrobe-wall-mirror/white-walnut-wardrobe-wall-mirror-2.jpg",
+      "/projects/white-walnut-wardrobe-wall-mirror/white-walnut-wardrobe-wall-mirror-3.jpg",
+      "/projects/white-walnut-wardrobe-wall-mirror/white-walnut-wardrobe-wall-mirror-4.jpg",
+      "/projects/white-walnut-wardrobe-wall-mirror/white-walnut-wardrobe-wall-mirror-5.jpg"
+    ]
+  },
+  {
+    "id": "p87",
+    "slug": "black-frame-glass-walk-in-closet",
+    "category": "dressing-rooms",
+    "title": {
+      "ar": "دريسنج زجاج بإطار أسود",
+      "en": "Black-Frame Glass Walk-In Closet"
+    },
+    "description": {
+      "ar": "دريسنج بأبواب زجاج فاميه بإطار ألومنيوم أسود على شكل حرف L.",
+      "en": "An L-shaped walk-in closet with smoked-glass doors in black aluminium frames."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "زجاج فاميه مع أسود",
+        "en": "Smoked glass with black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/black-frame-glass-walk-in-closet/black-frame-glass-walk-in-closet-1.jpg"
+    ]
+  },
+  {
+    "id": "p88",
+    "slug": "beige-wardrobe-walnut-bench-nook",
+    "category": "dressing-rooms",
+    "title": {
+      "ar": "دولاب بيج بركنة قعدة جوز",
+      "en": "Beige Wardrobe with Walnut Bench Nook"
+    },
+    "description": {
+      "ar": "دولاب بيج من الأرض للسقف مع ركنة جوز فيها شماعات وقعدة منجدة وأرفف للجزم.",
+      "en": "A floor-to-ceiling beige wardrobe with a walnut nook holding coat hooks, an upholstered bench and shoe shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع جوز",
+        "en": "Beige with walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-wardrobe-walnut-bench-nook/beige-wardrobe-walnut-bench-nook-1.jpg"
+    ]
+  },
+  {
+    "id": "p89",
+    "slug": "walnut-glass-wardrobe-unit",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ جوز بدواليب زجاج بإضاءة",
+      "en": "Walnut Kitchen with Lit Glass Cabinets"
+    },
+    "description": {
+      "ar": "مطبخ جوز بكاونتر بشرائح خشب طولية وإضاءة مخفية، دواليب بأبواب زجاج فاميه بإطار أسود وإضاءة داخلية، أرفف مفتوحة، أدراج، ودواليب علوية لحد السقف. الصور فيها مرحلة التركيب.",
+      "en": "A walnut kitchen with a slatted-wood counter and hidden lighting, black-framed smoked-glass cabinets with inner lighting, open shelving, drawers and upper cabinets up to the ceiling. The photos include the installation stage."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة مع زجاج",
+        "en": "High-quality moisture-resistant engineered wood with glass"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز مع زجاج فاميه وأسود",
+        "en": "Walnut with smoked glass and black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-glass-wardrobe-unit/walnut-glass-wardrobe-unit-1.jpg",
+      "/projects/walnut-glass-wardrobe-unit/walnut-glass-wardrobe-unit-2.jpg",
+      "/projects/walnut-glass-wardrobe-unit/walnut-glass-wardrobe-unit-3.jpg",
+      "/projects/walnut-glass-wardrobe-unit/walnut-glass-wardrobe-unit-4.jpg",
+      "/projects/walnut-glass-wardrobe-unit/walnut-glass-wardrobe-unit-5.jpg"
+    ]
+  },
+  {
+    "id": "p90",
     "slug": "glass-door-wardrobe-led",
     "category": "dressing-rooms",
     "title": {
@@ -1391,12 +3331,162 @@ export const portfolioProjects: Project[] = [
       }
     },
     "images": [
-      "/projects/glass-door-wardrobe-led/glass-door-wardrobe-led-1.jpg",
-      "/projects/glass-door-wardrobe-led/glass-door-wardrobe-led-2.jpg"
+      "/projects/glass-door-wardrobe-led/glass-door-wardrobe-led-1.jpg"
     ]
   },
   {
-    "id": "p40",
+    "id": "p91",
+    "slug": "oak-walk-in-dressing-room",
+    "category": "dressing-rooms",
+    "title": {
+      "ar": "غرفة دريسنج أرو",
+      "en": "Oak Walk-In Dressing Room"
+    },
+    "description": {
+      "ar": "غرفة دريسنج على شكل حرف U بقشرة أرو طبيعي، فيها شماعات على مستويين، أرفف مفتوحة، أدراج، وأدراج سحب مقسمة للإكسسوارات والكرافتات.",
+      "en": "A U-shaped walk-in dressing room in natural oak veneer, with double-height hanging rails, open shelving, drawers and pull-out trays divided for accessories and ties."
+    },
+    "specs": {
+      "materials": {
+        "ar": "قشرة أرو طبيعي على خشب مصنع",
+        "en": "Natural oak veneer on engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "لون الخشب الطبيعي",
+        "en": "Natural wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-walk-in-dressing-room/oak-walk-in-dressing-room-1.jpg",
+      "/projects/oak-walk-in-dressing-room/oak-walk-in-dressing-room-2.jpg",
+      "/projects/oak-walk-in-dressing-room/oak-walk-in-dressing-room-3.jpg",
+      "/projects/oak-walk-in-dressing-room/oak-walk-in-dressing-room-4.jpg",
+      "/projects/oak-walk-in-dressing-room/oak-walk-in-dressing-room-5.jpg",
+      "/projects/oak-walk-in-dressing-room/oak-walk-in-dressing-room-6.jpg",
+      "/projects/oak-walk-in-dressing-room/oak-walk-in-dressing-room-7.jpg"
+    ]
+  },
+  {
+    "id": "p92",
+    "slug": "grey-panel-corner-wardrobe",
+    "category": "dressing-rooms",
+    "title": {
+      "ar": "دولاب ركنة رمادي بأدراج بيضاء",
+      "en": "Grey Panel Corner Wardrobe"
+    },
+    "description": {
+      "ar": "دولاب ركنة بأبواب سحاب بتشطيب رمادي مُحبَّب وإطار أبيض، فيه عمود أرفف مفتوح ووحدة ٦ أدراج بيضاء بمقابض غاطسة.",
+      "en": "A corner wardrobe with textured grey sliding doors in a white frame, an open shelving column and a six-drawer white unit with recessed handles."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبواب رمادي مُحبَّب مع أبيض",
+        "en": "Textured grey doors with white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-panel-corner-wardrobe/grey-panel-corner-wardrobe-1.jpg",
+      "/projects/grey-panel-corner-wardrobe/grey-panel-corner-wardrobe-2.jpg",
+      "/projects/grey-panel-corner-wardrobe/grey-panel-corner-wardrobe-3.jpg",
+      "/projects/grey-panel-corner-wardrobe/grey-panel-corner-wardrobe-4.jpg",
+      "/projects/grey-panel-corner-wardrobe/grey-panel-corner-wardrobe-5.jpg",
+      "/projects/grey-panel-corner-wardrobe/grey-panel-corner-wardrobe-6.jpg",
+      "/projects/grey-panel-corner-wardrobe/grey-panel-corner-wardrobe-7.jpg"
+    ]
+  },
+  {
+    "id": "p93",
+    "slug": "white-open-dressing-room",
+    "category": "dressing-rooms",
+    "title": {
+      "ar": "دريسنج مفتوح أبيض",
+      "en": "White Open Dressing Room"
+    },
+    "description": {
+      "ar": "دريسنج مفتوح على شكل حرف L باللون الأبيض، فيه أرفف ركنة، شماعات، وحدة أدراج، سلال سحب للتخزين، ومرآة بإضاءة LED.",
+      "en": "An L-shaped open dressing room in white, with corner shelving, hanging rails, a drawer unit, pull-out storage baskets and an LED-lit mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-open-dressing-room/white-open-dressing-room-1.jpg",
+      "/projects/white-open-dressing-room/white-open-dressing-room-2.jpg",
+      "/projects/white-open-dressing-room/white-open-dressing-room-3.jpg",
+      "/projects/white-open-dressing-room/white-open-dressing-room-4.jpg"
+    ]
+  },
+  {
+    "id": "p94",
+    "slug": "grey-walk-in-closet",
+    "category": "dressing-rooms",
+    "title": {
+      "ar": "دريسنج رمادي",
+      "en": "Grey Walk-In Closet"
+    },
+    "description": {
+      "ar": "دريسنج على شكل حرف U بتشطيب خشبي رمادي، فيه أرفف، شماعات، ووحدة أدراج في المنتصف.",
+      "en": "A U-shaped walk-in closet in a grey wood-grain finish, with shelving, hanging space and a central drawer unit."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي بعروق خشب",
+        "en": "Grey wood grain"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-walk-in-closet/grey-walk-in-closet-1.jpg"
+    ]
+  },
+  {
+    "id": "p95",
     "slug": "sliding-mirror-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1432,7 +3522,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p41",
+    "id": "p96",
     "slug": "grey-sliding-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1469,7 +3559,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p42",
+    "id": "p97",
     "slug": "fluted-white-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1505,7 +3595,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p43",
+    "id": "p98",
     "slug": "oak-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1540,7 +3630,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p44",
+    "id": "p99",
     "slug": "oak-sliding-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1575,7 +3665,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p45",
+    "id": "p100",
     "slug": "navy-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1610,7 +3700,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p46",
+    "id": "p101",
     "slug": "white-wardrobe-oak-interior",
     "category": "dressing-rooms",
     "title": {
@@ -1645,7 +3735,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p47",
+    "id": "p102",
     "slug": "grooved-oak-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1679,7 +3769,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p48",
+    "id": "p103",
     "slug": "built-in-oak-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1713,7 +3803,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p49",
+    "id": "p104",
     "slug": "black-frame-glass-wardrobe",
     "category": "dressing-rooms",
     "title": {
@@ -1747,7 +3837,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p50",
+    "id": "p105",
     "slug": "wardrobe-side-shelves",
     "category": "dressing-rooms",
     "title": {
@@ -1781,7 +3871,1175 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p51",
+    "id": "p106",
+    "slug": "floating-white-tv-unit-walnut-slats",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون معلقة بيضاء بشرائح جوز",
+      "en": "Floating White TV Unit with Walnut Slats"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون معلقة بيضاء بأدراج، مع حائط شرائح خشب جوز طولية ورف خشب جانبي.",
+      "en": "A floating white TV unit with drawers, beside a wall of vertical walnut slats and a wooden side shelf."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع جوز",
+        "en": "White with walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/floating-white-tv-unit-walnut-slats/floating-white-tv-unit-walnut-slats-1.jpg",
+      "/projects/floating-white-tv-unit-walnut-slats/floating-white-tv-unit-walnut-slats-2.jpg"
+    ]
+  },
+  {
+    "id": "p107",
+    "slug": "white-black-tv-unit-stone-wall",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون أبيض وأسود",
+      "en": "White & Black TV Unit"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون بيضاء برف مفتوح وضلف سوداء على رجول، قدام حائط حجر ديكور.",
+      "en": "A white TV unit with an open shelf and black doors on legs, in front of a stone feature wall."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع أسود",
+        "en": "White with black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-black-tv-unit-stone-wall/white-black-tv-unit-stone-wall-1.jpg"
+    ]
+  },
+  {
+    "id": "p108",
+    "slug": "teal-corner-sofa-beige-armchairs",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة قطيفة بترولي بفوتيهات بيج",
+      "en": "Teal Velvet Corner Sofa with Beige Armchairs"
+    },
+    "description": {
+      "ar": "ركنة قطيفة بترولي على شكل حرف L مع فوتيهين بيج وترابيزة بيضاء، في ليفينج بحائط حجر ديكور.",
+      "en": "A teal velvet L-shaped corner sofa with two beige armchairs and a white coffee table, in a living room with a stone feature wall."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قطيفة بترولي مع بيج",
+        "en": "Teal velvet with beige"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/teal-corner-sofa-beige-armchairs/teal-corner-sofa-beige-armchairs-1.jpg",
+      "/projects/teal-corner-sofa-beige-armchairs/teal-corner-sofa-beige-armchairs-2.jpg"
+    ]
+  },
+  {
+    "id": "p109",
+    "slug": "dark-teal-velvet-l-sofa",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة قطيفة بترولي غامق",
+      "en": "Dark Teal Velvet L-Shaped Sofa"
+    },
+    "description": {
+      "ar": "ركنة على شكل حرف L بقطيفة بترولي غامق بشيزلونج فيه صندوق تخزين ومخدات بنفس اللون.",
+      "en": "A dark teal velvet L-shaped sofa with a storage chaise and matching cushions."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قطيفة بترولي غامق",
+        "en": "Dark teal velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/dark-teal-velvet-l-sofa/dark-teal-velvet-l-sofa-1.jpg",
+      "/projects/dark-teal-velvet-l-sofa/dark-teal-velvet-l-sofa-2.jpg"
+    ]
+  },
+  {
+    "id": "p110",
+    "slug": "backlit-fluted-tv-wall-gold-unit",
+    "category": "tv-units",
+    "title": {
+      "ar": "حائط تلفزيون مضلع بإضاءة ووحدة دهبي",
+      "en": "Backlit Fluted TV Wall with Gold Unit"
+    },
+    "description": {
+      "ar": "حائط تلفزيون بتجاليد مضلعة وبانل معلق للشاشة بإضاءة مخفية حواليه، مع وحدة تلفزيون واطية بلون دهبي شامبين بأدراج ومقابض ديكور.",
+      "en": "A TV wall with fluted cladding and a floating screen panel with hidden lighting around it, above a low champagne-gold TV unit with drawers and decorative handles."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مضلع مع دهبي شامبين",
+        "en": "Fluted beige with champagne gold"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/backlit-fluted-tv-wall-gold-unit/backlit-fluted-tv-wall-gold-unit-1.jpg",
+      "/projects/backlit-fluted-tv-wall-gold-unit/backlit-fluted-tv-wall-gold-unit-2.jpg",
+      "/projects/backlit-fluted-tv-wall-gold-unit/backlit-fluted-tv-wall-gold-unit-3.jpg"
+    ]
+  },
+  {
+    "id": "p111",
+    "slug": "white-textured-tv-unit-gold-handles",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون بيضاء مزخرفة بمقابض دهبي",
+      "en": "White Textured TV Unit with Gold Handles"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون بيضاء بواجهة بنقشة مايلة بارزة، أدراج وضلفة قلابة، مقابض دهبي على شكل معين، ورجول بأطراف دهبي.",
+      "en": "A white TV unit with a raised diagonal pattern on the front, drawers and a drop-down door, gold diamond-shaped handles and gold-tipped legs."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع دهبي",
+        "en": "White with gold"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-textured-tv-unit-gold-handles/white-textured-tv-unit-gold-handles-1.jpg",
+      "/projects/white-textured-tv-unit-gold-handles/white-textured-tv-unit-gold-handles-2.jpg",
+      "/projects/white-textured-tv-unit-gold-handles/white-textured-tv-unit-gold-handles-3.jpg"
+    ]
+  },
+  {
+    "id": "p112",
+    "slug": "walnut-marble-tv-wall-led",
+    "category": "tv-units",
+    "title": {
+      "ar": "حائط تلفزيون جوز ورخام بإضاءة",
+      "en": "Walnut & Marble TV Wall with LED"
+    },
+    "description": {
+      "ar": "حائط تلفزيون بتجاليد خشب جوز وشرائح طولية بإضاءة مخفية، حشوة في النص بشكل الرخام الأبيض مع شرائط إضاءة LED، مكعبات أرفف بيضاء، ووحدة تلفزيون معلقة بواجهة بيضاء مضلعة وسطح جوز.",
+      "en": "A TV wall with walnut panelling and vertical slats with hidden lighting, a white marble-effect centre panel with LED strips, white cube shelves and a floating TV unit with a white fluted front and a walnut top."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مع ألواح بشكل الرخام",
+        "en": "High-quality engineered wood with marble-effect panels"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز مع أبيض رخامي",
+        "en": "Walnut with white marble effect"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-marble-tv-wall-led/walnut-marble-tv-wall-led-1.jpg",
+      "/projects/walnut-marble-tv-wall-led/walnut-marble-tv-wall-led-2.jpg",
+      "/projects/walnut-marble-tv-wall-led/walnut-marble-tv-wall-led-3.jpg"
+    ]
+  },
+  {
+    "id": "p113",
+    "slug": "rustic-plank-tv-wall",
+    "category": "tv-units",
+    "title": {
+      "ar": "حائط تلفزيون بألواح خشب ريفي",
+      "en": "Rustic Plank TV Wall"
+    },
+    "description": {
+      "ar": "حائط تلفزيون بألواح خشب بدرجات مختلفة بطابع ريفي، مع وحدة معلقة وأرفف جانبية.",
+      "en": "A TV wall clad in rustic wood planks in mixed tones, with a floating unit and side shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "خشب ريفي بدرجات",
+        "en": "Rustic mixed wood tones"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/rustic-plank-tv-wall/rustic-plank-tv-wall-1.jpg",
+      "/projects/rustic-plank-tv-wall/rustic-plank-tv-wall-2.jpg"
+    ]
+  },
+  {
+    "id": "p114",
+    "slug": "dark-wood-panel-tv-wall",
+    "category": "tv-units",
+    "title": {
+      "ar": "حائط تلفزيون بتجاليد خشب غامق",
+      "en": "Dark Wood Panelled TV Wall"
+    },
+    "description": {
+      "ar": "حائط تلفزيون بتجاليد خشب غامق من الأرض للسقف، مع وحدة تلفزيون أبيض وخشب بأدراج.",
+      "en": "A floor-to-ceiling dark wood panelled TV wall with a white and wood TV unit with drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "خشب غامق مع أبيض",
+        "en": "Dark wood with white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/dark-wood-panel-tv-wall/dark-wood-panel-tv-wall-1.jpg"
+    ]
+  },
+  {
+    "id": "p115",
+    "slug": "white-wood-floating-tv-unit",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون معلقة بمستويين",
+      "en": "Two-Level Floating TV Unit"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون معلقة بمستويين: سطح خشب ووحدة بيضاء بأدراج.",
+      "en": "A two-level floating TV unit with a wooden shelf and a white drawer unit."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع لون الخشب",
+        "en": "White with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-wood-floating-tv-unit/white-wood-floating-tv-unit-1.jpg"
+    ]
+  },
+  {
+    "id": "p116",
+    "slug": "mahogany-tv-unit-drawers",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون ماهوجني بأدراج",
+      "en": "Mahogany TV Unit with Drawers"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون بلون ماهوجني برف مفتوح ودرجين.",
+      "en": "A mahogany-tone TV unit with an open shelf and two drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "ماهوجني",
+        "en": "Mahogany tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mahogany-tv-unit-drawers/mahogany-tv-unit-drawers-1.jpg"
+    ]
+  },
+  {
+    "id": "p117",
+    "slug": "low-dark-wood-tv-unit",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون واطية خشب غامق",
+      "en": "Low Dark Wood TV Unit"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون واطية بلون خشب غامق برفين مفتوحين وأدراج.",
+      "en": "A low dark wood TV unit with two open shelves and drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "خشب غامق",
+        "en": "Dark wood"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/low-dark-wood-tv-unit/low-dark-wood-tv-unit-1.jpg"
+    ]
+  },
+  {
+    "id": "p118",
+    "slug": "grey-l-sofa-oak-coffee-table",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة رمادي بترابيزة أرو",
+      "en": "Grey L-Shaped Sofa with Oak Coffee Table"
+    },
+    "description": {
+      "ar": "ركنة رمادي على شكل حرف L بصندوق تخزين، مع ترابيزة أرو بأدراج من الناحيتين.",
+      "en": "A grey L-shaped sofa with built-in storage and an oak coffee table with drawers on both sides."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع تنجيد قماش",
+        "en": "Solid-wood frame, high-density foam and fabric upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش رمادي مع أرو",
+        "en": "Grey fabric with oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-l-sofa-oak-coffee-table/grey-l-sofa-oak-coffee-table-1.jpg",
+      "/projects/grey-l-sofa-oak-coffee-table/grey-l-sofa-oak-coffee-table-2.jpg",
+      "/projects/grey-l-sofa-oak-coffee-table/grey-l-sofa-oak-coffee-table-3.jpg",
+      "/projects/grey-l-sofa-oak-coffee-table/grey-l-sofa-oak-coffee-table-4.jpg",
+      "/projects/grey-l-sofa-oak-coffee-table/grey-l-sofa-oak-coffee-table-5.jpg"
+    ]
+  },
+  {
+    "id": "p119",
+    "slug": "oak-tv-unit-drawers",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون أرو بأدراج",
+      "en": "Oak TV Unit with Drawers"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون أرو بأدراج ورف مفتوح على رجول خشب.",
+      "en": "An oak TV unit with drawers and an open shelf on wooden legs."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-tv-unit-drawers/oak-tv-unit-drawers-1.jpg",
+      "/projects/oak-tv-unit-drawers/oak-tv-unit-drawers-2.jpg",
+      "/projects/oak-tv-unit-drawers/oak-tv-unit-drawers-3.jpg"
+    ]
+  },
+  {
+    "id": "p120",
+    "slug": "blue-grey-l-sofa-bed",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة سرير أزرق رمادي",
+      "en": "Blue-Grey L-Shaped Sofa Bed"
+    },
+    "description": {
+      "ar": "ركنة على شكل حرف L بلون أزرق رمادي بتتحول لسرير وفيها صندوق تخزين، مع ترابيزتين دائريتين.",
+      "en": "A blue-grey L-shaped sofa that converts into a bed, with built-in storage and two round coffee tables."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع تنجيد قماش",
+        "en": "Solid-wood frame, high-density foam and fabric upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش أزرق رمادي",
+        "en": "Blue-grey fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/blue-grey-l-sofa-bed/blue-grey-l-sofa-bed-1.jpg",
+      "/projects/blue-grey-l-sofa-bed/blue-grey-l-sofa-bed-2.jpg"
+    ]
+  },
+  {
+    "id": "p121",
+    "slug": "taupe-u-shaped-corner-sofa",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة يو بيج غامق",
+      "en": "Taupe U-Shaped Corner Sofa"
+    },
+    "description": {
+      "ar": "ركنة كبيرة على شكل حرف U بلون بيج غامق مع مخدات منت ووردي، شيزلونج بيتسحب، وترابيزة دائرية.",
+      "en": "A large taupe U-shaped corner sofa with mint and rose cushions, a pull-out chaise and a round coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع تنجيد قماش",
+        "en": "Solid-wood frame, high-density foam and fabric upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش بيج غامق",
+        "en": "Taupe fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/taupe-u-shaped-corner-sofa/taupe-u-shaped-corner-sofa-1.jpg",
+      "/projects/taupe-u-shaped-corner-sofa/taupe-u-shaped-corner-sofa-2.jpg",
+      "/projects/taupe-u-shaped-corner-sofa/taupe-u-shaped-corner-sofa-3.jpg",
+      "/projects/taupe-u-shaped-corner-sofa/taupe-u-shaped-corner-sofa-4.jpg",
+      "/projects/taupe-u-shaped-corner-sofa/taupe-u-shaped-corner-sofa-5.jpg",
+      "/projects/taupe-u-shaped-corner-sofa/taupe-u-shaped-corner-sofa-6.jpg"
+    ]
+  },
+  {
+    "id": "p122",
+    "slug": "blue-beige-living-set",
+    "category": "living-sets",
+    "title": {
+      "ar": "أنتريه أزرق وبيج",
+      "en": "Blue & Beige Living Set"
+    },
+    "description": {
+      "ar": "أنتريه بكنب أزرق وبيج بتنجيد مضلع، فوتيه أزرق، وترابيزة دائرية بيضاء.",
+      "en": "A living set with blue and beige channel-tufted sofas, a blue armchair and a round white coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع تنجيد قماش",
+        "en": "Solid-wood frame, high-density foam and fabric upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش أزرق وبيج",
+        "en": "Blue and beige fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/blue-beige-living-set/blue-beige-living-set-1.jpg",
+      "/projects/blue-beige-living-set/blue-beige-living-set-2.jpg",
+      "/projects/blue-beige-living-set/blue-beige-living-set-3.jpg"
+    ]
+  },
+  {
+    "id": "p123",
+    "slug": "mint-scalloped-living-set",
+    "category": "living-sets",
+    "title": {
+      "ar": "أنتريه منت بظهر مضلع",
+      "en": "Mint Scalloped Living Set"
+    },
+    "description": {
+      "ar": "أنتريه منت بظهر مضلع على شكل صدف، فوتيهات، وترابيزة خشب بدرج.",
+      "en": "A mint living set with scalloped channel-tufted backs, armchairs and a wooden coffee table with a drawer."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع تنجيد قماش",
+        "en": "Solid-wood frame, high-density foam and fabric upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش منت مع خشب",
+        "en": "Mint fabric with wood"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mint-scalloped-living-set/mint-scalloped-living-set-1.jpg",
+      "/projects/mint-scalloped-living-set/mint-scalloped-living-set-2.jpg",
+      "/projects/mint-scalloped-living-set/mint-scalloped-living-set-3.jpg",
+      "/projects/mint-scalloped-living-set/mint-scalloped-living-set-4.jpg"
+    ]
+  },
+  {
+    "id": "p124",
+    "slug": "oak-floating-tv-unit-cane",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون معلقة خشب بأبواب خوص",
+      "en": "Oak Floating TV Unit with Cane Doors"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون معلقة بلون الخشب بأبواب خوص، مع أرفف حائط بنفس اللون.",
+      "en": "A floating oak-tone TV unit with cane-panel doors and matching wall shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "لون الخشب مع خوص",
+        "en": "Wood tone with cane"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-floating-tv-unit-cane/oak-floating-tv-unit-cane-1.jpg",
+      "/projects/oak-floating-tv-unit-cane/oak-floating-tv-unit-cane-2.jpg"
+    ]
+  },
+  {
+    "id": "p125",
+    "slug": "white-oak-floating-tv-unit",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون معلقة أبيض وخشب",
+      "en": "White & Oak Floating TV Unit"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون معلقة بأدراج بيضاء وجزء مفتوح بلون الخشب.",
+      "en": "A floating TV unit with white drawers and an open wood-tone section."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع لون الخشب",
+        "en": "White with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-oak-floating-tv-unit/white-oak-floating-tv-unit-1.jpg",
+      "/projects/white-oak-floating-tv-unit/white-oak-floating-tv-unit-2.jpg"
+    ]
+  },
+  {
+    "id": "p126",
+    "slug": "curved-tv-unit-drawers",
+    "category": "tv-units",
+    "title": {
+      "ar": "وحدة تلفزيون بأطراف مقوسة",
+      "en": "Curved TV Unit with Drawers"
+    },
+    "description": {
+      "ar": "وحدة تلفزيون بأطراف مقوسة وأدراج بيضاء بمقابض دهبي.",
+      "en": "A TV unit with curved ends and white drawers with gold handles."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع أبيض",
+        "en": "Beige with white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/curved-tv-unit-drawers/curved-tv-unit-drawers-1.jpg",
+      "/projects/curved-tv-unit-drawers/curved-tv-unit-drawers-2.jpg"
+    ]
+  },
+  {
+    "id": "p127",
+    "slug": "classic-white-tufted-salon",
+    "category": "living-sets",
+    "title": {
+      "ar": "صالون كلاسيك أبيض كابيتونيه",
+      "en": "Classic White Tufted Salon"
+    },
+    "description": {
+      "ar": "صالون كلاسيك بخشب محفور غامق وتنجيد أبيض كابيتونيه: كنبة، فوتيهات، وترابيزة بسطح رخامي أسود.",
+      "en": "A classic salon with dark carved-wood frames and white tufted upholstery: a sofa, armchairs and a black marble-top coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "زان",
+        "en": "Beech"
+      },
+      "finish": {
+        "ar": "خشب غامق مع تنجيد أبيض",
+        "en": "Dark wood with white upholstery"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/classic-white-tufted-salon/classic-white-tufted-salon-1.jpg",
+      "/projects/classic-white-tufted-salon/classic-white-tufted-salon-2.jpg",
+      "/projects/classic-white-tufted-salon/classic-white-tufted-salon-3.jpg",
+      "/projects/classic-white-tufted-salon/classic-white-tufted-salon-4.jpg"
+    ]
+  },
+  {
+    "id": "p128",
+    "slug": "emerald-sofa-wingback-chairs",
+    "category": "living-sets",
+    "title": {
+      "ar": "أنتريه زيتي بفوتيهات بيج",
+      "en": "Emerald Sofa with Wingback Chairs"
+    },
+    "description": {
+      "ar": "أنتريه بكنبة قطيفة زيتي بظهر كابيتونيه، فوتيهين بيج بظهر عالي، وترابيزة خشب.",
+      "en": "A living set with an emerald velvet tufted sofa, two beige wingback armchairs and a wooden coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قطيفة زيتي وبيج",
+        "en": "Emerald and beige velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/emerald-sofa-wingback-chairs/emerald-sofa-wingback-chairs-1.jpg"
+    ]
+  },
+  {
+    "id": "p129",
+    "slug": "blush-pink-chesterfield-living-set",
+    "category": "living-sets",
+    "title": {
+      "ar": "أنتريه وردي تشسترفيلد",
+      "en": "Blush Pink Chesterfield Living Set"
+    },
+    "description": {
+      "ar": "أنتريه وردي فاتح بتنجيد تشسترفيلد كابيتونيه، فوتيه مورد، وترابيزة بيضاء.",
+      "en": "A blush-pink Chesterfield living set with tufted upholstery, a floral armchair and a white coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قطيفة وردي",
+        "en": "Blush pink velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/blush-pink-chesterfield-living-set/blush-pink-chesterfield-living-set-1.jpg"
+    ]
+  },
+  {
+    "id": "p130",
+    "slug": "navy-wood-frame-living-set",
+    "category": "living-sets",
+    "title": {
+      "ar": "أنتريه كحلي بإطار خشب",
+      "en": "Navy Wood-Frame Living Set"
+    },
+    "description": {
+      "ar": "أنتريه بكنبة وفوتيه بإطار خشب ظاهر ومراتب قطيفة كحلي.",
+      "en": "A living set with a sofa and armchair on exposed wooden frames with navy velvet cushions."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "خشب طبيعي مع قطيفة كحلي",
+        "en": "Natural wood with navy velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/navy-wood-frame-living-set/navy-wood-frame-living-set-1.jpg"
+    ]
+  },
+  {
+    "id": "p131",
+    "slug": "beige-corner-sofa-ottomans",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة بيج ببوفات",
+      "en": "Beige Corner Sofa with Ottomans"
+    },
+    "description": {
+      "ar": "ركنة كبيرة على شكل حرف L بقماش بيج، مع بوفين ومخدات نبيتي وبيج.",
+      "en": "A large L-shaped corner sofa in beige fabric, with two ottomans and burgundy and beige cushions."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش بيج",
+        "en": "Beige fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-corner-sofa-ottomans/beige-corner-sofa-ottomans-1.jpg",
+      "/projects/beige-corner-sofa-ottomans/beige-corner-sofa-ottomans-2.jpg",
+      "/projects/beige-corner-sofa-ottomans/beige-corner-sofa-ottomans-3.jpg",
+      "/projects/beige-corner-sofa-ottomans/beige-corner-sofa-ottomans-4.jpg",
+      "/projects/beige-corner-sofa-ottomans/beige-corner-sofa-ottomans-5.jpg"
+    ]
+  },
+  {
+    "id": "p132",
+    "slug": "charcoal-u-shaped-sofa-storage",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة يو فحمي بتخزين",
+      "en": "Charcoal U-Shaped Sofa with Storage"
+    },
+    "description": {
+      "ar": "ركنة كبيرة على شكل حرف U بلون فحمي، بشيزلونج بصندوق تخزين بيتفتح وطرف دائري.",
+      "en": "A large charcoal U-shaped sofa with a lift-up storage chaise and a rounded end."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش فحمي",
+        "en": "Charcoal fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/charcoal-u-shaped-sofa-storage/charcoal-u-shaped-sofa-storage-1.jpg",
+      "/projects/charcoal-u-shaped-sofa-storage/charcoal-u-shaped-sofa-storage-2.jpg",
+      "/projects/charcoal-u-shaped-sofa-storage/charcoal-u-shaped-sofa-storage-3.jpg",
+      "/projects/charcoal-u-shaped-sofa-storage/charcoal-u-shaped-sofa-storage-4.jpg"
+    ]
+  },
+  {
+    "id": "p133",
+    "slug": "cream-u-shaped-corner-sofa",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة يو كريمي",
+      "en": "Cream U-Shaped Corner Sofa"
+    },
+    "description": {
+      "ar": "ركنة على شكل حرف U بلون كريمي مع ترابيزة بنفس اللون.",
+      "en": "A cream U-shaped corner sofa with a matching coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش كريمي",
+        "en": "Cream fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-u-shaped-corner-sofa/cream-u-shaped-corner-sofa-1.jpg",
+      "/projects/cream-u-shaped-corner-sofa/cream-u-shaped-corner-sofa-2.jpg",
+      "/projects/cream-u-shaped-corner-sofa/cream-u-shaped-corner-sofa-3.jpg",
+      "/projects/cream-u-shaped-corner-sofa/cream-u-shaped-corner-sofa-4.jpg"
+    ]
+  },
+  {
+    "id": "p134",
+    "slug": "green-black-corner-sofa-storage",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة أخضر وأسود بتخزين",
+      "en": "Green & Black Corner Sofa with Storage"
+    },
+    "description": {
+      "ar": "ركنة أخضر وأسود بصندوق تخزين بيتفتح، ترابيزات جانبية، وترابيزة بسطح زجاج.",
+      "en": "A green and black corner sofa with lift-up storage, side tables and a glass-top coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش أخضر مع أسود",
+        "en": "Green fabric with black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/green-black-corner-sofa-storage/green-black-corner-sofa-storage-1.jpg",
+      "/projects/green-black-corner-sofa-storage/green-black-corner-sofa-storage-2.jpg"
+    ]
+  },
+  {
+    "id": "p135",
+    "slug": "teal-quilted-u-sofa-recliner",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة يو تركواز بظهر مبطن وكرسي ريكلاينر",
+      "en": "Teal Quilted U-Sofa with Recliner"
+    },
+    "description": {
+      "ar": "ركنة على شكل حرف U بلون تركواز رمادي بظهر مبطن، بصندوق تخزين، وكرسي ريكلاينر.",
+      "en": "A teal-grey U-shaped sofa with a quilted back, built-in storage and a matching recliner."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قماش تركواز رمادي",
+        "en": "Teal-grey fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/teal-quilted-u-sofa-recliner/teal-quilted-u-sofa-recliner-1.jpg",
+      "/projects/teal-quilted-u-sofa-recliner/teal-quilted-u-sofa-recliner-2.jpg"
+    ]
+  },
+  {
+    "id": "p136",
+    "slug": "grey-tufted-chesterfield-corner-sofa",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة تشسترفيلد رمادي",
+      "en": "Grey Tufted Chesterfield Corner Sofa"
+    },
+    "description": {
+      "ar": "ركنة رمادي بتنجيد تشسترفيلد كابيتونيه ومسامير ديكور، مع ترابيزة خشب.",
+      "en": "A grey Chesterfield corner sofa with button tufting and stud detailing, with a wooden coffee table."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قطيفة رمادي",
+        "en": "Grey velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-tufted-chesterfield-corner-sofa/grey-tufted-chesterfield-corner-sofa-1.jpg",
+      "/projects/grey-tufted-chesterfield-corner-sofa/grey-tufted-chesterfield-corner-sofa-2.jpg"
+    ]
+  },
+  {
+    "id": "p137",
+    "slug": "navy-sofa-bed-chaise",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة سرير كحلي بشيزلونج",
+      "en": "Navy Corner Sofa Bed with Chaise"
+    },
+    "description": {
+      "ar": "ركنة كحلي قطيفة بشيزلونج بتتحول لسرير، بصندوق تخزين، ومخدات حمراء.",
+      "en": "A navy velvet corner sofa with a chaise that converts into a bed, built-in storage and red cushions."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قطيفة كحلي",
+        "en": "Navy velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/navy-sofa-bed-chaise/navy-sofa-bed-chaise-1.jpg"
+    ]
+  },
+  {
+    "id": "p138",
+    "slug": "dark-green-velvet-corner-sofa",
+    "category": "l-shaped-sofas",
+    "title": {
+      "ar": "ركنة قطيفة أخضر غامق",
+      "en": "Dark Green Velvet Corner Sofa"
+    },
+    "description": {
+      "ar": "ركنة قطيفة أخضر غامق بظهر مضلع، مع بوفات بنفس اللون، في ليفينج بحائط ديكور هندسي.",
+      "en": "A dark-green velvet corner sofa with a channel-tufted back and matching ottomans, in a living room with a geometric feature wall."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب طبيعي وإسفنج عالي الكثافة مع قماش قطيفة",
+        "en": "Solid-wood frame, high-density foam and velvet upholstery"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "قطيفة أخضر غامق",
+        "en": "Dark green velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/dark-green-velvet-corner-sofa/dark-green-velvet-corner-sofa-1.jpg"
+    ]
+  },
+  {
+    "id": "p139",
     "slug": "corner-sofa-storage",
     "category": "l-shaped-sofas",
     "title": {
@@ -1821,7 +5079,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p52",
+    "id": "p140",
     "slug": "grey-corner-sofa-tv-unit",
     "category": "l-shaped-sofas",
     "title": {
@@ -1856,7 +5114,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p53",
+    "id": "p141",
     "slug": "navy-living-room-set",
     "category": "living-sets",
     "title": {
@@ -1893,9 +5151,9 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p54",
+    "id": "p142",
     "slug": "marble-tv-wall-unit",
-    "category": "living-sets",
+    "category": "tv-units",
     "title": {
       "ar": "وحدة تلفزيون بخلفية رخامية",
       "en": "Marble TV Wall Unit"
@@ -1928,7 +5186,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p55",
+    "id": "p143",
     "slug": "classic-carved-salon",
     "category": "living-sets",
     "title": {
@@ -1962,7 +5220,448 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p56",
+    "id": "p144",
+    "slug": "oak-dining-blue-patterned-chairs",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة أرو بكراسي أزرق منقوش",
+      "en": "Oak Dining Room with Blue Patterned Chairs"
+    },
+    "description": {
+      "ar": "سفرة بترابيزة بلون الأرو بسطح زجاج وكراسي منجدة بقماش أزرق وأبيض منقوش، مع وحدة أرو فيها فاترينتين بأبواب زجاج فاميه وأدراج بيضاء، ودولاب في النص ومرآة.",
+      "en": "A dining room with an oak-tone glass-topped table and chairs upholstered in a blue-and-white patterned fabric, with a matching oak unit of two smoked-glass display cabinets with white drawers, a central cupboard and a mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مع زجاج",
+        "en": "High-quality engineered wood with glass"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أرو مع أبيض وقماش أزرق",
+        "en": "Oak with white and blue fabric"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-dining-blue-patterned-chairs/oak-dining-blue-patterned-chairs-1.jpg",
+      "/projects/oak-dining-blue-patterned-chairs/oak-dining-blue-patterned-chairs-2.jpg",
+      "/projects/oak-dining-blue-patterned-chairs/oak-dining-blue-patterned-chairs-3.jpg",
+      "/projects/oak-dining-blue-patterned-chairs/oak-dining-blue-patterned-chairs-4.jpg",
+      "/projects/oak-dining-blue-patterned-chairs/oak-dining-blue-patterned-chairs-5.jpg",
+      "/projects/oak-dining-blue-patterned-chairs/oak-dining-blue-patterned-chairs-6.jpg",
+      "/projects/oak-dining-blue-patterned-chairs/oak-dining-blue-patterned-chairs-7.jpg"
+    ]
+  },
+  {
+    "id": "p145",
+    "slug": "white-gold-dining-royal-blue-chairs",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة أبيض ودهبي بكراسي أزرق ملكي",
+      "en": "White & Gold Dining Room with Royal Blue Chairs"
+    },
+    "description": {
+      "ar": "سفرة بترابيزة بيضاء لامعة بتفاصيل دهبي، كراسي قطيفة أزرق ملكي برجول دهبي، بوفيه أبيض بمرآة بإطار دهبي، وفاترينة بباب مرآة بحواف دهبي ورفوف زجاج.",
+      "en": "A dining room with a glossy white table with gold detailing, royal-blue velvet chairs on gold legs, a white buffet with a gold-framed mirror and a display cabinet with a gold-edged mirror door and glass shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض لامع مع دهبي وأزرق",
+        "en": "Glossy white with gold and blue"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-gold-dining-royal-blue-chairs/white-gold-dining-royal-blue-chairs-1.jpg",
+      "/projects/white-gold-dining-royal-blue-chairs/white-gold-dining-royal-blue-chairs-2.jpg",
+      "/projects/white-gold-dining-royal-blue-chairs/white-gold-dining-royal-blue-chairs-3.jpg",
+      "/projects/white-gold-dining-royal-blue-chairs/white-gold-dining-royal-blue-chairs-4.jpg"
+    ]
+  },
+  {
+    "id": "p146",
+    "slug": "charcoal-dining-taupe-chairs",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة فحمي بكراسي بيج",
+      "en": "Charcoal Dining Set with Taupe Chairs"
+    },
+    "description": {
+      "ar": "ترابيزة سفرة بلون خشب فحمي على رجول معدن، كراسي منجدة بيج بأطراف دهبي، وبوفيه أسود بمقابض دهبي ومرايا بشكل حصى.",
+      "en": "A charcoal wood dining table on metal legs, taupe upholstered chairs with gold-tipped legs, and a black buffet with gold handles and pebble-shaped mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "فحمي مع أسود ودهبي",
+        "en": "Charcoal with black and gold"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/charcoal-dining-taupe-chairs/charcoal-dining-taupe-chairs-1.jpg",
+      "/projects/charcoal-dining-taupe-chairs/charcoal-dining-taupe-chairs-2.jpg"
+    ]
+  },
+  {
+    "id": "p147",
+    "slug": "white-dining-display-cabinet",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة بيضاء بفاترينة",
+      "en": "White Dining Room with Display Cabinet"
+    },
+    "description": {
+      "ar": "سفرة بيضاء بترابيزة بسطح زجاج، بوفيه أبيض مضلع بأدراج رمادي ومرآة بيضاوي، وفاترينة بيضاء بأبواب زجاج ورفوف وأدراج.",
+      "en": "A white dining room with a glass-top table, a ribbed white buffet with grey drawers and an oval mirror, and a white display cabinet with glass doors, shelves and drawers."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع رمادي",
+        "en": "White with grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-dining-display-cabinet/white-dining-display-cabinet-1.jpg",
+      "/projects/white-dining-display-cabinet/white-dining-display-cabinet-2.jpg",
+      "/projects/white-dining-display-cabinet/white-dining-display-cabinet-3.jpg",
+      "/projects/white-dining-display-cabinet/white-dining-display-cabinet-4.jpg",
+      "/projects/white-dining-display-cabinet/white-dining-display-cabinet-5.jpg"
+    ]
+  },
+  {
+    "id": "p148",
+    "slug": "black-oval-dining-cream-buffet",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة ترابيزة بيضاوي سوداء وبوفيه كريمي",
+      "en": "Black Oval Dining Table with Cream Buffet"
+    },
+    "description": {
+      "ar": "ترابيزة سفرة بيضاوي بسطح أسود لامع، كراسي منجدة رمادي وأبيض، وبوفيه كريمي وأسود بمقابض دهبي ومرايا ديكور.",
+      "en": "An oval dining table with a glossy black top, grey and white upholstered chairs, and a cream and black buffet with gold handles and decorative mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أسود لامع مع كريمي",
+        "en": "Glossy black with cream"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/black-oval-dining-cream-buffet/black-oval-dining-cream-buffet-1.jpg",
+      "/projects/black-oval-dining-cream-buffet/black-oval-dining-cream-buffet-2.jpg",
+      "/projects/black-oval-dining-cream-buffet/black-oval-dining-cream-buffet-3.jpg"
+    ]
+  },
+  {
+    "id": "p149",
+    "slug": "cream-walnut-dining-diamond-mirrors",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة كريمي وجوز بمرايا معين",
+      "en": "Cream & Walnut Dining Room with Diamond Mirrors"
+    },
+    "description": {
+      "ar": "ترابيزة سفرة بيضاوي كريمي بكراسي قطيفة رمادي، بوفيه أبيض بسطح جوز ومرايا على شكل معين، وفاترينة بإضاءة وباب بنقشة ديكور.",
+      "en": "An oval cream dining table with grey velvet chairs, a white buffet with a walnut top and diamond-shaped mirrors, and a lit display cabinet with a patterned door."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كريمي مع جوز",
+        "en": "Cream with walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-walnut-dining-diamond-mirrors/cream-walnut-dining-diamond-mirrors-1.jpg",
+      "/projects/cream-walnut-dining-diamond-mirrors/cream-walnut-dining-diamond-mirrors-2.jpg",
+      "/projects/cream-walnut-dining-diamond-mirrors/cream-walnut-dining-diamond-mirrors-3.jpg"
+    ]
+  },
+  {
+    "id": "p150",
+    "slug": "walnut-dining-boucle-chairs",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة جوز بكراسي بوكليه",
+      "en": "Walnut Dining Set with Bouclé Chairs"
+    },
+    "description": {
+      "ar": "ترابيزة سفرة جوز بسطح زجاج، كراسي بوكليه بإطار خشب، وبوفيه غامق بأبواب زجاج بإضاءة ومرايا بيضاوي.",
+      "en": "A walnut dining table with a glass top, bouclé chairs on wooden frames, and a dark buffet with lit glass doors and oval mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "جوز مع بوكليه أبيض",
+        "en": "Walnut with white bouclé"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-dining-boucle-chairs/walnut-dining-boucle-chairs-1.jpg",
+      "/projects/walnut-dining-boucle-chairs/walnut-dining-boucle-chairs-2.jpg",
+      "/projects/walnut-dining-boucle-chairs/walnut-dining-boucle-chairs-3.jpg"
+    ]
+  },
+  {
+    "id": "p151",
+    "slug": "oak-dining-set-sideboard",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة أرو ببوفيه",
+      "en": "Oak Dining Set with Sideboard"
+    },
+    "description": {
+      "ar": "ترابيزة سفرة أرو بكراسي بظهر متقاطع، وبوفيه أرو بمرايا ديكور.",
+      "en": "An oak dining table with cross-back chairs and an oak sideboard with decorative mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-dining-set-sideboard/oak-dining-set-sideboard-1.jpg",
+      "/projects/oak-dining-set-sideboard/oak-dining-set-sideboard-2.jpg",
+      "/projects/oak-dining-set-sideboard/oak-dining-set-sideboard-3.jpg"
+    ]
+  },
+  {
+    "id": "p152",
+    "slug": "oak-white-dining-cross-back",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة خشب وأبيض",
+      "en": "Oak & White Dining Set"
+    },
+    "description": {
+      "ar": "ترابيزة سفرة بسطح خشب ورجول بيضاء مع ٦ كراسي بظهر متقاطع، وأرفف حائط.",
+      "en": "A dining table with an oak-tone top and white legs, six cross-back chairs and wall shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "لون الخشب مع أبيض",
+        "en": "Wood tone with white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-white-dining-cross-back/oak-white-dining-cross-back-1.jpg",
+      "/projects/oak-white-dining-cross-back/oak-white-dining-cross-back-2.jpg"
+    ]
+  },
+  {
+    "id": "p153",
+    "slug": "white-dining-blush-chairs",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة بيضاء بكراسي روز",
+      "en": "White Dining Table with Blush Chairs"
+    },
+    "description": {
+      "ar": "ترابيزة سفرة بيضاء بإطار دهبي مع كراسي منجدة روز بظهر مضلع.",
+      "en": "A white dining table with a gold edge and blush upholstered chairs with stitched backs."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع روز",
+        "en": "White with blush"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-dining-blush-chairs/white-dining-blush-chairs-1.jpg"
+    ]
+  },
+  {
+    "id": "p154",
+    "slug": "white-classic-carved-dining",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة كلاسيك بيضاء محفورة",
+      "en": "White Classic Carved Dining Room"
+    },
+    "description": {
+      "ar": "سفرة كلاسيك بيضاء بحفر يدوي: ترابيزة بسطح زجاج، كراسي منجدة، وبوفيه بمرآة كبيرة محفورة.",
+      "en": "A white classic dining room with hand carving: a glass-top table, upholstered chairs and a buffet with a large carved mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-classic-carved-dining/white-classic-carved-dining-1.jpg",
+      "/projects/white-classic-carved-dining/white-classic-carved-dining-2.jpg",
+      "/projects/white-classic-carved-dining/white-classic-carved-dining-3.jpg",
+      "/projects/white-classic-carved-dining/white-classic-carved-dining-4.jpg",
+      "/projects/white-classic-carved-dining/white-classic-carved-dining-5.jpg",
+      "/projects/white-classic-carved-dining/white-classic-carved-dining-6.jpg"
+    ]
+  },
+  {
+    "id": "p155",
+    "slug": "walnut-dining-display-cabinets",
+    "category": "dining-rooms",
+    "title": {
+      "ar": "سفرة جوز بفاترينات",
+      "en": "Walnut Dining Room with Display Cabinets"
+    },
+    "description": {
+      "ar": "سفرة بترابيزة جوز لامع وكراسي منجدة روز، بوفيه بمرايا بيضاوي، وفاترينتين بأبواب زجاج وإضاءة.",
+      "en": "A dining room with a glossy walnut table and blush upholstered chairs, a buffet with oval mirrors and two lit glass-door display cabinets."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز لامع مع روز",
+        "en": "Glossy walnut with blush"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-dining-display-cabinets/walnut-dining-display-cabinets-1.jpg",
+      "/projects/walnut-dining-display-cabinets/walnut-dining-display-cabinets-2.jpg",
+      "/projects/walnut-dining-display-cabinets/walnut-dining-display-cabinets-3.jpg",
+      "/projects/walnut-dining-display-cabinets/walnut-dining-display-cabinets-4.jpg",
+      "/projects/walnut-dining-display-cabinets/walnut-dining-display-cabinets-5.jpg",
+      "/projects/walnut-dining-display-cabinets/walnut-dining-display-cabinets-6.jpg"
+    ]
+  },
+  {
+    "id": "p156",
     "slug": "walnut-dining-display-cabinet",
     "category": "dining-rooms",
     "title": {
@@ -1998,7 +5697,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p57",
+    "id": "p157",
     "slug": "classic-silver-dining-room",
     "category": "dining-rooms",
     "title": {
@@ -2033,7 +5732,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p58",
+    "id": "p158",
     "slug": "oak-extendable-dining-table",
     "category": "dining-rooms",
     "title": {
@@ -2068,7 +5767,838 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p59",
+    "id": "p159",
+    "slug": "white-kitchen-large-island",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ أبيض كلاسيك بجزيرة كبيرة",
+      "en": "White Classic Kitchen with Large Island"
+    },
+    "description": {
+      "ar": "مطبخ أبيض كلاسيك بأبواب حشوات، جزيرة كبيرة بسطح رخام وأدراج، أفران مدمجة، فاترينة زجاج، ورف للزجاجات.",
+      "en": "A white classic kitchen with panelled doors, a large island with a stone top and drawers, built-in ovens, a glass display cabinet and a bottle rack."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-kitchen-large-island/white-kitchen-large-island-1.jpg",
+      "/projects/white-kitchen-large-island/white-kitchen-large-island-2.jpg",
+      "/projects/white-kitchen-large-island/white-kitchen-large-island-3.jpg",
+      "/projects/white-kitchen-large-island/white-kitchen-large-island-4.jpg",
+      "/projects/white-kitchen-large-island/white-kitchen-large-island-5.jpg",
+      "/projects/white-kitchen-large-island/white-kitchen-large-island-6.jpg",
+      "/projects/white-kitchen-large-island/white-kitchen-large-island-7.jpg"
+    ]
+  },
+  {
+    "id": "p160",
+    "slug": "white-kitchen-glass-uppers-black-granite",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ أبيض بدواليب زجاج ورخامة سوداء",
+      "en": "White Kitchen with Glass Uppers & Black Granite"
+    },
+    "description": {
+      "ar": "مطبخ أبيض على شكل حرف U بدواليب علوية بأبواب زجاج مقسمة، سطح جرانيت أسود، وخلفية طوب أبيض.",
+      "en": "A white U-shaped kitchen with glazed upper cabinets, a black granite worktop and a white brick-style backsplash."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع جرانيت أسود",
+        "en": "White with black granite"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-kitchen-glass-uppers-black-granite/white-kitchen-glass-uppers-black-granite-1.jpg",
+      "/projects/white-kitchen-glass-uppers-black-granite/white-kitchen-glass-uppers-black-granite-2.jpg",
+      "/projects/white-kitchen-glass-uppers-black-granite/white-kitchen-glass-uppers-black-granite-3.jpg",
+      "/projects/white-kitchen-glass-uppers-black-granite/white-kitchen-glass-uppers-black-granite-4.jpg",
+      "/projects/white-kitchen-glass-uppers-black-granite/white-kitchen-glass-uppers-black-granite-5.jpg"
+    ]
+  },
+  {
+    "id": "p161",
+    "slug": "sage-kitchen-patterned-tiles",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ أخضر فاتح بسيراميك منقوش",
+      "en": "Sage Kitchen with Patterned Tiles"
+    },
+    "description": {
+      "ar": "مطبخ بلون أخضر فاتح مطفي مع سيراميك منقوش أبيض وأسود، مكان للغسالة والتلاجة، وحدة طولية بأدراج، وركن سفرة صغير.",
+      "en": "A soft sage kitchen with black-and-white patterned tiles, spaces for the washing machine and fridge, a tall drawer unit and a small dining nook."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أخضر فاتح مطفي",
+        "en": "Matt sage green"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/sage-kitchen-patterned-tiles/sage-kitchen-patterned-tiles-1.jpg",
+      "/projects/sage-kitchen-patterned-tiles/sage-kitchen-patterned-tiles-2.jpg",
+      "/projects/sage-kitchen-patterned-tiles/sage-kitchen-patterned-tiles-3.jpg",
+      "/projects/sage-kitchen-patterned-tiles/sage-kitchen-patterned-tiles-4.jpg",
+      "/projects/sage-kitchen-patterned-tiles/sage-kitchen-patterned-tiles-5.jpg",
+      "/projects/sage-kitchen-patterned-tiles/sage-kitchen-patterned-tiles-6.jpg",
+      "/projects/sage-kitchen-patterned-tiles/sage-kitchen-patterned-tiles-7.jpg"
+    ]
+  },
+  {
+    "id": "p162",
+    "slug": "charcoal-wood-kitchen-granite",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ فحمي وخشب",
+      "en": "Charcoal & Wood Kitchen"
+    },
+    "description": {
+      "ar": "مطبخ على شكل حرف L بدواليب فحمي وأدراج بلون الخشب الأحمر، دواليب علوية بيضاء، وحدة أفران، وسطح جرانيت أسود.",
+      "en": "An L-shaped kitchen with charcoal cabinets and red-wood drawers, white upper cabinets, an oven tower and a black granite worktop."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "فحمي مع خشب أحمر وأبيض",
+        "en": "Charcoal with red wood and white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/charcoal-wood-kitchen-granite/charcoal-wood-kitchen-granite-1.jpg",
+      "/projects/charcoal-wood-kitchen-granite/charcoal-wood-kitchen-granite-2.jpg",
+      "/projects/charcoal-wood-kitchen-granite/charcoal-wood-kitchen-granite-3.jpg",
+      "/projects/charcoal-wood-kitchen-granite/charcoal-wood-kitchen-granite-4.jpg",
+      "/projects/charcoal-wood-kitchen-granite/charcoal-wood-kitchen-granite-5.jpg"
+    ]
+  },
+  {
+    "id": "p163",
+    "slug": "oak-kitchenette-steel-fridge",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ صغير أرو",
+      "en": "Oak Kitchenette"
+    },
+    "description": {
+      "ar": "مطبخ صغير بدواليب بلون الأرو، مكان للتلاجة والميكروويف، وسطح جرانيت.",
+      "en": "A compact kitchen in oak-effect cabinets with spaces for the fridge and microwave and a granite worktop."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أرو",
+        "en": "Oak effect"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-kitchenette-steel-fridge/oak-kitchenette-steel-fridge-1.jpg",
+      "/projects/oak-kitchenette-steel-fridge/oak-kitchenette-steel-fridge-2.jpg",
+      "/projects/oak-kitchenette-steel-fridge/oak-kitchenette-steel-fridge-3.jpg",
+      "/projects/oak-kitchenette-steel-fridge/oak-kitchenette-steel-fridge-4.jpg"
+    ]
+  },
+  {
+    "id": "p164",
+    "slug": "teal-kitchenette-gold-handles",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ صغير بترولي بمقابض دهبي",
+      "en": "Teal Kitchenette with Gold Handles"
+    },
+    "description": {
+      "ar": "مطبخ صغير بلون بترولي بمقابض دهبي طولية وسطح أبيض.",
+      "en": "A compact teal kitchen with long gold handles and a white worktop."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بترولي مع دهبي",
+        "en": "Teal with gold"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/teal-kitchenette-gold-handles/teal-kitchenette-gold-handles-1.jpg",
+      "/projects/teal-kitchenette-gold-handles/teal-kitchenette-gold-handles-2.jpg"
+    ]
+  },
+  {
+    "id": "p165",
+    "slug": "modern-grey-kitchen-bar",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ رمادي مودرن ببار",
+      "en": "Modern Grey Kitchen with Breakfast Bar"
+    },
+    "description": {
+      "ar": "مطبخ رمادي مودرن بوحدات طولية، بار بكراسي عالية، ودواليب بلون الخشب.",
+      "en": "A modern grey kitchen with tall units, a breakfast bar with high stools and wood-tone cabinets."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع لون الخشب",
+        "en": "Grey with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/modern-grey-kitchen-bar/modern-grey-kitchen-bar-1.jpg"
+    ]
+  },
+  {
+    "id": "p166",
+    "slug": "black-gloss-kitchenette-led",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ صغير أسود لامع بإضاءة",
+      "en": "Black Gloss Kitchenette with LED"
+    },
+    "description": {
+      "ar": "مطبخ صغير أسود لامع بإضاءة LED تحت الدواليب وفي الأرضية، ومكان للغسالة والميكروويف.",
+      "en": "A compact glossy black kitchen with LED lighting under the cabinets and at floor level, with spaces for the washer and microwave."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أسود لامع",
+        "en": "Glossy black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/black-gloss-kitchenette-led/black-gloss-kitchenette-led-1.jpg"
+    ]
+  },
+  {
+    "id": "p167",
+    "slug": "walnut-classic-kitchen",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ كلاسيك جوز",
+      "en": "Walnut Classic Kitchen"
+    },
+    "description": {
+      "ar": "مطبخ كلاسيك بلون جوز بأبواب حشوات، سطح جرانيت، وأماكن للأجهزة.",
+      "en": "A classic walnut kitchen with panelled doors, a granite worktop and appliance spaces."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز",
+        "en": "Walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-classic-kitchen/walnut-classic-kitchen-1.jpg",
+      "/projects/walnut-classic-kitchen/walnut-classic-kitchen-2.jpg"
+    ]
+  },
+  {
+    "id": "p168",
+    "slug": "honey-classic-kitchen-open-shelves",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ كلاسيك خشب عسلي",
+      "en": "Honey Wood Classic Kitchen"
+    },
+    "description": {
+      "ar": "مطبخ كلاسيك بلون خشب عسلي، دواليب بأبواب زجاج، أرفف مفتوحة، ومكان للميكروويف.",
+      "en": "A classic honey-toned wood kitchen with glass-door cabinets, open shelves and a microwave niche."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "خشب عسلي",
+        "en": "Honey wood"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/honey-classic-kitchen-open-shelves/honey-classic-kitchen-open-shelves-1.jpg",
+      "/projects/honey-classic-kitchen-open-shelves/honey-classic-kitchen-open-shelves-2.jpg"
+    ]
+  },
+  {
+    "id": "p169",
+    "slug": "mahogany-laundry-pullout-racks",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة غسيل ماهوجني وأبيض",
+      "en": "Mahogany & White Laundry Unit"
+    },
+    "description": {
+      "ar": "وحدة بلون ماهوجني وأبيض بمكان للغسالة والتلاجة وأرفف سحب للبهارات والأدوات.",
+      "en": "A mahogany and white unit with spaces for the washer and fridge and pull-out racks for spices and utensils."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "ماهوجني مع أبيض",
+        "en": "Mahogany with white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mahogany-laundry-pullout-racks/mahogany-laundry-pullout-racks-1.jpg"
+    ]
+  },
+  {
+    "id": "p170",
+    "slug": "white-floating-vanity-vessel-sink",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة حمام بيضاء بحوض علوي",
+      "en": "White Bathroom Vanity with Vessel Sink"
+    },
+    "description": {
+      "ar": "وحدة حمام بيضاء بدرجين على رجول ستانلس وحوض علوي، في حمام بورق حائط مورد وكابينة شاور.",
+      "en": "A white two-drawer bathroom vanity on steel legs with a vessel sink, in a bathroom with floral wallpaper and a shower cabin."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض لامع",
+        "en": "Glossy white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-floating-vanity-vessel-sink/white-floating-vanity-vessel-sink-1.jpg",
+      "/projects/white-floating-vanity-vessel-sink/white-floating-vanity-vessel-sink-2.jpg",
+      "/projects/white-floating-vanity-vessel-sink/white-floating-vanity-vessel-sink-3.jpg",
+      "/projects/white-floating-vanity-vessel-sink/white-floating-vanity-vessel-sink-4.jpg"
+    ]
+  },
+  {
+    "id": "p171",
+    "slug": "oak-bathroom-vanity",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة حمام أرو",
+      "en": "Oak Bathroom Vanity"
+    },
+    "description": {
+      "ar": "وحدة حمام بلون أرو بحوض أبيض مدمج وضلفة، مع مرآة بإضاءة.",
+      "en": "An oak-effect bathroom vanity with an integrated white basin and a door, with a lit mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أرو",
+        "en": "Oak effect"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-bathroom-vanity/oak-bathroom-vanity-1.jpg",
+      "/projects/oak-bathroom-vanity/oak-bathroom-vanity-2.jpg",
+      "/projects/oak-bathroom-vanity/oak-bathroom-vanity-3.jpg",
+      "/projects/oak-bathroom-vanity/oak-bathroom-vanity-4.jpg"
+    ]
+  },
+  {
+    "id": "p172",
+    "slug": "beige-corner-bathroom-vanity",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة حمام ركنة بيج",
+      "en": "Beige Corner Bathroom Vanity"
+    },
+    "description": {
+      "ar": "وحدة حمام ركنة بيج بسطح رخام وحوض مدمج وسلة سحب.",
+      "en": "A beige corner bathroom vanity with a marble top, an undermount basin and a pull-out basket."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع رخام",
+        "en": "Beige with marble"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-corner-bathroom-vanity/beige-corner-bathroom-vanity-1.jpg",
+      "/projects/beige-corner-bathroom-vanity/beige-corner-bathroom-vanity-2.jpg",
+      "/projects/beige-corner-bathroom-vanity/beige-corner-bathroom-vanity-3.jpg",
+      "/projects/beige-corner-bathroom-vanity/beige-corner-bathroom-vanity-4.jpg"
+    ]
+  },
+  {
+    "id": "p173",
+    "slug": "rustic-wood-bathroom-vanity",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة حمام خشب ريفي",
+      "en": "Rustic Wood Bathroom Vanity"
+    },
+    "description": {
+      "ar": "وحدة حمام خشب غامق بطابع ريفي بدرج ورف سفلي وحوض أبيض.",
+      "en": "A rustic dark-wood bathroom vanity with a drawer, a lower shelf and a white basin."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "خشب غامق",
+        "en": "Dark wood"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/rustic-wood-bathroom-vanity/rustic-wood-bathroom-vanity-1.jpg",
+      "/projects/rustic-wood-bathroom-vanity/rustic-wood-bathroom-vanity-2.jpg",
+      "/projects/rustic-wood-bathroom-vanity/rustic-wood-bathroom-vanity-3.jpg"
+    ]
+  },
+  {
+    "id": "p174",
+    "slug": "curved-bathroom-vanity-marble",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة حمام مقوسة بسطح رخام",
+      "en": "Curved Bathroom Vanity with Marble Top"
+    },
+    "description": {
+      "ar": "وحدة حمام بواجهة مقوسة وسطح رخام بحوض مدمج، بضلف ملونة.",
+      "en": "A bathroom vanity with a curved front and a marble top with an undermount basin, with coloured doors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج ووردي مع رخام",
+        "en": "Beige and pink with marble"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/curved-bathroom-vanity-marble/curved-bathroom-vanity-marble-1.jpg",
+      "/projects/curved-bathroom-vanity-marble/curved-bathroom-vanity-marble-2.jpg"
+    ]
+  },
+  {
+    "id": "p175",
+    "slug": "grey-bathroom-vanity-vessel-sink",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة حمام رمادي بحوض علوي",
+      "en": "Grey Bathroom Vanity with Vessel Sink"
+    },
+    "description": {
+      "ar": "وحدة حمام رمادي بحوض علوي، دولاب طولي، ومرآة.",
+      "en": "A grey bathroom vanity with a vessel sink, a tall cabinet and a mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي",
+        "en": "Grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-bathroom-vanity-vessel-sink/grey-bathroom-vanity-vessel-sink-1.jpg"
+    ]
+  },
+  {
+    "id": "p176",
+    "slug": "laundry-counter-washer-space",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة غسيل بمكان للغسالة",
+      "en": "Laundry Counter with Washer Space"
+    },
+    "description": {
+      "ar": "وحدة بيج بسطح رخام وأرفف مفتوحة ومكان للغسالة.",
+      "en": "A beige unit with a marble top, open shelving and a space for the washing machine."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
+        "en": "High-quality moisture-resistant engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج",
+        "en": "Beige"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/laundry-counter-washer-space/laundry-counter-washer-space-1.jpg"
+    ]
+  },
+  {
+    "id": "p177",
+    "slug": "white-kitchen-marble-backsplash",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ أبيض بخلفية رخام",
+      "en": "White Kitchen with Marble Backsplash"
+    },
+    "description": {
+      "ar": "مطبخ أبيض على شكل حرف L بخلفية رخام، مكان للغسالة والفرن، ودواليب علوية.",
+      "en": "A white L-shaped kitchen with a marble backsplash, space for the washing machine and oven, and upper cabinets."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-kitchen-marble-backsplash/white-kitchen-marble-backsplash-1.jpg",
+      "/projects/white-kitchen-marble-backsplash/white-kitchen-marble-backsplash-2.jpg",
+      "/projects/white-kitchen-marble-backsplash/white-kitchen-marble-backsplash-3.jpg"
+    ]
+  },
+  {
+    "id": "p178",
+    "slug": "wood-beige-kitchen-glass-uppers",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ خشب وبيج بدواليب زجاج",
+      "en": "Wood & Beige Kitchen with Glass Uppers"
+    },
+    "description": {
+      "ar": "مطبخ بدواليب بيج وخشب، دواليب علوية بزجاج فاميه وإضاءة، وأماكن مدمجة للأجهزة.",
+      "en": "A kitchen in beige and wood tones with smoked-glass upper cabinets and lighting, and built-in appliance spaces."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع لون الخشب",
+        "en": "Beige with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/wood-beige-kitchen-glass-uppers/wood-beige-kitchen-glass-uppers-1.jpg",
+      "/projects/wood-beige-kitchen-glass-uppers/wood-beige-kitchen-glass-uppers-2.jpg",
+      "/projects/wood-beige-kitchen-glass-uppers/wood-beige-kitchen-glass-uppers-3.jpg"
+    ]
+  },
+  {
+    "id": "p179",
+    "slug": "beige-black-kitchen-granite",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ بيج وأسود",
+      "en": "Beige & Black Kitchen"
+    },
+    "description": {
+      "ar": "مطبخ على شكل حرف L بدواليب بيج بمقابض سوداء، دواليب علوية بزجاج، إضاءة تحت الدواليب، ووحدة طولية.",
+      "en": "An L-shaped kitchen with beige cabinets and black handles, glass upper cabinets, under-cabinet lighting and a tall unit."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع أسود",
+        "en": "Beige with black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-black-kitchen-granite/beige-black-kitchen-granite-1.jpg",
+      "/projects/beige-black-kitchen-granite/beige-black-kitchen-granite-2.jpg",
+      "/projects/beige-black-kitchen-granite/beige-black-kitchen-granite-3.jpg",
+      "/projects/beige-black-kitchen-granite/beige-black-kitchen-granite-4.jpg"
+    ]
+  },
+  {
+    "id": "p180",
+    "slug": "walnut-white-kitchen-glass-uppers",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "مطبخ جوز وأبيض",
+      "en": "Walnut & White Kitchen"
+    },
+    "description": {
+      "ar": "مطبخ بدواليب سفلية جوز وعلوية بيضاء مضلعة، دواليب زجاج بإطار أسود، إضاءة LED، وسطح رخام.",
+      "en": "A kitchen with walnut base cabinets and white fluted uppers, black-framed glass cabinets, LED lighting and a marble worktop."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز مع أبيض",
+        "en": "Walnut with white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-white-kitchen-glass-uppers/walnut-white-kitchen-glass-uppers-1.jpg",
+      "/projects/walnut-white-kitchen-glass-uppers/walnut-white-kitchen-glass-uppers-2.jpg",
+      "/projects/walnut-white-kitchen-glass-uppers/walnut-white-kitchen-glass-uppers-3.jpg",
+      "/projects/walnut-white-kitchen-glass-uppers/walnut-white-kitchen-glass-uppers-4.jpg"
+    ]
+  },
+  {
+    "id": "p181",
+    "slug": "bathroom-vanity-open-cubes",
+    "category": "kitchen-bathroom",
+    "title": {
+      "ar": "وحدة حوض حمام بأرفف مفتوحة",
+      "en": "Bathroom Vanity with Open Cubes"
+    },
+    "description": {
+      "ar": "وحدة حوض حمام معلقة بلون خشب فاتح بأدراج ومكعبات أرفف مفتوحة.",
+      "en": "A wall-hung bathroom vanity in a light wood tone with drawers and open cube shelving."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "خشب فاتح",
+        "en": "Light wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/bathroom-vanity-open-cubes/bathroom-vanity-open-cubes-1.jpg",
+      "/projects/bathroom-vanity-open-cubes/bathroom-vanity-open-cubes-2.jpg"
+    ]
+  },
+  {
+    "id": "p182",
     "slug": "walnut-oak-kitchen",
     "category": "kitchen-bathroom",
     "title": {
@@ -2106,7 +6636,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p60",
+    "id": "p183",
     "slug": "grey-wood-kitchen",
     "category": "kitchen-bathroom",
     "title": {
@@ -2141,7 +6671,1832 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p61",
+    "id": "p184",
+    "slug": "mahogany-bedroom-renovated-cream",
+    "category": "renovation",
+    "title": {
+      "ar": "تجديد غرفة نوم ماهوجني إلى كريمي",
+      "en": "Mahogany Bedroom Renovated in Cream"
+    },
+    "description": {
+      "ar": "تجديد غرفة نوم ماهوجني قديمة بالكامل: الدولاب اتحول لدولاب سحاب بأبواب كريمي وشريط ماهوجني، والسرير اتنجد بخلفية كابيتونيه كريمي، والتسريحة والكومودينو بقوا كريمي بمقابض جديدة. الصورة الأولى بعد التجديد، وبعدها صور قبل التجديد، ثم باقي صور النتيجة النهائية.",
+      "en": "A dated mahogany bedroom fully renovated: the wardrobe became a sliding wardrobe with cream doors and a mahogany band, the bed got a cream tufted headboard, and the dresser and nightstands were refinished in cream with new handles. The first photo shows the result; it is followed by the before photos, then the rest of the finished room."
+    },
+    "specs": {
+      "materials": {
+        "ar": "تجديد وإعادة تشطيب للخشب مع تنجيد جديد",
+        "en": "Wood repair and refinishing with new upholstery"
+      },
+      "woodType": {
+        "ar": "الخشب الأصلي للعميل مع إضافات جديدة",
+        "en": "The client's original wood plus new pieces"
+      },
+      "finish": {
+        "ar": "كريمي مع ماهوجني",
+        "en": "Cream with mahogany"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-1.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-2.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-3.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-4.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-5.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-6.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-7.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-8.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-9.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-10.jpg",
+      "/projects/mahogany-bedroom-renovated-cream/mahogany-bedroom-renovated-cream-11.jpg"
+    ]
+  },
+  {
+    "id": "p185",
+    "slug": "wooden-twin-room-renovated-loft-bed",
+    "category": "renovation",
+    "title": {
+      "ar": "تجديد غرفة أطفال من سراير خشب لسرير علوي أبيض",
+      "en": "Twin Room Renovated into a White Loft Bed Room"
+    },
+    "description": {
+      "ar": "غرفة أطفال قديمة بسريرين ودولاب خشب محفور اتجددت بالكامل: سرير علوي أبيض بسلم أدراج جوز وسرير تحته بتخزين بمكبس، دولاب سحاب أبيض بإطار جوز، ومكتب أبيض بأدراج. الصور فيها كمان مرحلة التصنيع في الورشة. الصورة الأولى بعد التجديد، وبعدها صور قبل التجديد، ثم باقي صور النتيجة النهائية.",
+      "en": "An old kids room with two wooden beds and a carved wardrobe, fully renovated: a white loft bed with walnut drawer stairs over a lift-up storage bed, a white sliding wardrobe framed in walnut and a white desk with drawers. The photos also show the build in the workshop. The first photo shows the result; it is followed by the before photos, then the rest of the finished room."
+    },
+    "specs": {
+      "materials": {
+        "ar": "تجديد وإعادة تشطيب للخشب مع تنجيد جديد",
+        "en": "Wood repair and refinishing with new upholstery"
+      },
+      "woodType": {
+        "ar": "الخشب الأصلي للعميل مع إضافات جديدة",
+        "en": "The client's original wood plus new pieces"
+      },
+      "finish": {
+        "ar": "أبيض مع جوز",
+        "en": "White with walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-1.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-2.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-3.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-4.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-5.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-6.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-7.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-8.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-9.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-10.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-11.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-12.jpg",
+      "/projects/wooden-twin-room-renovated-loft-bed/wooden-twin-room-renovated-loft-bed-13.jpg"
+    ]
+  },
+  {
+    "id": "p186",
+    "slug": "classic-salon-dining-restored",
+    "category": "renovation",
+    "title": {
+      "ar": "تجديد صالون وسفرة كلاسيك",
+      "en": "Classic Salon & Dining Room Restored"
+    },
+    "description": {
+      "ar": "تجديد صالون وسفرة كلاسيك قديمة: فكينا الخشب وعالجناه ودهناه بلون عاجي مطفي، وغيرنا التنجيد لقطيفة روز وبترولي. الصالون والترابيزات والسفرة والنيش والبوفيه رجعوا كأنهم جداد. الصور فيها مرحلة الفك في الورشة. الصورة الأولى بعد التجديد، وبعدها صور قبل التجديد، ثم باقي صور النتيجة النهائية.",
+      "en": "An old classic salon and dining room restored: the frames were stripped, repaired and refinished in a soft antique ivory, and reupholstered in rose and teal velvet. The salon, tables, dining set, display cabinet and buffet all came back like new. The photos include the stripped frames in the workshop. The first photo shows the result; it is followed by the before photos, then the rest of the finished room."
+    },
+    "specs": {
+      "materials": {
+        "ar": "تجديد وإعادة تشطيب للخشب مع تنجيد جديد",
+        "en": "Wood repair and refinishing with new upholstery"
+      },
+      "woodType": {
+        "ar": "الخشب الأصلي للعميل مع إضافات جديدة",
+        "en": "The client's original wood plus new pieces"
+      },
+      "finish": {
+        "ar": "عاجي مطفي مع قطيفة روز وبترولي",
+        "en": "Antique ivory with rose and teal velvet"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-1.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-2.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-3.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-4.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-5.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-6.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-7.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-8.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-9.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-10.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-11.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-12.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-13.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-14.jpg",
+      "/projects/classic-salon-dining-restored/classic-salon-dining-restored-15.jpg"
+    ]
+  },
+  {
+    "id": "p187",
+    "slug": "apartment-furniture-renovated-ivory",
+    "category": "renovation",
+    "title": {
+      "ar": "تجديد عفش شقة كامل بلون عاجي",
+      "en": "Full Apartment Furniture Renovated in Ivory"
+    },
+    "description": {
+      "ar": "تجديد عفش شقة كامل: غرفة نوم وسفرة وأنتريه من الخشب الغامق والقماش المورد اتحولوا للون عاجي بحليات دهبي، مع تنجيد جديد رمادي وفضي للكراسي والكنب والفوتيهات. الصورة الأولى بعد التجديد، وبعدها صور قبل التجديد، ثم باقي صور النتيجة النهائية.",
+      "en": "A whole apartment's furniture renovated: a dark-wood bedroom, dining set and living set with floral upholstery were refinished in ivory with gold detailing, and the chairs, sofa and armchairs were reupholstered in grey and silver. The first photo shows the result; it is followed by the before photos, then the rest of the finished room."
+    },
+    "specs": {
+      "materials": {
+        "ar": "تجديد وإعادة تشطيب للخشب مع تنجيد جديد",
+        "en": "Wood repair and refinishing with new upholstery"
+      },
+      "woodType": {
+        "ar": "الخشب الأصلي للعميل مع إضافات جديدة",
+        "en": "The client's original wood plus new pieces"
+      },
+      "finish": {
+        "ar": "عاجي مع دهبي ورمادي",
+        "en": "Ivory with gold and grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-1.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-2.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-3.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-4.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-5.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-6.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-7.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-8.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-9.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-10.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-11.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-12.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-13.jpg",
+      "/projects/apartment-furniture-renovated-ivory/apartment-furniture-renovated-ivory-14.jpg"
+    ]
+  },
+  {
+    "id": "p188",
+    "slug": "kids-room-renovated-teen-girl",
+    "category": "renovation",
+    "title": {
+      "ar": "تجديد غرفة أطفال",
+      "en": "Kids Room Renovation"
+    },
+    "description": {
+      "ar": "غرفة أطفال بألوان وردي وأزرق ورسومات اتجددت لغرفة بنت شابة: دولاب أبيض مضلع بمقابض سوداء ووحدة مكعبات، سرير منجد فوشيا كابيتونيه، مكتب طويل بأدراج وأرفف بإضاءة، بنش تخزين، ومرآة طويلة، وتجاليد حائط بخطوط. الصورة الأولى بعد التجديد، وبعدها صور قبل التجديد، ثم باقي صور النتيجة النهائية.",
+      "en": "A pink-and-blue cartoon kids room renovated into a teen girl's room: a white fluted wardrobe with black handles and a cube shelf unit, a fuchsia tufted bed, a long desk with drawers and lit shelves, a storage bench, a full-length mirror and a lined feature wall. The first photo shows the result; it is followed by the before photos, then the rest of the finished room."
+    },
+    "specs": {
+      "materials": {
+        "ar": "تجديد وإعادة تشطيب للخشب مع تنجيد جديد",
+        "en": "Wood repair and refinishing with new upholstery"
+      },
+      "woodType": {
+        "ar": "الخشب الأصلي للعميل مع إضافات جديدة",
+        "en": "The client's original wood plus new pieces"
+      },
+      "finish": {
+        "ar": "أبيض مع فوشيا",
+        "en": "White with fuchsia"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-1.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-2.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-3.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-4.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-5.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-6.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-7.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-8.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-9.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-10.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-11.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-12.jpg",
+      "/projects/kids-room-renovated-teen-girl/kids-room-renovated-teen-girl-13.jpg"
+    ]
+  },
+  {
+    "id": "p189",
+    "slug": "white-arabesque-sliding-doors-frieze",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب سحاب بيضاء أرابيسك بكورنيش مفرغ",
+      "en": "White Arabesque Sliding Doors with Frieze"
+    },
+    "description": {
+      "ar": "أبواب سحاب بيضاء مفرغة بنقشة أرابيسك، بكورنيش علوي مفرغ بنفس النقشة، بتفصل بين الصالة والأوض.",
+      "en": "White sliding doors cut in an arabesque pattern, topped with a matching cut-out frieze, separating the reception from the rooms."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-arabesque-sliding-doors-frieze/white-arabesque-sliding-doors-frieze-1.jpg",
+      "/projects/white-arabesque-sliding-doors-frieze/white-arabesque-sliding-doors-frieze-2.jpg",
+      "/projects/white-arabesque-sliding-doors-frieze/white-arabesque-sliding-doors-frieze-3.jpg"
+    ]
+  },
+  {
+    "id": "p190",
+    "slug": "white-pebble-cutout-sliding-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب سحاب بيضاء بتفريغ دوائر",
+      "en": "White Pebble Cut-Out Sliding Doors"
+    },
+    "description": {
+      "ar": "زوج أبواب سحاب بيضاء بتفريغ على شكل حصى وزجاج مصنفر من ورا.",
+      "en": "A pair of white sliding doors with a pebble cut-out pattern backed with frosted glass."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع زجاج مصنفر",
+        "en": "White with frosted glass"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-pebble-cutout-sliding-doors/white-pebble-cutout-sliding-doors-1.jpg",
+      "/projects/white-pebble-cutout-sliding-doors/white-pebble-cutout-sliding-doors-2.jpg"
+    ]
+  },
+  {
+    "id": "p191",
+    "slug": "white-bubble-cutout-office-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب مكتب بيضاء بتفريغ دوائر",
+      "en": "White Bubble Cut-Out Office Doors"
+    },
+    "description": {
+      "ar": "أبواب مكتب بيضاء بضلفتين وجوانب ثابتة بتفريغ دوائر متداخلة وزجاج، بمقابض معدن.",
+      "en": "White double office doors with fixed side panels, cut in overlapping circles with glass behind, and metal handles."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع زجاج",
+        "en": "White with glass"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-bubble-cutout-office-doors/white-bubble-cutout-office-doors-1.jpg",
+      "/projects/white-bubble-cutout-office-doors/white-bubble-cutout-office-doors-2.jpg",
+      "/projects/white-bubble-cutout-office-doors/white-bubble-cutout-office-doors-3.jpg"
+    ]
+  },
+  {
+    "id": "p192",
+    "slug": "cream-circle-lattice-sliding-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب سحاب كريمي بنقشة دوائر",
+      "en": "Cream Circle-Lattice Sliding Doors"
+    },
+    "description": {
+      "ar": "تلات ضلف سحاب كريمي بنقشة دوائر متشابكة وزجاج مصنفر.",
+      "en": "Three cream sliding panels with an interlocking-circle lattice and frosted glass."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كريمي مع زجاج مصنفر",
+        "en": "Cream with frosted glass"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-circle-lattice-sliding-doors/cream-circle-lattice-sliding-doors-1.jpg",
+      "/projects/cream-circle-lattice-sliding-doors/cream-circle-lattice-sliding-doors-2.jpg",
+      "/projects/cream-circle-lattice-sliding-doors/cream-circle-lattice-sliding-doors-3.jpg"
+    ]
+  },
+  {
+    "id": "p193",
+    "slug": "cream-arabesque-sliding-partition",
+    "category": "doors",
+    "title": {
+      "ar": "فاصل سحاب كريمي أرابيسك",
+      "en": "Cream Arabesque Sliding Partition"
+    },
+    "description": {
+      "ar": "فاصل سحاب كريمي بضلف مفرغة أرابيسك وزجاج، بيفصل المدخل عن الصالة.",
+      "en": "A cream sliding partition with arabesque cut-out panels and glass, separating the entrance from the living area."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "كريمي مع زجاج",
+        "en": "Cream with glass"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/cream-arabesque-sliding-partition/cream-arabesque-sliding-partition-1.jpg",
+      "/projects/cream-arabesque-sliding-partition/cream-arabesque-sliding-partition-2.jpg"
+    ]
+  },
+  {
+    "id": "p194",
+    "slug": "triple-arabesque-sliding-panels",
+    "category": "doors",
+    "title": {
+      "ar": "تلات ضلف سحاب أرابيسك",
+      "en": "Triple Arabesque Sliding Panels"
+    },
+    "description": {
+      "ar": "تلات ضلف سحاب بيج مفرغة أرابيسك بخلفية زجاج بإضاءة.",
+      "en": "Three beige sliding panels cut in arabesque with a lit glass backing."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج مع زجاج",
+        "en": "Beige with glass"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/triple-arabesque-sliding-panels/triple-arabesque-sliding-panels-1.jpg"
+    ]
+  },
+  {
+    "id": "p195",
+    "slug": "white-arabesque-sliding-panel",
+    "category": "doors",
+    "title": {
+      "ar": "ضلفة سحاب بيضاء أرابيسك",
+      "en": "White Arabesque Sliding Panel"
+    },
+    "description": {
+      "ar": "ضلفة سحاب بيضاء معلقة على مجرى ظاهر، مفرغة بنقشة أرابيسك كبيرة.",
+      "en": "A single white sliding panel on an exposed track, cut in a large arabesque pattern."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-arabesque-sliding-panel/white-arabesque-sliding-panel-1.jpg",
+      "/projects/white-arabesque-sliding-panel/white-arabesque-sliding-panel-2.jpg"
+    ]
+  },
+  {
+    "id": "p196",
+    "slug": "framed-arabesque-glass-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب زجاج بإطار وأرابيسك أبيض",
+      "en": "Framed Arabesque Glass Door"
+    },
+    "description": {
+      "ar": "باب بإطار خشب غامق بحشوة أرابيسك بيضاء مفرغة على زجاج مصنفر.",
+      "en": "A dark wood-framed door with a white arabesque cut-out panel over frosted glass."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "خشب غامق مع أبيض",
+        "en": "Dark wood with white"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/framed-arabesque-glass-door/framed-arabesque-glass-door-1.jpg"
+    ]
+  },
+  {
+    "id": "p197",
+    "slug": "oak-geometric-lattice-sliding-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب سحاب أرو بنقشة هندسية",
+      "en": "Oak Geometric Lattice Sliding Doors"
+    },
+    "description": {
+      "ar": "أبواب سحاب بلون الأرو بنقشة هندسية مفرغة وزجاج من ورا.",
+      "en": "Oak-tone sliding doors with a geometric cut-out lattice and glass behind."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أرو",
+        "en": "Oak tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-geometric-lattice-sliding-doors/oak-geometric-lattice-sliding-doors-1.jpg",
+      "/projects/oak-geometric-lattice-sliding-doors/oak-geometric-lattice-sliding-doors-2.jpg"
+    ]
+  },
+  {
+    "id": "p198",
+    "slug": "circle-lattice-wood-sliding-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب سحاب خشب بنقشة دوائر",
+      "en": "Circle-Lattice Wood Sliding Door"
+    },
+    "description": {
+      "ar": "باب سحاب بلون الخشب بنقشة دوائر متداخلة وزجاج مصنفر.",
+      "en": "A wood-tone sliding door with an overlapping-circle lattice and frosted glass."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع مفرغ بالـ CNC",
+        "en": "CNC-cut engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "لون الخشب مع زجاج مصنفر",
+        "en": "Wood tone with frosted glass"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/circle-lattice-wood-sliding-door/circle-lattice-wood-sliding-door-1.jpg"
+    ]
+  },
+  {
+    "id": "p199",
+    "slug": "walnut-doors-etched-glass",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب جوز بزجاج محفور",
+      "en": "Walnut Doors with Etched Glass"
+    },
+    "description": {
+      "ar": "أبواب داخلية بلون جوز بحشوة سفلية وزجاج علوي مقوس محفور بنقشة.",
+      "en": "Walnut-tone interior doors with a lower panel and an arched upper glass panel with an etched design."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز مع زجاج محفور",
+        "en": "Walnut with etched glass"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-doors-etched-glass/walnut-doors-etched-glass-1.jpg",
+      "/projects/walnut-doors-etched-glass/walnut-doors-etched-glass-2.jpg",
+      "/projects/walnut-doors-etched-glass/walnut-doors-etched-glass-3.jpg"
+    ]
+  },
+  {
+    "id": "p200",
+    "slug": "honey-oak-panel-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب حشوات أرو عسلي",
+      "en": "Honey Oak Panel Doors"
+    },
+    "description": {
+      "ar": "أبواب داخلية بلون أرو عسلي بحشوات أفقية.",
+      "en": "Honey-oak interior doors with horizontal raised panels."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "أرو عسلي",
+        "en": "Honey oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/honey-oak-panel-doors/honey-oak-panel-doors-1.jpg",
+      "/projects/honey-oak-panel-doors/honey-oak-panel-doors-2.jpg",
+      "/projects/honey-oak-panel-doors/honey-oak-panel-doors-3.jpg"
+    ]
+  },
+  {
+    "id": "p201",
+    "slug": "oak-double-panel-doors",
+    "category": "doors",
+    "title": {
+      "ar": "باب ضلفتين أرو بحشوات",
+      "en": "Oak Double Panel Doors"
+    },
+    "description": {
+      "ar": "باب ضلفتين بلون الأرو الطبيعي بحشوات بارزة ومقابض معدن.",
+      "en": "A natural-oak double door with raised panels and metal handles."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "أرو طبيعي",
+        "en": "Natural oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-double-panel-doors/oak-double-panel-doors-1.jpg",
+      "/projects/oak-double-panel-doors/oak-double-panel-doors-2.jpg"
+    ]
+  },
+  {
+    "id": "p202",
+    "slug": "oak-flush-interior-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب داخلية أرو سادة",
+      "en": "Oak Flush Interior Doors"
+    },
+    "description": {
+      "ar": "أبواب داخلية سادة بقشرة أرو، وباب بشرائح أفقية.",
+      "en": "Plain oak-veneer interior doors, plus one with horizontal slats."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "قشرة أرو",
+        "en": "Oak veneer"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-flush-interior-doors/oak-flush-interior-doors-1.jpg",
+      "/projects/oak-flush-interior-doors/oak-flush-interior-doors-2.jpg",
+      "/projects/oak-flush-interior-doors/oak-flush-interior-doors-3.jpg"
+    ]
+  },
+  {
+    "id": "p203",
+    "slug": "white-grey-classic-panel-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب كلاسيك أبيض ورمادي بحشوات",
+      "en": "White & Grey Classic Panel Doors"
+    },
+    "description": {
+      "ar": "أبواب داخلية كلاسيك بحشوات بارزة، بلون أبيض ورمادي غامق.",
+      "en": "Classic interior doors with raised panels, in white and dark grey."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض ورمادي",
+        "en": "White and grey"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-grey-classic-panel-doors/white-grey-classic-panel-doors-1.jpg",
+      "/projects/white-grey-classic-panel-doors/white-grey-classic-panel-doors-2.jpg",
+      "/projects/white-grey-classic-panel-doors/white-grey-classic-panel-doors-3.jpg"
+    ]
+  },
+  {
+    "id": "p204",
+    "slug": "walnut-entrance-door-glass-sidelight",
+    "category": "doors",
+    "title": {
+      "ar": "باب مدخل جوز بجنب زجاج",
+      "en": "Walnut Entrance Door with Glass Sidelight"
+    },
+    "description": {
+      "ar": "باب مدخل بلون جوز بخطوط معدن أفقية، مقبض طولي، وجنب ثابت بزجاج.",
+      "en": "A walnut-tone entrance door with horizontal metal strips, a long handle and a fixed glass sidelight."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "جوز مع معدن",
+        "en": "Walnut with metal strips"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-entrance-door-glass-sidelight/walnut-entrance-door-glass-sidelight-1.jpg",
+      "/projects/walnut-entrance-door-glass-sidelight/walnut-entrance-door-glass-sidelight-2.jpg",
+      "/projects/walnut-entrance-door-glass-sidelight/walnut-entrance-door-glass-sidelight-3.jpg"
+    ]
+  },
+  {
+    "id": "p205",
+    "slug": "wenge-double-entrance-door-steel-strips",
+    "category": "doors",
+    "title": {
+      "ar": "باب مدخل ضلفتين ونجي",
+      "en": "Wenge Double Entrance Door"
+    },
+    "description": {
+      "ar": "باب مدخل ضلفتين بلون ونجي غامق بخطوط ستانلس أفقية ومقابض طولية.",
+      "en": "A dark wenge double entrance door with horizontal steel strips and long handles."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "ونجي مع ستانلس",
+        "en": "Wenge with steel"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/wenge-double-entrance-door-steel-strips/wenge-double-entrance-door-steel-strips-1.jpg"
+    ]
+  },
+  {
+    "id": "p206",
+    "slug": "oak-pivot-entrance-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب مدخل أرو بمقبض طولي",
+      "en": "Oak Pivot Entrance Door"
+    },
+    "description": {
+      "ar": "باب مدخل بلون الأرو بخطوط حفر أفقية ومقبض طولي أسود.",
+      "en": "An oak-tone entrance door with horizontal grooves and a long black pull handle."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "أرو مع أسود",
+        "en": "Oak with black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-pivot-entrance-door/oak-pivot-entrance-door-1.jpg"
+    ]
+  },
+  {
+    "id": "p207",
+    "slug": "dark-brown-entrance-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب مدخل بني غامق",
+      "en": "Dark Brown Entrance Door"
+    },
+    "description": {
+      "ar": "باب مدخل بني غامق بخطوط حفر أفقية وإطار غامق.",
+      "en": "A dark brown entrance door with horizontal grooves and a dark frame."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "بني غامق",
+        "en": "Dark brown"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/dark-brown-entrance-door/dark-brown-entrance-door-1.jpg"
+    ]
+  },
+  {
+    "id": "p208",
+    "slug": "carved-dark-wood-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب خشب غامق محفور",
+      "en": "Carved Dark Wood Door"
+    },
+    "description": {
+      "ar": "باب خشب غامق بحفر ديكور منحني.",
+      "en": "A dark wood door with flowing carved detailing."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "خشب غامق",
+        "en": "Dark wood"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/carved-dark-wood-door/carved-dark-wood-door-1.jpg"
+    ]
+  },
+  {
+    "id": "p209",
+    "slug": "mirror-barn-sliding-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب سحاب بمرآة على مجرى ظاهر",
+      "en": "Mirror Barn-Style Sliding Door"
+    },
+    "description": {
+      "ar": "باب سحاب بإطار خشب ومرآة كاملة على مجرى ظاهر بغطاء خشب.",
+      "en": "A wood-framed full-mirror sliding door on an exposed track with a wooden pelmet."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "لون الخشب مع مرآة",
+        "en": "Wood tone with mirror"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mirror-barn-sliding-door/mirror-barn-sliding-door-1.jpg",
+      "/projects/mirror-barn-sliding-door/mirror-barn-sliding-door-2.jpg"
+    ]
+  },
+  {
+    "id": "p210",
+    "slug": "slatted-wood-hidden-door-wall",
+    "category": "doors",
+    "title": {
+      "ar": "حائط شرائح خشب بباب مخفي",
+      "en": "Slatted Wood Wall with Hidden Door"
+    },
+    "description": {
+      "ar": "حائط كامل بشرائح خشب طولية بيخبي باب جواه.",
+      "en": "A full wall of vertical wood slats that conceals a door within it."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "لون الخشب",
+        "en": "Wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/slatted-wood-hidden-door-wall/slatted-wood-hidden-door-wall-1.jpg",
+      "/projects/slatted-wood-hidden-door-wall/slatted-wood-hidden-door-wall-2.jpg"
+    ]
+  },
+  {
+    "id": "p211",
+    "slug": "hexagon-pattern-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب بنقشة سداسية",
+      "en": "Hexagon-Pattern Door"
+    },
+    "description": {
+      "ar": "باب بإطار غامق وحشوة بنقشة سداسية رمادي وبرتقالي وأسود.",
+      "en": "A dark-framed door with a hexagon pattern in grey, orange and black."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع برتقالي وأسود",
+        "en": "Grey with orange and black"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/hexagon-pattern-door/hexagon-pattern-door-1.jpg"
+    ]
+  },
+  {
+    "id": "p212",
+    "slug": "black-white-shoe-cabinet-teal-bench",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة أسود وأبيض بقعدة بترولي",
+      "en": "Black & White Shoe Cabinet with Teal Bench"
+    },
+    "description": {
+      "ar": "جزامة أسود وأبيض بضلفتين ورفوف للجزم، أرفف مفتوحة، وقعدة منجدة بترولي بدرج قلاب.",
+      "en": "A black and white shoe cabinet with two doors and shoe shelves, open shelving and a teal upholstered bench with a tilt-out drawer."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أسود مع أبيض وبترولي",
+        "en": "Black with white and teal"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/black-white-shoe-cabinet-teal-bench/black-white-shoe-cabinet-teal-bench-1.jpg",
+      "/projects/black-white-shoe-cabinet-teal-bench/black-white-shoe-cabinet-teal-bench-2.jpg"
+    ]
+  },
+  {
+    "id": "p213",
+    "slug": "wenge-white-shoe-cabinet-coat-stand",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة ونجي وأبيض بشماعة",
+      "en": "Wenge & White Shoe Cabinet with Coat Stand"
+    },
+    "description": {
+      "ar": "جزامة أبيض وونجي بدرج وضلف ورفوف للجزم، متصلة بشماعة طولية بشناكل وقعدة.",
+      "en": "A white and wenge shoe cabinet with a drawer, doors and shoe shelves, joined to a tall coat stand with hooks and a seat."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع ونجي",
+        "en": "White with wenge"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/wenge-white-shoe-cabinet-coat-stand/wenge-white-shoe-cabinet-coat-stand-1.jpg",
+      "/projects/wenge-white-shoe-cabinet-coat-stand/wenge-white-shoe-cabinet-coat-stand-2.jpg"
+    ]
+  },
+  {
+    "id": "p214",
+    "slug": "oak-teal-shoe-cabinet-oval-mirror",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة أرو وبترولي بمرآة بيضاوي",
+      "en": "Oak & Teal Shoe Cabinet with Oval Mirror"
+    },
+    "description": {
+      "ar": "جزامة بلون الأرو بدرج بترولي وضلفتين ورفوف للجزم من جوه، مع مرآة بيضاوي بإطار بترولي وقعدة جزم خشب صغيرة.",
+      "en": "An oak-tone shoe cabinet with a teal drawer, two doors and shoe shelves inside, with an oval teal-framed mirror and a small wooden shoe bench."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أرو مع بترولي",
+        "en": "Oak with teal"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-teal-shoe-cabinet-oval-mirror/oak-teal-shoe-cabinet-oval-mirror-1.jpg",
+      "/projects/oak-teal-shoe-cabinet-oval-mirror/oak-teal-shoe-cabinet-oval-mirror-2.jpg",
+      "/projects/oak-teal-shoe-cabinet-oval-mirror/oak-teal-shoe-cabinet-oval-mirror-3.jpg"
+    ]
+  },
+  {
+    "id": "p215",
+    "slug": "pharmacy",
+    "category": "commercial-projects",
+    "title": {
+      "ar": "صيدلية",
+      "en": "Pharmacy"
+    },
+    "description": {
+      "ar": "تجهيز صيدلية كامل بالأزرق والأبيض: حائط أدراج أدوية أزرق بوسط ستانلس، فاترينات زجاج لمستحضرات التجميل والعناية بالشعر والأطفال، دواليب علوية، وكاونتر استقبال بلوحة اسم الصيدلية. الصور بتوضح مراحل التنفيذ لحد التسليم.",
+      "en": "A full pharmacy fit-out in blue and white: a wall of blue medicine drawers around a steel-finish centre, glass display cabinets for cosmetics, hair care and baby care, upper cabinets and a reception counter with the pharmacy's name panel. The photos follow the job from build to handover."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أزرق مع أبيض وستانلس",
+        "en": "Blue with white and steel finish"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/pharmacy/pharmacy-1.jpg",
+      "/projects/pharmacy/pharmacy-2.jpg",
+      "/projects/pharmacy/pharmacy-3.jpg",
+      "/projects/pharmacy/pharmacy-4.jpg",
+      "/projects/pharmacy/pharmacy-5.jpg",
+      "/projects/pharmacy/pharmacy-6.jpg",
+      "/projects/pharmacy/pharmacy-7.jpg",
+      "/projects/pharmacy/pharmacy-8.jpg",
+      "/projects/pharmacy/pharmacy-9.jpg"
+    ]
+  },
+  {
+    "id": "p216",
+    "slug": "kindergarten-play-furniture",
+    "category": "commercial-projects",
+    "title": {
+      "ar": "تجهيز حضانة – ألعاب وأثاث تعليمي",
+      "en": "Kindergarten Play & Learning Furniture"
+    },
+    "description": {
+      "ar": "تجهيز حضانة: مطابخ لعب للأطفال بفرن وبوتاجاز ودواليب، مكتبات على شكل بيت بأرفف وسلالم، حائط تسلق بسلم خشب وشبكة حبال، ومكتب إداري.",
+      "en": "A kindergarten fit-out: children's play kitchens with an oven, hob and cupboards, house-shaped bookcases with shelves and little ladders, a climbing wall with a wooden ladder and rope net, and an admin office desk."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع رمادي وكحلي ووردي",
+        "en": "White with grey, navy and pink"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-1.jpg",
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-2.jpg",
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-3.jpg",
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-4.jpg",
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-5.jpg",
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-6.jpg",
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-7.jpg",
+      "/projects/kindergarten-play-furniture/kindergarten-play-furniture-8.jpg"
+    ]
+  },
+  {
+    "id": "p217",
+    "slug": "walnut-lattice-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة جوز بأبواب مفرغة",
+      "en": "Walnut Shoe Cabinet with Lattice Doors"
+    },
+    "description": {
+      "ar": "جزامة جوز بأبواب سحاب مفرغة بنقشة ديكور ورفوف مايلة للجزم.",
+      "en": "A walnut shoe cabinet with sliding lattice-cut doors and angled shoe shelves inside."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز",
+        "en": "Walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-lattice-shoe-cabinet/walnut-lattice-shoe-cabinet-1.jpg",
+      "/projects/walnut-lattice-shoe-cabinet/walnut-lattice-shoe-cabinet-2.jpg",
+      "/projects/walnut-lattice-shoe-cabinet/walnut-lattice-shoe-cabinet-3.jpg"
+    ]
+  },
+  {
+    "id": "p218",
+    "slug": "black-mosaic-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة سوداء بأبواب موزاييك",
+      "en": "Black Shoe Cabinet with Mosaic Doors"
+    },
+    "description": {
+      "ar": "جزامة سوداء بأبواب مفرغة بنقشة شمسية وخلفية موزاييك، على رجول معدن، مع حائط مرايا على شكل قطرات.",
+      "en": "A black shoe cabinet with sunburst-cut doors over a mosaic backing, on metal legs, with a wall of teardrop mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أسود مع موزاييك",
+        "en": "Black with mosaic"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/black-mosaic-shoe-cabinet/black-mosaic-shoe-cabinet-1.jpg",
+      "/projects/black-mosaic-shoe-cabinet/black-mosaic-shoe-cabinet-2.jpg",
+      "/projects/black-mosaic-shoe-cabinet/black-mosaic-shoe-cabinet-3.jpg"
+    ]
+  },
+  {
+    "id": "p219",
+    "slug": "mahogany-cutwork-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة ماهوجني بأبواب مفرغة",
+      "en": "Mahogany Shoe Cabinet with Cut-Work Doors"
+    },
+    "description": {
+      "ar": "جزامة ماهوجني بدرجين وضلفتين مفرغتين بنقشة ديكور ورفوف من جوه.",
+      "en": "A mahogany-tone shoe cabinet with two drawers, two cut-work doors and inner shelves."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "ماهوجني",
+        "en": "Mahogany tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mahogany-cutwork-shoe-cabinet/mahogany-cutwork-shoe-cabinet-1.jpg",
+      "/projects/mahogany-cutwork-shoe-cabinet/mahogany-cutwork-shoe-cabinet-2.jpg"
+    ]
+  },
+  {
+    "id": "p220",
+    "slug": "mahogany-tilt-out-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة ماهوجني بدرج قلاب",
+      "en": "Mahogany Tilt-Out Shoe Cabinet"
+    },
+    "description": {
+      "ar": "جزامة ماهوجني بدرج قلاب بشريط زجاج وضلفتين.",
+      "en": "A mahogany-tone shoe cabinet with a tilt-out drawer with a glass strip, and two doors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "ماهوجني",
+        "en": "Mahogany tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/mahogany-tilt-out-shoe-cabinet/mahogany-tilt-out-shoe-cabinet-1.jpg",
+      "/projects/mahogany-tilt-out-shoe-cabinet/mahogany-tilt-out-shoe-cabinet-2.jpg"
+    ]
+  },
+  {
+    "id": "p221",
+    "slug": "white-walnut-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة أبيض وجوز",
+      "en": "White & Walnut Shoe Cabinet"
+    },
+    "description": {
+      "ar": "جزامة بإطار جوز وأدراج وضلف بيضاء بمقابض غاطسة، ورفوف كتير من جوه.",
+      "en": "A shoe cabinet with a walnut frame, white drawers and doors with recessed handles, and plenty of shelves inside."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع جوز",
+        "en": "White with walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-walnut-shoe-cabinet/white-walnut-shoe-cabinet-1.jpg",
+      "/projects/white-walnut-shoe-cabinet/white-walnut-shoe-cabinet-2.jpg",
+      "/projects/white-walnut-shoe-cabinet/white-walnut-shoe-cabinet-3.jpg"
+    ]
+  },
+  {
+    "id": "p222",
+    "slug": "white-tilt-out-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة بيضاء بأبواب قلابة",
+      "en": "White Tilt-Out Shoe Cabinet"
+    },
+    "description": {
+      "ar": "جزامة بيضاء رفيعة بأبواب قلابة، مع مرايا سداسية بإطار دهبي.",
+      "en": "A slim white shoe cabinet with tilt-out doors, with gold-framed hexagonal mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-tilt-out-shoe-cabinet/white-tilt-out-shoe-cabinet-1.jpg",
+      "/projects/white-tilt-out-shoe-cabinet/white-tilt-out-shoe-cabinet-2.jpg"
+    ]
+  },
+  {
+    "id": "p223",
+    "slug": "shoe-bench-drawer-tower",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "قعدة جزامة بوحدة أدراج",
+      "en": "Shoe Bench with Drawer Tower"
+    },
+    "description": {
+      "ar": "قعدة جزامة بسطح خشب وأدراج بيضاء وصندوق تخزين، مع وحدة أدراج طولية.",
+      "en": "A shoe bench with a wooden seat, white drawers and lift-up storage, beside a tall drawer tower."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع لون الخشب",
+        "en": "White with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/shoe-bench-drawer-tower/shoe-bench-drawer-tower-1.jpg",
+      "/projects/shoe-bench-drawer-tower/shoe-bench-drawer-tower-2.jpg"
+    ]
+  },
+  {
+    "id": "p224",
+    "slug": "gold-coffee-table-glass-top",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "ترابيزة أنتريه دهبي بسطح زجاج",
+      "en": "Gold Coffee Table with Glass Top"
+    },
+    "description": {
+      "ar": "ترابيزة أنتريه بإطار دهبي ورف سفلي وسطح خشب بزجاج مشطوف الأطراف.",
+      "en": "A coffee table with a gold frame, a lower shelf and a wooden top under bevelled glass."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "دهبي مع خشب",
+        "en": "Gold with wood"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/gold-coffee-table-glass-top/gold-coffee-table-glass-top-1.jpg",
+      "/projects/gold-coffee-table-glass-top/gold-coffee-table-glass-top-2.jpg",
+      "/projects/gold-coffee-table-glass-top/gold-coffee-table-glass-top-3.jpg"
+    ]
+  },
+  {
+    "id": "p225",
+    "slug": "oak-entrance-divider-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "فاصل مدخل وجزامة أرو",
+      "en": "Oak Entrance Divider & Shoe Cabinet"
+    },
+    "description": {
+      "ar": "فاصل مدخل بشرائح أرو طولية فوق وحدة أدراج، وجزامة أرو بضلفتين.",
+      "en": "An entrance divider with vertical oak slats over a drawer unit, and a two-door oak shoe cabinet."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-entrance-divider-cabinet/oak-entrance-divider-cabinet-1.jpg",
+      "/projects/oak-entrance-divider-cabinet/oak-entrance-divider-cabinet-2.jpg"
+    ]
+  },
+  {
+    "id": "p226",
+    "slug": "carved-white-console-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "كونسول أبيض بباب محفور",
+      "en": "Carved White Console Cabinet"
+    },
+    "description": {
+      "ar": "كونسول بلون أبيض مطفي بباب محفور بنقشة دائرية وسطح خشب، مع مرايا حائط.",
+      "en": "A whitewashed console cabinet with a door carved in a round motif and a wooden top, with wall mirrors."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مطفي مع خشب",
+        "en": "Whitewash with wood"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/carved-white-console-cabinet/carved-white-console-cabinet-1.jpg"
+    ]
+  },
+  {
+    "id": "p227",
+    "slug": "oak-interior-doors",
+    "category": "doors",
+    "title": {
+      "ar": "أبواب داخلية أرو",
+      "en": "Oak Interior Doors"
+    },
+    "description": {
+      "ar": "أبواب داخلية بقشرة أرو بخط حفر أفقي ومقابض سوداء، وباب بتصميم شرائح مايلة.",
+      "en": "Oak-veneer interior doors with a horizontal groove and black handles, plus one with a diagonal chevron pattern."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "أرو",
+        "en": "Oak"
+      },
+      "finish": {
+        "ar": "قشرة أرو",
+        "en": "Oak veneer"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/oak-interior-doors/oak-interior-doors-1.jpg",
+      "/projects/oak-interior-doors/oak-interior-doors-2.jpg",
+      "/projects/oak-interior-doors/oak-interior-doors-3.jpg",
+      "/projects/oak-interior-doors/oak-interior-doors-4.jpg",
+      "/projects/oak-interior-doors/oak-interior-doors-5.jpg"
+    ]
+  },
+  {
+    "id": "p228",
+    "slug": "chevron-oak-entrance-door",
+    "category": "doors",
+    "title": {
+      "ar": "باب مدخل أرو بتصميم شرائح مايلة",
+      "en": "Chevron Oak Entrance Door"
+    },
+    "description": {
+      "ar": "باب مدخل خشب بتصميم شرائح مايلة على شكل سهم ومقبض طولي أسود.",
+      "en": "A wooden entrance door with a chevron slat pattern and a long black pull handle."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "خشب طبيعي",
+        "en": "Solid wood"
+      },
+      "finish": {
+        "ar": "لون الخشب",
+        "en": "Wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/chevron-oak-entrance-door/chevron-oak-entrance-door-1.jpg",
+      "/projects/chevron-oak-entrance-door/chevron-oak-entrance-door-2.jpg"
+    ]
+  },
+  {
+    "id": "p229",
+    "slug": "slatted-wood-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة خشب بأبواب شرائح",
+      "en": "Slatted Wood Shoe Cabinet"
+    },
+    "description": {
+      "ar": "جزامة بلون الخشب بأبواب شرائح طولية ومرآة حائط.",
+      "en": "A wood-tone shoe cabinet with vertical slatted doors and a wall mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "لون الخشب",
+        "en": "Wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/slatted-wood-shoe-cabinet/slatted-wood-shoe-cabinet-1.jpg"
+    ]
+  },
+  {
+    "id": "p230",
+    "slug": "beige-shoe-cabinet-led-mirror",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة بيج بمرآة بإضاءة",
+      "en": "Beige Shoe Cabinet with LED Mirror"
+    },
+    "description": {
+      "ar": "جزامة بيج بدرج وضلفتين وأرفف من جوه، مع مرآة بإضاءة LED.",
+      "en": "A beige shoe cabinet with a drawer, two doors and inner shelves, with an LED-lit mirror."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "بيج",
+        "en": "Beige"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/beige-shoe-cabinet-led-mirror/beige-shoe-cabinet-led-mirror-1.jpg",
+      "/projects/beige-shoe-cabinet-led-mirror/beige-shoe-cabinet-led-mirror-2.jpg"
+    ]
+  },
+  {
+    "id": "p231",
+    "slug": "white-oak-rounded-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة أبيض وخشب بأطراف مقوسة",
+      "en": "Rounded White & Oak Shoe Cabinet"
+    },
+    "description": {
+      "ar": "جزامة بإطار خشب بأطراف مقوسة وأبواب بيضاء، مع مرآة طويلة وبوف بنفس التصميم.",
+      "en": "A shoe cabinet with a rounded wooden frame and white doors, with a matching full-length mirror and stool."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "أبيض مع لون الخشب",
+        "en": "White with wood tone"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/white-oak-rounded-shoe-cabinet/white-oak-rounded-shoe-cabinet-1.jpg",
+      "/projects/white-oak-rounded-shoe-cabinet/white-oak-rounded-shoe-cabinet-2.jpg"
+    ]
+  },
+  {
+    "id": "p232",
+    "slug": "grey-shoe-cabinet-bench",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة رمادي بقعدة",
+      "en": "Grey Shoe Cabinet with Bench"
+    },
+    "description": {
+      "ar": "جزامة رمادي بضلفتين ودرج، مع قعدة منجدة تركواز ورف حائط.",
+      "en": "A grey shoe cabinet with two doors and a drawer, an upholstered teal bench and a wall shelf."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "رمادي مع تركواز",
+        "en": "Grey with teal"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/grey-shoe-cabinet-bench/grey-shoe-cabinet-bench-1.jpg"
+    ]
+  },
+  {
+    "id": "p233",
+    "slug": "walnut-sliding-shoe-cabinet",
+    "category": "tables-shoe-racks",
+    "title": {
+      "ar": "جزامة جوز بأبواب سحاب",
+      "en": "Walnut Sliding-Door Shoe Cabinet"
+    },
+    "description": {
+      "ar": "جزامة بلون جوز بأبواب سحاب وأرفف كتير من جوه، بسطح زجاج.",
+      "en": "A walnut-tone shoe cabinet with sliding doors, plenty of inner shelves and a glass top."
+    },
+    "specs": {
+      "materials": {
+        "ar": "خشب مصنع عالي الجودة",
+        "en": "High-quality engineered wood"
+      },
+      "woodType": {
+        "ar": "حسب التصميم",
+        "en": "As per design"
+      },
+      "finish": {
+        "ar": "جوز",
+        "en": "Walnut"
+      },
+      "timeline": {
+        "ar": "تم التسليم",
+        "en": "Delivered"
+      }
+    },
+    "images": [
+      "/projects/walnut-sliding-shoe-cabinet/walnut-sliding-shoe-cabinet-1.jpg",
+      "/projects/walnut-sliding-shoe-cabinet/walnut-sliding-shoe-cabinet-2.jpg",
+      "/projects/walnut-sliding-shoe-cabinet/walnut-sliding-shoe-cabinet-3.jpg"
+    ]
+  },
+  {
+    "id": "p234",
     "slug": "open-plan-office-workstations",
     "category": "commercial-projects",
     "title": {
@@ -2177,7 +8532,7 @@ export const portfolioProjects: Project[] = [
     ]
   },
   {
-    "id": "p62",
+    "id": "p235",
     "slug": "entrance-shelving-unit",
     "category": "other",
     "title": {

@@ -14,10 +14,10 @@ const FOLDER_MAP = {
   "شغل المعمل": { category: "commercial-projects", titleEn: "Laboratory Setup", titleAr: "معمل" },
   "Bedroom": { category: "bedrooms", titleEn: "Modern Bedroom", titleAr: "غرفة نوم" },
   "kitchen_&_Bathroom": { category: "kitchen-bathroom", titleEn: "Kitchen & Bathroom", titleAr: "مطبخ وحمام" },
-  "Doors_&_Windows_&_Baravan": { category: "doors-windows", titleEn: "Doors & Windows", titleAr: "أبواب وشبابيك" },
-  "ابواب الكينج": { category: "doors-windows", titleEn: "King Doors", titleAr: "أبواب الكينج" },
-  "باب القاهرة": { category: "doors-windows", titleEn: "Cairo Door", titleAr: "باب القاهرة" },
-  "باب جناكليس": { category: "doors-windows", titleEn: "Ginaklis Door", titleAr: "باب جناكليس" },
+  "Doors_&_Windows_&_Baravan": { category: "doors", titleEn: "Doors & Windows", titleAr: "أبواب وشبابيك" },
+  "ابواب الكينج": { category: "doors", titleEn: "King Doors", titleAr: "أبواب الكينج" },
+  "باب القاهرة": { category: "doors", titleEn: "Cairo Door", titleAr: "باب القاهرة" },
+  "باب جناكليس": { category: "doors", titleEn: "Ginaklis Door", titleAr: "باب جناكليس" },
   "Sofra": { category: "dining-rooms", titleEn: "Dining Room", titleAr: "سفرة" },
   "Tables_And_Gazama": { category: "tables-shoe-racks", titleEn: "Tables & Shoe Racks", titleAr: "ترابيزات وجزامات" },
   "جزامة الحضانة": { category: "tables-shoe-racks", titleEn: "Nursery Shoe Rack", titleAr: "جزامة الحضانة" },
@@ -119,7 +119,7 @@ async function main() {
   | 'renovation'
   | 'outdoor-furniture'
   | 'kitchen-bathroom'
-  | 'doors-windows'
+  | 'doors'
   | 'wall-paneling'
   | 'tables-shoe-racks'
   | 'pergolas'

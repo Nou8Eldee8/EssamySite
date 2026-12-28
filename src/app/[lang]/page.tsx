@@ -26,10 +26,14 @@ export default async function Home({
         />
         <div className="hero-overlay" />
         <div className="hero-content hero-anim">
-          <h1 className="hero-title">
-            <span>EL ESSAMY</span>
-            <span>CARPENTRY</span>
-          </h1>
+          {lang === "ar" ? (
+            <h1 className="hero-title hero-title-ar">نجارة العصامي</h1>
+          ) : (
+            <h1 className="hero-title">
+              <span>EL ESSAMY</span>
+              <span>CARPENTRY</span>
+            </h1>
+          )}
           <div className="hero-line" />
           <p className="hero-sub">{dict.home.heroSubtitle}</p>
           <Link href={`/${lang}/projects`} className="btn-outline" id="hero-cta">
@@ -38,7 +42,7 @@ export default async function Home({
         </div>
       </section>
 
-      <Gallery projects={projects} lang={lang} categories={dict.categories} />
+      <Gallery projects={projects} lang={lang} categories={dict.categories} startEmpty />
     </>
   );
 }

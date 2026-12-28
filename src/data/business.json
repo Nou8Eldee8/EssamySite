@@ -1,0 +1,87 @@
+{
+  "phone": "01205502410",
+  "whatsapp": "201205502410",
+  "email": "info@example.com",
+  "address": {
+    "ar": "الإسكندرية – مدخل العقاري، طريق المحمودية بعد العوايد باتجاه خورشيد",
+    "en": "Alexandria – El Akary entrance, Mahmoudia Road after El Awayed, towards Khorshid"
+  },
+  "mapUrl": "https://maps.app.goo.gl/NyfZF8bmbC8LheAP6",
+  "mapQuery": "31.2103288,30.0169473",
+  "hours": {
+    "ar": "السبت – الخميس، ١٠ صباحًا – ٨ مساءً",
+    "en": "Saturday – Thursday, 10 AM – 8 PM"
+  },
+  "socials": {
+    "instagram": "https://www.instagram.com/al.essamy/",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": ""
+  },
+  "about": {
+    "image": "/projects/oak-bedroom-set/oak-bedroom-set-1.jpg",
+    "intro": {
+      "ar": "كافة اعمال النجارة والديكورات الداخلية. أكثر من ٤٠ سنة من الحرفة، من ورشة صغيرة إلى ٣ ورش متخصصة.",
+      "en": "All carpentry custom jobs and interior decorations. Over 40 years of craft, from one small workshop to three specialised ones."
+    },
+    "story": {
+      "ar": "بدأنا من ورشة صغيرة من أكثر من ٤٠ سنة، وورثنا الشغف بالنجارة جيلًا بعد جيل.\n\nاليوم عندنا ٣ ورش، كل واحدة متخصصة في جزء من الشغل، علشان كل قطعة تطلع بأعلى جودة وفي ميعادها.",
+      "en": "We started in a small workshop more than 40 years ago, and the passion for carpentry has passed from one generation to the next.\n\nToday we run three workshops, each specialising in part of the process, so every piece is built to the highest standard and delivered on time."
+    },
+    "stats": [
+      {
+        "value": "40+",
+        "label": {
+          "ar": "سنة خبرة",
+          "en": "Years of craft"
+        }
+      },
+      {
+        "value": "3",
+        "label": {
+          "ar": "ورش متخصصة",
+          "en": "Specialised workshops"
+        }
+      },
+      {
+        "value": "500+",
+        "label": {
+          "ar": "مشروع تم تسليمه (تقريبي)",
+          "en": "Projects delivered "
+        }
+      }
+    ],
+    "values": [
+      {
+        "title": {
+          "ar": "تفصيل على مقاسك",
+          "en": "Made to measure"
+        },
+        "text": {
+          "ar": "كل قطعة بتتصمم حسب مساحتك وذوقك واحتياجك.",
+          "en": "Every piece is designed around your space, taste and needs."
+        }
+      },
+      {
+        "title": {
+          "ar": "خامات تعيش",
+          "en": "Materials that last"
+        },
+        "text": {
+          "ar": "بنختار الخشب والتشطيبات اللي تستحمل الاستخدام اليومي لسنين.",
+          "en": "We choose woods and finishes that stand up to daily use for years."
+        }
+      },
+      {
+        "title": {
+          "ar": "التزام بالمواعيد",
+          "en": "On-time delivery"
+        },
+        "text": {
+          "ar": "جدول شغل واضح وتسليم في الميعاد المتفق عليه.",
+          "en": "A clear schedule and delivery on the agreed date."
+        }
+      }
+    ]
+  }
+}
