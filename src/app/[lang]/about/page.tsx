@@ -32,8 +32,14 @@ export default async function AboutPage({ params }: Props) {
       </section>
 
       <section className="about">
-        <div className="about-img">
-          <Image src={about.image} alt="" fill sizes="(max-width: 900px) 100vw, 45vw" />
+        {/* The logo is shown whole; a real photo fills the box. */}
+        <div className={`about-img ${about.image === "/logo.png" ? "about-img-logo" : ""}`}>
+          <Image
+            src={about.image}
+            alt={about.image === "/logo.png" ? (ar ? "شعار نجارة العصامي" : "El Essamy Carpentry logo") : ""}
+            fill
+            sizes="(max-width: 900px) 100vw, 45vw"
+          />
         </div>
         <div className="about-text">
           {paragraphs.map((p, i) => (

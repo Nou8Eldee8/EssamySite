@@ -438,6 +438,8 @@ body {
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; padding: 1rem 3rem 3rem; max-width: 1200px; margin: 0 auto; }
 .about-img { position: relative; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: var(--surface); }
 .about-img img { object-fit: cover; }
+.about-img-logo { aspect-ratio: 1 / 1; background: #fff; border: 1px solid var(--border); }
+.about-img-logo img { object-fit: contain; padding: 12%; }
 .about-text p { font-weight: 500; line-height: 2; font-size: 17px; margin: 0 0 1.25rem; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; max-width: 1000px; margin: 0 auto; padding: 1rem 2rem 3rem; text-align: center; }
 .stat { padding: 1.5rem 1rem; border: 1px solid var(--border2); border-radius: 8px; display: flex; flex-direction: column; gap: 6px; }
