@@ -1,7 +1,7 @@
 {
   "phone": "01205502410",
   "whatsapp": "201205502410",
-  "email": "info@example.com",
+  "email": "",
   "address": {
     "ar": "الإسكندرية – مدخل العقاري، طريق المحمودية بعد العوايد باتجاه خورشيد",
     "en": "Alexandria – El Akary entrance, Mahmoudia Road after El Awayed, towards Khorshid"
@@ -14,8 +14,8 @@
   },
   "socials": {
     "instagram": "https://www.instagram.com/al.essamy/",
-    "facebook": "",
-    "tiktok": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100064261140770",
+    "tiktok": "https://www.tiktok.com/@amresam60",
     "youtube": ""
   },
   "about": {
