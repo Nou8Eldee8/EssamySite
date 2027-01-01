@@ -69,8 +69,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -105,8 +105,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -141,8 +141,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -177,8 +177,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -213,8 +213,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -249,8 +249,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -285,8 +285,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -321,8 +321,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مع زجاج",
-        "en": "High-quality engineered wood with glass"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مع زجاج",
+        "en": "100% natural high-quality wood with glass"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -359,8 +359,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -395,8 +395,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -431,8 +431,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -467,8 +467,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -503,8 +503,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -539,8 +539,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -575,8 +575,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -611,8 +611,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -648,8 +648,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -683,8 +683,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -719,8 +719,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -755,8 +755,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -791,8 +791,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -833,8 +833,8 @@ const importedProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",

@@ -65,7 +65,7 @@ export default async function ProjectShowcase({ params }: Props) {
     [dict.project.materials, project.specs.materials[lang]],
     [dict.project.woodType, project.specs.woodType[lang]],
     [dict.project.finish, project.specs.finish[lang]],
-    [dict.project.timeline, project.specs.timeline[lang]],
+    // The delivery period (specs.timeline) is kept in the data but not shown.
   ].filter(([, v]) => v);
 
   const relatedIg = instagramPosts.filter((p) => p.category === project.category);

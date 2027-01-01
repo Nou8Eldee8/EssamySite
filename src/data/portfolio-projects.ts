@@ -16,8 +16,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مع تنجيد",
-        "en": "High-quality engineered wood with upholstery"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مع تنجيد",
+        "en": "100% natural high-quality wood with upholstery"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -57,8 +57,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -98,8 +98,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
@@ -138,8 +138,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -181,8 +181,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -219,8 +219,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -258,8 +258,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -293,8 +293,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -330,8 +330,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -367,8 +367,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -407,8 +407,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -443,8 +443,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -481,8 +481,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -521,8 +521,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -562,8 +562,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -596,8 +596,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -636,8 +636,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -675,8 +675,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -714,8 +714,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -751,8 +751,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -786,8 +786,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -820,8 +820,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -862,8 +862,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -901,8 +901,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -940,8 +940,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -980,8 +980,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1016,8 +1016,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1052,8 +1052,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1087,8 +1087,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1122,8 +1122,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1157,8 +1157,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1192,8 +1192,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مع تنجيد",
-        "en": "High-quality engineered wood with upholstery"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مع تنجيد",
+        "en": "100% natural high-quality wood with upholstery"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -1231,8 +1231,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1266,8 +1266,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1301,8 +1301,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1335,8 +1335,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1369,8 +1369,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1403,8 +1403,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1437,8 +1437,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1473,8 +1473,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1507,8 +1507,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1541,8 +1541,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1575,8 +1575,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1609,8 +1609,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1643,8 +1643,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1677,8 +1677,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1713,8 +1713,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -1747,8 +1747,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -1784,8 +1784,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -1822,8 +1822,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -1860,8 +1860,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -1898,8 +1898,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -1939,8 +1939,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -1974,8 +1974,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2012,8 +2012,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2048,8 +2048,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2088,8 +2088,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2129,8 +2129,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2166,8 +2166,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2202,8 +2202,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2238,8 +2238,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2273,8 +2273,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2312,8 +2312,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2350,8 +2350,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2387,8 +2387,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2426,8 +2426,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2466,8 +2466,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2505,8 +2505,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2542,8 +2542,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2578,8 +2578,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2614,8 +2614,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2649,8 +2649,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2684,8 +2684,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2719,8 +2719,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2756,8 +2756,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -2790,8 +2790,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -2830,8 +2830,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -2870,8 +2870,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -2909,8 +2909,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -2946,8 +2946,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -2983,8 +2983,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3019,8 +3019,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3055,8 +3055,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3094,8 +3094,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3128,8 +3128,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مع زجاج",
-        "en": "High-quality engineered wood with glass"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مع زجاج",
+        "en": "100% natural high-quality wood with glass"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3170,8 +3170,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3208,8 +3208,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3242,8 +3242,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3276,8 +3276,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة مع زجاج",
-        "en": "High-quality moisture-resistant engineered wood with glass"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة مع زجاج",
+        "en": "100% natural high-quality wood, treated against moisture, with glass"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3314,8 +3314,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3343,13 +3343,13 @@ export const portfolioProjects: Project[] = [
       "en": "Oak Walk-In Dressing Room"
     },
     "description": {
-      "ar": "غرفة دريسنج على شكل حرف U بقشرة أرو طبيعي، فيها شماعات على مستويين، أرفف مفتوحة، أدراج، وأدراج سحب مقسمة للإكسسوارات والكرافتات.",
-      "en": "A U-shaped walk-in dressing room in natural oak veneer, with double-height hanging rails, open shelving, drawers and pull-out trays divided for accessories and ties."
+      "ar": "غرفة دريسنج على شكل حرف U بخشب أرو طبيعي، فيها شماعات على مستويين، أرفف مفتوحة، أدراج، وأدراج سحب مقسمة للإكسسوارات والكرافتات.",
+      "en": "A U-shaped walk-in dressing room in natural oak, with double-height hanging rails, open shelving, drawers and pull-out trays divided for accessories and ties."
     },
     "specs": {
       "materials": {
-        "ar": "قشرة أرو طبيعي على خشب مصنع",
-        "en": "Natural oak veneer on engineered wood"
+        "ar": "خشب أرو طبيعي ١٠٠٪",
+        "en": "100% natural oak"
       },
       "woodType": {
         "ar": "أرو",
@@ -3388,8 +3388,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3428,8 +3428,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3465,8 +3465,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3499,8 +3499,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3535,8 +3535,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3572,8 +3572,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3608,8 +3608,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3643,8 +3643,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3678,8 +3678,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3713,8 +3713,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3748,8 +3748,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3782,8 +3782,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3816,8 +3816,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3850,8 +3850,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -3884,8 +3884,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -3919,8 +3919,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4023,8 +4023,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4059,8 +4059,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4095,8 +4095,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مع ألواح بشكل الرخام",
-        "en": "High-quality engineered wood with marble-effect panels"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مع ألواح بشكل الرخام",
+        "en": "100% natural high-quality wood with marble-effect panels"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4131,8 +4131,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -4166,8 +4166,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4200,8 +4200,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4234,8 +4234,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4268,8 +4268,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4340,8 +4340,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
@@ -4523,8 +4523,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4558,8 +4558,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -4593,8 +4593,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5052,8 +5052,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5092,8 +5092,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5127,8 +5127,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5164,8 +5164,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5199,8 +5199,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5233,8 +5233,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مع زجاج",
-        "en": "High-quality engineered wood with glass"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مع زجاج",
+        "en": "100% natural high-quality wood with glass"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5273,8 +5273,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5310,8 +5310,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5345,8 +5345,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5383,8 +5383,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5419,8 +5419,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5455,8 +5455,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -5491,8 +5491,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
@@ -5527,8 +5527,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -5562,8 +5562,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5596,8 +5596,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -5635,8 +5635,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5674,8 +5674,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5710,8 +5710,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5745,8 +5745,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -5780,8 +5780,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5820,8 +5820,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5858,8 +5858,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5898,8 +5898,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5936,8 +5936,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -5973,8 +5973,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6008,8 +6008,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6042,8 +6042,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6076,8 +6076,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6111,8 +6111,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6146,8 +6146,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6180,8 +6180,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6217,8 +6217,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6254,8 +6254,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6291,8 +6291,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -6327,8 +6327,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6362,8 +6362,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6396,8 +6396,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة مقاوم للرطوبة",
-        "en": "High-quality moisture-resistant engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة معالج ضد الرطوبة",
+        "en": "100% natural high-quality wood, treated against moisture"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6430,8 +6430,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6466,8 +6466,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6502,8 +6502,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6539,8 +6539,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6576,8 +6576,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6611,8 +6611,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -6649,8 +6649,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -6915,8 +6915,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6951,8 +6951,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -6986,8 +6986,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7022,8 +7022,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7058,8 +7058,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7093,8 +7093,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7127,8 +7127,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7162,8 +7162,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7196,8 +7196,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7231,8 +7231,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع مفرغ بالـ CNC",
-        "en": "CNC-cut engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة مفرغ بالـ CNC",
+        "en": "100% natural high-quality wood, CNC-cut"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7265,8 +7265,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7301,8 +7301,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
@@ -7337,8 +7337,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
@@ -7367,21 +7367,21 @@ export const portfolioProjects: Project[] = [
       "en": "Oak Flush Interior Doors"
     },
     "description": {
-      "ar": "أبواب داخلية سادة بقشرة أرو، وباب بشرائح أفقية.",
-      "en": "Plain oak-veneer interior doors, plus one with horizontal slats."
+      "ar": "أبواب داخلية سادة أرو طبيعي، وباب بشرائح أفقية.",
+      "en": "Plain natural oak interior doors, plus one with horizontal slats."
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
         "en": "Oak"
       },
       "finish": {
-        "ar": "قشرة أرو",
-        "en": "Oak veneer"
+        "ar": "أرو طبيعي",
+        "en": "Natural oak"
       },
       "timeline": {
         "ar": "تم التسليم",
@@ -7408,8 +7408,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7444,8 +7444,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -7480,8 +7480,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -7514,8 +7514,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -7548,8 +7548,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -7582,8 +7582,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -7616,8 +7616,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7651,8 +7651,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7686,8 +7686,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7720,8 +7720,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7755,8 +7755,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7790,8 +7790,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7826,8 +7826,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7868,8 +7868,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7909,8 +7909,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7945,8 +7945,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -7981,8 +7981,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8016,8 +8016,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8051,8 +8051,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8087,8 +8087,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8122,8 +8122,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8157,8 +8157,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -8193,8 +8193,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
@@ -8228,8 +8228,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8257,21 +8257,21 @@ export const portfolioProjects: Project[] = [
       "en": "Oak Interior Doors"
     },
     "description": {
-      "ar": "أبواب داخلية بقشرة أرو بخط حفر أفقي ومقابض سوداء، وباب بتصميم شرائح مايلة.",
-      "en": "Oak-veneer interior doors with a horizontal groove and black handles, plus one with a diagonal chevron pattern."
+      "ar": "أبواب داخلية أرو طبيعي بخط حفر أفقي ومقابض سوداء، وباب بتصميم شرائح مايلة.",
+      "en": "Natural oak interior doors with a horizontal groove and black handles, plus one with a diagonal chevron pattern."
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "أرو",
         "en": "Oak"
       },
       "finish": {
-        "ar": "قشرة أرو",
-        "en": "Oak veneer"
+        "ar": "أرو طبيعي",
+        "en": "Natural oak"
       },
       "timeline": {
         "ar": "تم التسليم",
@@ -8300,8 +8300,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "خشب طبيعي",
@@ -8335,8 +8335,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8369,8 +8369,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8404,8 +8404,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8439,8 +8439,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8473,8 +8473,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب مصنع عالي الجودة",
-        "en": "High-quality engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "حسب التصميم",
@@ -8509,8 +8509,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
@@ -8545,8 +8545,8 @@ export const portfolioProjects: Project[] = [
     },
     "specs": {
       "materials": {
-        "ar": "خشب طبيعي ومصنع بجودة عالية",
-        "en": "High-quality natural and engineered wood"
+        "ar": "خشب طبيعي ١٠٠٪ عالي الجودة",
+        "en": "100% natural high-quality wood"
       },
       "woodType": {
         "ar": "متنوع (حسب متطلبات التصميم)",
