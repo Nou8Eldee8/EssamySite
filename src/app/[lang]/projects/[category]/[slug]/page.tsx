@@ -6,6 +6,7 @@ import ProjectGallery from "@/components/ui/ProjectGallery";
 import InstagramGrid from "@/components/ui/InstagramGrid";
 import { instagramPosts } from "@/data/instagram";
 import { WHATSAPP_NUMBER } from "@/components/layout/Footer";
+import { SITE_URL } from "@/lib/site";
 import { MessageCircle, ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { Metadata } from "next";
@@ -57,9 +58,11 @@ export default async function ProjectShowcase({ params }: Props) {
     notFound();
   }
 
+  // The WhatsApp message includes a link back to this project so we know exactly what the client saw.
+  const projectUrl = `${SITE_URL}/${lang}/projects/${project.category}/${project.slug}`;
   const inquiryText = lang === "ar"
-    ? `السلام عليكم، كنت حابب استفسر عن هذا العمل: ${project.title.ar}`
-    : `Hello, I'd like to inquire about this project: ${project.title.en}`;
+    ? `السلام عليكم، كنت حابب استفسر عن هذا العمل: ${project.title.ar}\n${projectUrl}`
+    : `Hello, I'd like to inquire about this project: ${project.title.en}\n${projectUrl}`;
 
   const specs = [
     [dict.project.materials, project.specs.materials[lang]],
